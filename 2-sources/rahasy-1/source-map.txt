@@ -1,0 +1,41 @@
+SOURCE MAP: rahasy-1
+The talk: Uttam Brahmacharya, by Muni Shri Samatva Sagar Ji, 56 min 53 s (audio\rahasy-1-original.mp3).
+Use the repaired transcript: transcript\rahasy-1-full-timed.txt ([m:ss] at the start of each line) or rahasy-1-full.srt.
+transcript\rahasy-1.srt and rahasy-1.txt are the first Whisper pass; they stay as they were. About 9 minutes of speech were
+cut off in them (Whisper ran out of tokens in long windows); transcript\gaps-report.txt shows old text against new text.
+
+Every stretch of the talk, and where it went. "ep01" and "ep02" are the scripts in 3-episodes; the numbers in brackets are the
+section numbers in each episode's notes.txt.
+
+  0:07-2:30    Invocation: honours Acharyas, chants the Navkar ......... not used (only the Digambar fact in people-and-facts.txt)
+  2:30-3:16    Recalling the nine days ................................. ep01 (2)
+  3:16-14:05   The climb so far: passions 3:30, restraint 5:06,
+               austerity 8:40, letting go 9:06, owning nothing 12:31 ... ep01 (3-7)
+ 14:05-17:15   Brahmacharya means the self; the present; tears ......... ep01 (8-9)
+ 17:28-20:24   Two kinds of being alone ................................ ep01 (10)
+ 20:24-20:44   "The highest practice" .................................. ep01 (8)
+ 20:46-21:50   Vasupujya, eighteen thousand kinds of shila ............. ep02 (2)
+ 21:50-23:21   How purity is lost: the first stages .................... ep02 (3-4)
+ 23:21-24:12   Loses shame and limits; vow until marriage .............. ep02 (5, 7)
+ 24:14-25:46   The goal and the line of sight; the unmarried and the
+               seventy-year-old; "not only in youth" ................... ep02 (6, 8); one line in ep01 (8)
+ 25:46-26:12   The five senses, rich food .............................. ep02 (9)
+ 26:17-28:18   Marriage as a restraint; swadar santosh ................. ep02 (10-11)
+ 28:19-29:42   Broken homes, lawyers' files, shri / stri / shri ji ..... ep02 (12)
+ 29:52-31:24   Desire, the irritable weak mind, the young listener,
+               no time for good talk ................................... ep02 (13)
+ 31:35-32:50   Jina darshan teaches letting go of the outside; "sit
+               once and see"; the sound brahma svarupo'ham ............. ep01 (11)
+ 33:01-35:12   Population and regulating desire ........................ ep02 (14), shortened; the harsh lines are left out
+ 35:12-36:33   Faces fall; what we cannot tell; what dharma is for ..... ep02 (15-16)
+ 36:33-37:34   The seal; poverty as an ornament; regret ................ ep02 (17)
+ 37:38-38:10   "At least give up the animal-like life" ................. ep01 (12)
+ 38:10-39:21   Hold something higher and the lower lets go ............. ep01 (13)
+ 39:21-40:55   Equal vision; form against true nature; Ravana saw
+               the form ................................................ ep01 (14)
+ 40:55-46:28   Ravana: the vow, the disguise, the burning effigies ..... ep02 (18)
+ 46:28-48:34   Take one thing; the empty bottle; stop insisting you
+               are right ............................................... ep02 (19-20)
+ 48:34-51:44   Community notes: the procession, shops closed ........... skipped (event-specific)
+ 51:51-56:53   Kshamavani: community-wide celebration, the daily
+               prayer, forgiveness ..................................... kept for episode 3

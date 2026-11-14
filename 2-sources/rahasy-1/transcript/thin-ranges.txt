@@ -1,0 +1,3 @@
+1 ranges, 11 s (0.2 min) to check again, from rahasy-1-full.srt
+2:30-2:40 (11 s)
+    thin: 11 s, 18 chars, 1.7 chars/s: हुआ हुआ हुआ हुआ है

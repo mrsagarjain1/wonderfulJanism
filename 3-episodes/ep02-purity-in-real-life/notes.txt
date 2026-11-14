@@ -1,0 +1,73 @@
+=== DO NOT IMPORT — reference / sources only ===
+Notes for episode 2, "Purity in Real Life" (Part 2 of the talk). For auditing. Do not feed this file to VoiceStudio.
+Rules: 1-guide\style-guide.txt. People and facts: 1-guide\people-and-facts.txt.
+Source: 2-sources\rahasy-1\transcript\rahasy-1-full-timed.txt (the repaired transcript, timecodes are [m:ss]).
+
+FILES
+- script.txt .......... the script (about 2,530 words, about 16.4 minutes by the 2.58 words-per-second rule)
+- render-parts\ ........ the same script in 4 text parts (569 / 659 / 697 / 607 words); breaks at "Okay, real question",
+                         "Can I be honest?" and "That's actually beautiful. I did not expect to feel for रावण."
+- backups\ ............. v01-v04 = the script before each edit round; backups\edit-lists\ = the edit lists and their logs
+
+WHERE EACH SECTION COMES FROM (script order)
+ 1. Welcome back and recap ................ the host's own words (a recap of episode 1)
+ 2. Vāsupūjya, 18,000 kinds of शील ......... 20:46-21:50 (five who were बाल ब्रह्मचारी among the 24; reached मोक्ष through ब्रह्मचर्य and
+                                            शील; "if a person today only gives up the life of an animal" 21:34-21:40)
+ 3. The pull of desire is fast ............. 21:44-22:10
+ 4. How purity is lost, the first stages ... 22:10-23:10 (list of the first four: company, talk, looking, eyes meeting 22:25-22:36;
+                                            "nothing happened" 22:41-22:49; the "friend" 22:14-22:25; ordinary talk about
+                                            studies, home, surroundings 22:54-23:10)
+ 5. Loses shame and the limits of family
+    and धर्म ................................ 23:34-23:47
+ 6. The goal and the line of sight ......... 24:14-24:35 (24:14-24:27 is repaired text)
+ 7. Vow of ब्रह्मचर्य until marriage ......... 23:47-24:12 ("I am not telling you not to marry")
+ 8. The seventy- and eighty-year-old ....... 24:56-25:46 ("it is not only in youth")
+ 9. The five senses, touch, rich food ....... 25:46-26:12 (the talk calls such food राजसिक and तामसिक)
+10. Marriage is a restraint ................. 26:17-27:36 (the rites among the elders 26:41-26:49 is repaired text; "he has saved
+                                            himself from the unlimited kind of unrestraint" 27:23-27:36)
+11. स्वदार संतोष ............................ 27:37-28:18
+12. Broken homes, lawyers' files, the pun .. 28:19-29:27 (the smallest quarrel has money or property behind it, at the root the pull
+                                            of desire: 29:29-29:42, repaired text); only the free taste the Self 29:42
+13. Desire and the weak mind, the young
+    listener, no time for good talk ........ 29:52-30:35 (the talk's words for the weak mind are मानसिक हीनता and, in the
+                                            same breath, a harsher word; the script keeps the milder "weak mind"); 30:45-30:55;
+                                            31:04-31:24
+14. Population and regulating desire ....... 33:01-34:37 (shortened; see "left out")
+15. Faces fall, the things we cannot say ... 35:12-35:56
+16. What धर्म is for, where peace is ....... 35:56-36:33
+17. The seal, poverty as ornament, regret .. 36:33-37:34
+18. रावण .................................... 40:55-46:28: four things that attract (41:25-41:51), people look only at wealth now
+                                            (42:00-42:10), not the cartoon villain (42:22), a scholar even राम respected
+                                            (42:29-42:40), his one vow before a केवली (42:57-43:17), the disguise advice
+                                            (43:29-43:45), "it does not work in the form of राम" (43:47-44:04), the actor and the
+                                            Lord's form (44:10-44:32), the vow kept (44:45-44:57), the burning effigies and
+                                            "how many सीता" (44:57-45:23), "where will enough राम come from" (45:23-45:56),
+                                            "devotees of राम, living like रावण" (45:56), keep the limits (46:00-46:16)
+19. Take one thing, the empty bottle ....... 46:28-47:50 (the talk's "ten days are done" is left out as day-specific)
+20. Stop insisting that you are right ...... 47:50-48:34
+21. Harry says it back, the heart of it ..... the host's words; the closing blessing gathers points from episode 1 and 2
+22. Bridge to forgiveness and outro ......... the user's context for episode 3 (1-guide\series-plan.txt)
+
+WORD FOR WORD FROM THE DEMO (VoiceStudio may reuse the cached audio of an identical line)
+ about 50 lines: Vāsupūjya, eighteen thousand, the start of the stages, the marriage lines, the pun, population, faces fall,
+ the seal, the रावण story core, the empty bottle, "stop insisting that you're right", the outro.
+
+LEFT OUT ON PURPOSE
+- The harsh lines on abortion (33:50-35:08). The script keeps only "regulate the wish, not just the result" (34:15-34:28).
+- The "two separate chapters" remark about a scripture (23:10): not checked against the book.
+- The community notes 48:34-51:44 (processions, shops): event-specific. Kshamavani 51:51-56:00: kept for episode 3.
+- The "today is a great day" remark 20:46 and "ten dharmas are done, tomorrow the time of enjoying begins" 46:16: day-specific.
+- The sit-up-straight practice 32:22-32:50 and the "Jina darshan" lines 31:35-32:03: these are in episode 1.
+
+THINGS TO CHECK BY EAR
+- 43:02-43:17 (the vow; the transcript has a garbled half sentence before it: the script says he took a vow when others
+  around him were taking vows).
+- 44:10-44:32 (the actor on television; "Digambar monks have taken the Lord's form"). The script names no actor.
+- 24:14-24:27, 26:41-26:49 and 29:29-29:42 were re-transcribed (gaps-report.txt, second pass).
+
+VERSION LOG
+ v01-v04  edit rounds 1-4 (edit lists in backups\edit-lists\ep02_edits_N.txt, logs next to them)
+ round 1  more of the talk (stages, senses, marriage, lawyers, secrets, रावण's four gifts, the closing blessing)
+ round 2  fixed the ज्ञानी rule, shorter lines, fillers, the seventy-year-old arrived from episode 1
+ round 3  line splits, the two kinds of food, "take even one small thing"
+ round 4  the "weak mind" stretch arrived from episode 1

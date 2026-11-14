@@ -1,0 +1,87 @@
+=== DO NOT IMPORT — reference / sources only ===
+Notes for episode 1, "Coming Home to Yourself" (Part 1 of the talk). For auditing. Do not feed this file to VoiceStudio.
+Rules: 1-guide\style-guide.txt. People and facts: 1-guide\people-and-facts.txt.
+Source: 2-sources\rahasy-1\transcript\rahasy-1-full-timed.txt (the repaired transcript, timecodes are [m:ss]).
+
+FILES
+- script.txt .......... the script (161 speech lines, about 2,820 words, about 18.3 minutes by the 2.58 words-per-second rule)
+- render-parts\ ........ the same script in 4 text parts (684 / 785 / 686 / 668 words); breaks at "Wait. Do I have to change my
+                         whole life?", "Hit me." and "So is there something simple I can actually try?"
+- backups\ ............. v01-before-ep01_edits_12.txt = the script before the last round (the watch story, 10 Nov 2026);
+                         backups\edit-lists\ = that round's edit list and log. The earlier backups (v01-v11) and edit lists 1-11
+                         were no longer in this folder when round 12 was applied; the tools do not delete files.
+
+WHERE EACH SECTION COMES FROM (script order)
+ 1. Welcome and guest introduction ........ not from the talk. From the post the user pasted; see people-and-facts.txt.
+                                            Lines 1-9 are word for word the demo's intro.
+ 2. Ten virtues, what are we fixing ....... 2:30-3:16 (the talk starts by recalling the nine days); "countless lifetimes,
+                                            one step at a time" 2:45-3:10
+ 3. Passions make truth look false ........ 3:30-4:12; mother scolds 10:27-11:02 ("she wanted your life to be better" 10:42-11:02);
+                                            the complaint to Jinendra 9:41-10:20; not even the Lord or the teacher can help a
+                                            restless mind 9:32-9:41; "sit and look inside" 4:19-4:55
+ 4. Restraint (संयम) ....................... 5:06-6:21 (be kind to the innocent, stop needless harm); the householder promises only
+                                            to stop harm done on purpose, the harm that daily life needs is not asked of him, a
+                                            monk's vow is complete 6:21-6:48; the company you keep 5:26-5:45; a bitter thought
+                                            hurts you all day 7:07-8:00; monks keep the mind clean 8:10-8:24; two sides of
+                                            restraint 8:27-8:37 (transcript garbled there: kept to the general statement)
+ 5. Austerity (तप), the soldier ............ 8:40-9:03
+ 6. Letting go (त्याग), the boy and जलेबी ... 11:34-12:31 (the talk says the old TV ad was on DD1); a temple gives joy only while the
+                                            mind is happy 9:16-9:28
+ 7. Owning nothing (आकिंचन्य), the watch ... 12:31-14:05. The whole story as the Muni recaps it at 12:57-13:42: the watch breaks in
+                                            the servant's hand; night 1 the master cannot sleep (12:57-13:10); night 2 the watch is in nobody's hand, the
+                                            master sleeps soundly and the servant cannot sleep (13:10-13:20); the servant was not sad when it broke but
+                                            was sad when it did not come into his hand (13:20-13:37); the moral 13:38-14:05. The reason for the
+                                            servant's sadness is not in the transcript (the talk only recaps the story). The user told it on 10 Nov 2026: the
+                                            master was going to give the watch to the servant, and the servant became sad when the master said so. The script
+                                            has the master say it the next morning ("Don't worry. I was going to give you that watch anyway"); the
+                                            morning and the words are my wording.
+ 8. What ब्रह्मचर्य is not and is ............ 14:05-15:20 (not just being unmarried; ब्रह्म = the self, not a creator god; no support
+                                            but the self); "many are unmarried and cannot take the vow" 24:44-24:56; "the heart
+                                            of dharma, the highest practice" 17:18-17:28 and 20:33-20:44
+ 9. The present, the camera, tears ........ 15:20-17:15
+10. Two kinds of being alone ............... 17:28-20:24 (kashay-aloneness, the friend who lies, the proud one, the greedy one
+                                            19:21-19:56 (repaired text), एकत्व 18:15-18:41, "not alone" 20:14-20:24)
+11. Where peace is found, the practice ..... "big gatherings ... only Jina darshan teaches that you must leave the outside"
+                                            31:35-32:03; "sit once and see, no business with anyone" 32:03-32:22; the sound
+                                            "ब्रह्म स्वरूपोऽहम्" 32:22-32:50
+12. For everyone else: at least this ....... 37:38-38:10 (give up the unrestrained animal-like life, bind yourself with restraint)
+13. Hold something higher .................. 38:10-39:21 (what "छुड़वाने से नहीं छूटता, पकड़ लो तो छूट जाता है" means; the parents
+                                            example)
+14. Equal vision ........................... 39:21-40:55 (attention on the self so the wrong look cannot arise 39:29-39:49; रूप/स्वरूप
+                                            39:49-39:52; no woman, no man, a conscious being 40:02-40:16; a seat for wrong
+                                            feelings remains while a difference is seen 40:23-40:38; the absorbed monk sees all
+                                            equally 40:39-40:54); रावण looked at the form 39:54-40:00
+15. Closing ................................. the host's recap, the question, the thanks and the outro are the host's own words.
+                                            The Samatva name joke is the host's. Muniraj's "Next time" tease is for episode 2.
+
+WORD FOR WORD FROM THE DEMO (VoiceStudio may reuse the cached audio of an identical line)
+ about 60 lines: the intro, the opening banter, the mother scolding, the Jinendra complaint, restraint, तप, the जलेबी story,
+ the first night of the watch, the "climb", celibacy / ब्रह्म, the camera and tears, the two kinds of aloneness.
+
+LEFT OUT ON PURPOSE
+- The opening invocation 0:07-2:30. The "today is a great day" line 20:46 and the rest of the day-specific remarks.
+- The talk's name "Ayush" (the Muni addresses someone in the audience): the parents example is told with "you".
+- Anything about marriage and the vow until marriage: episode 2.
+- The Ravana story itself: only the first sentence (39:54) appears here; the full story is in episode 2.
+- The unclear sentence at 39:29-39:38 ("आनन्द ... गोवा"): not used.
+
+THINGS TO CHECK BY EAR (machine transcript, see 2-sources\rahasy-1\transcript\gaps-report.txt)
+- 12:57-13:42, the watch story. The talk only recaps it ("yesterday we saw the story"); the master's offer comes from the
+  user, and "next morning" and "Don't worry" are my wording. If the day before tells it differently, tell me.
+- 19:21-19:36 and 24:44-24:56 were re-transcribed; 9:41-10:20 and 38:10-39:07 are in the first pass but read once more by ear.
+- "He took the vow to hold something higher" is the host's summary of 38:10-39:21.
+- 31:04-31:24 ("no time for good talk") is in episode 2 now.
+
+VERSION LOG
+ rounds 1-11 (their backups v01-v11 and edit lists are gone from the folder, see FILES)
+ round 1  added depth (journey, company, clean mind, the scolding, aloneness, the practice, hold something higher)
+ round 2  look inside, the highest practice, Harry says it back, over-long line split
+ round 3  Lord and teacher, "not alone at all", the name joke, a stronger cliffhanger
+ round 4  no Hindi from Harry beyond his list; "yogi" became "monk"
+ round 5  the greedy friend, as the repaired text tells it
+ round 6-7 the seventy-year-old example moved to episode 2; a long line split
+ round 8  the "weak mind" stretch (29:52-31:24) moved to episode 2, where the talk puts it
+ round 9  wording
+ round 10 the whole watch story: both nights and the servant's sadness (12:57-13:42)
+ round 11 Harry: "So the watch never caused the pain. The wanting did."
+ round 12 the watch story with the master's offer (from the user): "I was going to give you that watch anyway"

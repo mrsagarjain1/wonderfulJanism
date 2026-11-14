@@ -1,0 +1,15 @@
+# Audio and video stay on the local disk (large, and the recording is the Muni's own)
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.ogg
+*.mp4
+
+# Old logs, test clips, retakes and one-off scripts
+5-archive/
+
+# Scratch reports and Python caches
+4-tools/_logs/
+__pycache__/
+*.pyc

@@ -1,0 +1,198 @@
+=== DO NOT IMPORT — reference / sources only ===
+Companion notes for the 20-minute script. For auditing only. Do not feed this file to VoiceStudio.
+PATHS (after the restructure of 9 Nov 2026): the file names below are from the old layout. rahasy-1-podcast-script-20min.txt is now script.txt in this folder;
+voxcpm2-parts\ is render-parts\; build\script-backups\ is backups\ (vNN-label.txt); build\*.py tools are in 4-tools\ (see 4-tools\README.txt); old logs are in 5-archive\logs\.
+This folder is called demo: it holds the first, single 20-minute script, kept as the style reference.
+
+FILES
+- rahasy-1-podcast-script-20min.txt ........ master, VoxCPM2 version. Every line starts with a (direction).
+  Host label is whatever the file says (currently Harry). Speaker labels must match the voices in VoiceStudio.
+- voxcpm2-parts\part1-4.txt ................ the same script cut into 4 parts, so a crash costs one part.
+- build\script-backups\ .................... earlier versions.
+- No bracket reaction tags in the master: VoxCPM2 does not render them and would read them aloud.
+  [pause] sits at line ends only.
+
+THE PROFILE "STYLE" BOX DOES NOT KEEP FREE TEXT
+- When a voice profile is saved, VoiceStudio keeps only a fixed list of tags in Style (gender, age, pitch,
+  "whisper", English accents, Chinese dialects) and silently deletes everything else. Prose such as "chatty,
+  relaxed" is dropped, whatever engine is active. Leave the Style box empty.
+- The mood therefore lives in the script itself: every line starts with (relaxed conversational tone, natural pace,
+  <that line's mood>). That text goes straight to VoxCPM2.
+- Avoid the word "teacher" in any direction: it pulls the delivery toward lecturing.
+- Reference clip for Muniraj: 12 s or shorter (VRAM). Audiobook settings: Trim engine silence on, gap between lines about 150 ms.
+
+HOW THE VOICE WAS MADE LESS LIKE DICTATION (version 3)
+- Contractions throughout (it's, don't, you're), shorter lines (Muniraj averages about 20 words, longest 46).
+- Muniraj asks and reacts, the host backchannels and cuts in, and fillers such as "you know", "no?", "right?" are used sparingly.
+- Directions use chatty / casual / thinking-aloud words, not "calm, clear" or "patient".
+- ज्ञानी has no comma before or after it, so it sits in the sentence rhythm.
+
+SOURCE MAP (timecodes approximate, from rahasy-1.srt)
+- Kashayein cloud the truth ........ 03:44-04:20 and 09:35-11:00 (Jinendra complaint 09:35-10:20, mother scolding 10:30-11:34)
+- Samyam, hinsa in the heart ....... 05:50-08:10 (his own bitter-thought line 07:20-08:00)
+- Tap, the soldier ................. 08:27-09:03
+- Tyag, the TV-ad boy and jalebi ... 11:34-12:31
+- Akinchanya, the watch ............ 12:57-14:14
+- Brahma = atma, camera, present ... 14:17-15:15, 15:55-17:03
+- Aloneness, friend who lies ....... 17:33-20:24 (friend who lies 18:56-20:08)
+- Vasupujya, 18,000 sheel .......... 20:48-21:50
+- Ten stages of desire ............. 22:28-22:50
+- Svadar santosh, stri / shri / shri ji ... 26:17-29:31
+- Population and desire ............ 33:10-35:12
+- "Is this really my son?" ......... 35:40-35:56
+- Sheel as a seal .................. 36:36-37:29
+- Ravana and the effigy ............ 39:56-46:28
+- Free empty bottle, one jewel ..... 46:52-47:42
+- Stop insisting you are right ..... 47:50-48:56 (the recording says: let them be wrong, at least you do not become wrong too)
+- Kshamavani verse, maitri with all  52:23-54:51, shop on the other road 54:55-55:00
+- "Join neither side" .............. rahasy-1.txt lines 770-799
+
+VERIFIED ONLINE (earlier research)
+- Brahma = the soul; Uttam Brahmacharya is the tenth Das Lakshan virtue and flows into Kshamavani (JAINA).
+- Vasupujya, 12th Tirthankar, lifelong celibate; the five bala-brahmachari Tirthankar are Vasupujya, Mallinath,
+  Neminath, Parshvanath, Mahavira.
+- Ravana as a vidyadhara and Prati-vasudeva (Prati-narayana) in Vimalasuri's Paumacariya, bound by a vow never
+  to touch an unwilling woman.
+- Digambar (Shauraseni) Kshamavani verse: खम्मामि सव्वजीवाणं, सव्वे जीवा खमंतु मे, मित्ती मे सव्वभूदेसु,
+  वेरं मज्झं ण केणवि.
+
+DELIBERATE CHOICES
+- Day-neutral: no "last day / today / tenth day / Anant Chaturdashi".
+- No opening bow.
+- Hindi and Sanskrit terms in Devanagari, each glossed in English on first use.
+- Muniraj's feelings stay inside a monk's calm: warmth, amusement, tenderness, gravity, humility. No anger or sarcasm.
+- Host sign-off: "Let's begin our conversation in the next one."
+
+GUEST INTRODUCTION (added in version 4, right after the host's two cold-open teaser lines)
+- Seven lines: six by the host, one short humble reaction by Muniraj. Source text: build\intro_v4.txt.
+  Inserted by build\insert_intro.py. Backup from before the insertion:
+  build\script-backups\rahasy-1-podcast-script-20min.v4-before-intro.txt
+- The intro sits in Part 1. The later filler pass (VERSION 6 below) changed all four parts, so re-render all four.
+- Apart from the guest's full Devanagari name in this intro, the host's Devanagari is limited to his joke echo of ज्ञानी and the names मुनिराज (intro and sign-off), रावण and राम.
+
+WHAT THE INTRO CLAIMS, AND HOW EACH CLAIM WAS CHECKED
+VERIFIED
+- A Jain monk called Muni Shri Samatva Sagar Ji Maharaj: Google Play listing of the "Wonderful Jainism" app
+  (com.wonderfuljainism.app, updated 4 Oct 2026). It is the developer's own description.
+- Digambar tradition (the intro itself never says "Digambar"): the talk opens by honouring Acharya Kundkund
+  (SRT 00:02:01) and Samantabhadra (00:02:05), and chants the Navkar with आइरियाणं (00:00:58).
+- "Ocean of equanimity": समत्व = equanimity (from sama, "even, equal"), सागर = ocean. Word meaning only.
+  Read in search-result text for Wikipedia's "Samatva" article and Sanskrit dictionary pages, not on the full pages.
+- "A monk keeps almost nothing: a feather broom, a water pot, scriptures": Wikipedia, "Digambara monk"
+  (feather whisk, water gourd, scripture). "No phone, no wallet" is a conclusion from that list; the article does not
+  mention phones.
+
+UNVERIFIED (one source only; the user chose this version on 8 Nov 2026)
+- He studied engineering.
+- He worked for big international companies in Bangalore and America.
+- He became a monk in his early thirties.
+Source: en.wikipedia.org/wiki/User:Samatvsagarji. This is a user page, not an article. An account with the same name made
+three edits in 23 minutes on 3 April 2024 and cited no source. EverybodyWiki's "Samatva Sagar Ji" copies it, so it is not
+a second source. Searches in Hindi and English (DigJainWiki, Hindi Wikipedia, Hindi news sites) found nothing else about
+him. The talk itself never mentions a job or America. wonderfuljainism.com could not be fetched.
+If any of these three is wrong, rewrite the two intro lines that begin "And here's the twist" and "Then, in his early
+thirties", then run build\split_parts.py again.
+
+LEFT OUT ON PURPOSE
+- From the same user page: birth name, birth date and place, parents, schools, the guru's name, the diksha date and place,
+  the chaturmas places. None of it helps the intro and none of it is confirmed.
+- Exact numbers from the app listing (2,800+ videos). They change.
+- Not the same person, although they show up in searches: Muni Samta Sagar, Samay Sagar, Pranamya Sagar, Tarun Sagar.
+- The host's "weekly screen-time report" and "doomscrolled" lines are his jokes about himself, not claims about the monk.
+- The intro's promise ("the difference between being alone and being lonely") is paid off in the script at
+  "There are two kinds of being alone."
+
+VERSION 6 (8 Nov 2026): HINDI IN DEVANAGARI, NATURAL FILLERS, NO "MOCK-OFFENDED"
+- Backup from before this round: build\script-backups\rahasy-1-podcast-script-20min.v6-before-fillers.txt
+- All 51 edits are listed in build\edits_v6.txt (old text ==> new text) and applied by build\apply_edits.py.
+  The script refuses to change the line count and skips edits that are already applied.
+- Hindi words that were still in Latin letters, now in Devanagari: jalebi -> जलेबी (4 lines), dharma -> धर्म (2 lines),
+  and the spoken name Muniraj -> मुनिराज (host's intro line and sign-off). Speaker labels stay Latin.
+  "Jain" and "Jainism" stay in Latin letters as English words. build\list_words.py lists every Latin-letter word.
+- Natural fillers added to 36 of Muniraj's 94 lines, as plain words (VoxCPM2 takes no tags): um, uh, hmm, you know,
+  I mean, you see, well, ah, actually, see, okay so, and repeated words ("It's, it's training"; "toward, toward discipline").
+  Kept free of fillers on purpose: the one-line punchlines (Same watch. One sleeps, one suffers.), the Kshamavani verse,
+  the mantra lines, the grave रावण passage and the goodbye.
+- Host direction: "mock-offended" removed from the ज्ञानी? Wise one? line (now just "playful").
+- One "today" became "these days", so the script stays day-neutral.
+- Length: 2,984 words, about 20 to 21 minutes (was 2,927 words).
+
+VERSION 7 (8 Nov 2026): ONE DIRECTION REMOVED
+- Muniraj's answer to the pun ("It is! स्त्री, श्री, श्री जी. And that's exactly why the दिगंबर monk...") had the direction
+  (relaxed conversational tone, natural pace, delighted, amused). The user heard it and it sounded wrong, so the line now carries
+  only (relaxed conversational tone, natural pace). It was the only Muniraj line with that exact direction.
+- Only Part 2 changed. Backup: build\script-backups\rahasy-1-podcast-script-20min.v7-before-mood-removal.txt
+- Muniraj lines that still say "delighted" in their direction: 3. Lines that still say "amused": 10.
+
+VERSION 8 (8 Nov 2026): SHORTER INTRO, RASATMAK VOICE FOR MUNIRAJ, LAUGHS
+- Backup from before this round: build\script-backups\rahasy-1-podcast-script-20min.v8-before-intro-trim.txt
+- Edits are in build\apply_v8.py and build\edits_v8.txt. Re-running is safe.
+- The user said the intro was too big, so the host's two cold-open teaser lines were removed ("Okay, so before we even start..."
+  and "And the big final teaching..."). The script now opens with the guest introduction, about one minute. The guest introduction
+  described under version 4 above is therefore the very first thing in the script, and build\insert_intro.py no longer finds
+  its anchor (that is fine, do not re-run it).
+- The host's later line "Alright. You promised me a demon at the top of this show" pointed back at the removed teaser, so it now
+  sets the demon up itself: "Now, the demon. रावण. Every year there's a festival where people burn his giant effigy..."
+- The host's line "ज्ञानी? Wise one? I literally just told you I know nothing!" has NO direction at all, at the user's request.
+  It is the only such line. split_parts.py and verify_parts.py were changed so a line without a direction still counts as
+  a speech line. Do not run build\add_baseline.py again: it would put a direction back on that line.
+- "Rasatmak" voice for Muniraj (the user's words: melodious, soulful, expressive): all 94 Muniraj lines now start
+  (melodious, soulful, expressive voice, natural pace, <mood>) instead of (relaxed conversational tone, natural pace, <mood>).
+  The host keeps the old baseline. The voice-profile Style box would drop this text, so it lives in the lines.
+  Audible effect not yet confirmed by the user.
+- Laughs for Muniraj on 16 lines, typed as plain words (VoxCPM2 has no laugh tag): Ha ha!, Heh., Hehe., Ha ha ha!
+  The user had deleted the "Ha!" from "Then you're exactly the right person ज्ञानी." himself; that was left as he made it.
+- Length: 2,955 words, 175 speech lines, about 20 to 21 minutes. Parts: 59, 51, 33 and 32 lines.
+
+VERSION 9 (9 Nov 2026): CALMER HOST, SOFTER LAUGHS, NAME MIX, SERIES FRAMING
+- Backup from before this round: build\script-backups\rahasy-1-podcast-script-20min.v9-before-tone-pass.txt
+- Edits are in build\apply_v9.py and build\edits_v9.txt. Re-running is safe.
+- Host (the user said he felt "hippy", too expressive): baseline changed from (relaxed conversational tone, natural pace, <mood>)
+  to (natural conversational tone, natural pace, understated, <mood>). "relaxed" is gone. His moods are now mild ones only, at most two
+  per line (curious, thoughtful, interested, amused, light, warm). Strong ones (excited, amazed, stunned, moved, sighing, soft, awed,
+  mischievous, laughing, gasping) were removed or replaced. Exclamation marks in his lines became periods (8 lines), and "Whoa",
+  "Wow" and "Oof" were softened. The ज्ञानी? line still has no direction.
+- Muniraj's laughs: the loud "Ha ha!" became a soft "Heh." or "Heh heh." with no exclamation mark. "laughing" in his directions
+  became "smiling" (10 lines) and "delighted" became "pleased".
+- Muniraj now addresses the host by name as well as ज्ञानी: ज्ञानी 6 times, Harry 5 times, never with a comma next to either.
+  ज्ञानी stays where Harry would read oddly without a comma ("Most people do Harry", "The scolding never changed Harry").
+  If the host label is renamed, change those five spoken names too (Muniraj lines that contain Harry).
+- Series framing. New first line: "Welcome to Inner Science, a new series where the mystery reveals itself. This is episode one."
+  New outro (3 lines) replaces the old sign-off. It starts with "Let's continue the conversation in episode 2 of Inner Science,
+  where we talk about the true meaning of क्षमावाणी पर्व, the Festival of Forgiveness" and then gives the episode 2 message.
+  The gloss "which means forgive me" after मिच्छामि दुक्कडम् is the assistant's addition, for listeners who do not know the phrase.
+- Episode 2 context supplied by the user: forgiveness should not be just a yearly ritual where we say Michhami Dukkadam; it must come
+  from within. We need the courage to accept our mistakes, sincerely ask others for forgiveness and genuinely forgive those who hurt us.
+  True forgiveness means letting go of anger, ego, hatred and resentment and replacing them with love, compassion and understanding.
+  The purpose of Kshamavani is not one day of celebration but making forgiveness part of everyday life, toward inner peace and
+  self-purification.
+- Length: 3,051 words, 178 speech lines, about 20 to 22 minutes. Parts: 60, 51, 33 and 34 lines. All four parts changed.
+
+VERSION 10 (9 Nov 2026): CAREER FACTS IN THE GUEST INTRODUCTION   (supersedes the "UNVERIFIED" list under version 4)
+- Backup from before this round: build\script-backups\rahasy-1-podcast-script-20min.v10-before-career-facts.txt
+- Edit: build\edits_v10.txt, applied with build\apply_edit_list.py (a general tool: py -3.12 apply_edit_list.py <edits file> <log file>).
+- Source: a social-media post the user pasted (author and link unknown): a monk who gave up his Motorola, Google and Qualcomm jobs
+  and a bright career in the US. Ankur Jain, an electronics engineer, did his MS from BITS Pilani, worked at Motorola, became a Google
+  employee after the 2012 acquisition, moved to San Diego, California to join Qualcomm, had fast cars like a Mustang, and then one day
+  left everything in the US, returned to India and became a Jain monk.
+- Now in the intro (Harry): electronics engineer; master's from BITS पिलानी; worked at Motorola; became a Google employee when Google
+  bought Motorola's phone business in 2012; moved to San Diego to join Qualcomm; fast cars like a Mustang; a bright career in America;
+  in his early thirties he left everything, came back to India and became a monk.
+- Checked: Google completed its purchase of Motorola Mobility on 22 May 2012 (Wikipedia, "Motorola Mobility"). Everything else about
+  him rests on the post. The post's name "Ankur Jain" matches the birth name on the Wikipedia user page, and the timeline fits it.
+  Searches found no independent source; other Ankur Jains in the results are different people.
+- Left out on purpose: his earlier name; "supercars" (a Mustang is a fast car, not a supercar); Bangalore (the post does not say it).
+- The intro is now the first 9 speech lines: 206 words, about 79 seconds (it was about 60 before this round).
+
+VERSION 11 (9 Nov 2026): ज्ञानी INSIDE ITS SENTENCE
+- Backup: build\script-backups\rahasy-1-podcast-script-20min.v11-before-gyani-flow.txt. Edit: build\edits_v11.txt.
+- The user said ज्ञानी "feels forced, it should be in the flow without break". In the 17:2x render (measured with Whisper word times)
+  ज्ञानी lasted 0.36 to 0.60 s, while Muniraj's "Harry", also two syllables, lasted 0.20 to 0.30 s, and all uses ended a sentence.
+- Now ज्ञानी always has words after it and no punctuation on either side:
+    "Then you're exactly the right ज्ञानी for the job."
+    "Most people do ज्ञानी so don't worry about it."
+    "But ज्ञानी look honestly into your own mind. How many सीता..."
+  The user had already changed most of the other ज्ञानी to Harry (7 Harry, 3 ज्ञानी). Harry's joke echo "ज्ञानी? Wise one?" is unchanged.
+- Not tested by ear: the user asked for script edits only, and a voice test that was running in the background was stopped.
+  If it still sounds forced, the next thing to try is Latin spelling (Gyani), which needs a listen first.
+- Script now: 179 speech lines, 3,096 words, about 21 minutes. Parts: 61, 51, 33 and 34 lines (text files only).

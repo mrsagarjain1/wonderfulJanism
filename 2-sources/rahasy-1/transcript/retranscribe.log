@@ -1,0 +1,124 @@
+[setup] CUDA DLL dir: C:\Users\user\AppData\Local\Programs\Python\Python312\Lib\site-packages\nvidia\cublas\bin
+[setup] CUDA DLL dir: C:\Users\user\AppData\Local\Programs\Python\Python312\Lib\site-packages\nvidia\cudnn\bin
+[plan] 30 suspect blocks (16.3 min) in 12 ranges
+[plan]   13:10-14:14  blocks 234-235
+[plan]   17:41-18:46  blocks 317-318
+[plan]   22:49-23:21  blocks 392-392
+[plan]   29:42-33:01  blocks 531-536
+[plan]   33:33-34:04  blocks 541-541
+[plan]   37:29-39:07  blocks 591-593
+[plan]   39:21-39:56  blocks 601-601
+[plan]   41:17-45:36  blocks 634-641
+[plan]   45:56-46:28  blocks 643-643
+[plan]   47:50-48:56  blocks 683-684
+[plan]   51:04-51:37  blocks 718-718
+[plan]   51:51-52:53  blocks 721-722
+[audio] decoding with ffmpeg -> 16 kHz mono float32
+[audio] rahasy-1-original.mp3: 3414.8 s
+[model] loading large-v3 on cuda (float16)
+[model] ready
+[plan] 102 pieces to transcribe
+[piece   1/102] range  1  13:10-13:20   9.7s  103 chars  10.6 chars/s
+[piece   2/102] range  1  13:20-13:31  10.6s   93 chars   8.8 chars/s
+[piece   3/102] range  1  13:31-13:42  11.3s  148 chars  13.1 chars/s
+[piece   4/102] range  1  13:42-13:50   7.8s   86 chars  11.0 chars/s
+[piece   5/102] range  1  13:50-14:01  11.2s  123 chars  11.0 chars/s
+[piece   6/102] range  1  14:01-14:14  13.2s  121 chars   9.1 chars/s
+[piece   7/102] range  2  17:41-17:51   9.9s  153 chars  15.4 chars/s
+[piece   8/102] range  2  17:51-18:02  11.3s  156 chars  13.8 chars/s
+[piece   9/102] range  2  18:02-18:10   7.5s   54 chars   7.2 chars/s
+[piece  10/102] range  2  18:10-18:18   7.8s   85 chars  10.9 chars/s
+[piece  11/102] range  2  18:18-18:26   8.4s   76 chars   9.0 chars/s
+[piece  12/102] range  2  18:26-18:34   7.5s   96 chars  12.8 chars/s
+[piece  13/102] range  2  18:34-18:46  12.5s  102 chars   8.1 chars/s
+[piece  14/102] range  3  22:49-23:00  10.5s  106 chars  10.1 chars/s
+[piece  15/102] range  3  23:00-23:10  10.2s  115 chars  11.3 chars/s
+[piece  16/102] range  3  23:10-23:21  11.5s   88 chars   7.6 chars/s
+[piece  17/102] range  4  29:42-29:52   9.4s   76 chars   8.1 chars/s
+[piece  18/102] range  4  29:52-30:03  11.4s  138 chars  12.1 chars/s
+[piece  19/102] range  4  30:03-30:14  11.0s  140 chars  12.7 chars/s
+[piece  20/102] range  4  30:14-30:25  10.5s  118 chars  11.3 chars/s
+[piece  21/102] range  4  30:25-30:35  10.7s  110 chars  10.3 chars/s
+[piece  22/102] range  4  30:35-30:45  10.0s  125 chars  12.6 chars/s
+[piece  23/102] range  4  30:45-30:55   9.4s  101 chars  10.7 chars/s
+[piece  24/102] range  4  30:55-31:04   9.3s  106 chars  11.4 chars/s
+[piece  25/102] range  4  31:04-31:15  11.2s  182 chars  16.3 chars/s
+[piece  26/102] range  4  31:15-31:24   9.3s  106 chars  11.4 chars/s
+[piece  27/102] range  4  31:24-31:35  10.4s  111 chars  10.7 chars/s
+[piece  28/102] range  4  31:35-31:43   7.9s  116 chars  14.7 chars/s
+[piece  29/102] range  4  31:43-31:51   8.8s  127 chars  14.5 chars/s
+[piece  30/102] range  4  31:51-32:03  11.4s  139 chars  12.2 chars/s
+[piece  31/102] range  4  32:03-32:14  11.3s   71 chars   6.3 chars/s
+[piece  32/102] range  4  32:14-32:22   8.1s   98 chars  12.1 chars/s
+[piece  33/102] range  4  32:22-32:33  10.6s   54 chars   5.1 chars/s
+[piece  34/102] range  4  32:33-32:42   9.1s   49 chars   5.4 chars/s
+[piece  35/102] range  4  32:42-32:53  11.5s  123 chars  10.7 chars/s
+[piece  36/102] range  4  32:53-33:01   7.2s   84 chars  11.6 chars/s
+[piece  37/102] range  5  33:33-33:44  11.4s  114 chars  10.0 chars/s
+[piece  38/102] range  5  33:44-33:54  10.0s  120 chars  12.0 chars/s
+[piece  39/102] range  5  33:54-34:04   9.6s  102 chars  10.6 chars/s
+[piece  40/102] range  6  37:29-37:38   9.0s   69 chars   7.7 chars/s
+[piece  41/102] range  6  37:38-37:50  11.5s  144 chars  12.5 chars/s
+[piece  42/102] range  6  37:50-37:59   9.7s   82 chars   8.5 chars/s
+[piece  43/102] range  6  37:59-38:10  10.8s  121 chars  11.2 chars/s
+[piece  44/102] range  6  38:10-38:19   8.7s  112 chars  12.9 chars/s
+[piece  45/102] range  6  38:19-38:27   8.4s   30 chars   3.6 chars/s
+[piece  46/102] range  6  38:27-38:37  10.0s   86 chars   8.6 chars/s
+[piece  47/102] range  6  38:37-38:46   8.8s   98 chars  11.1 chars/s
+[piece  48/102] range  6  38:46-38:56  10.2s  142 chars  13.9 chars/s
+[piece  49/102] range  6  38:56-39:07  10.7s  174 chars  16.3 chars/s
+[piece  50/102] range  7  39:21-39:29   8.5s   68 chars   8.0 chars/s
+[piece  51/102] range  7  39:29-39:38   8.7s   79 chars   9.1 chars/s
+[piece  52/102] range  7  39:38-39:49  11.3s  166 chars  14.6 chars/s
+[piece  53/102] range  7  39:49-39:56   6.9s   45 chars   6.5 chars/s
+[piece  54/102] range  8  41:17-41:25   8.8s   68 chars   7.7 chars/s
+[piece  55/102] range  8  41:25-41:35   9.8s  107 chars  10.9 chars/s
+[piece  56/102] range  8  41:35-41:43   8.3s   72 chars   8.7 chars/s
+[piece  57/102] range  8  41:43-41:51   7.5s   75 chars  10.0 chars/s
+[piece  58/102] range  8  41:51-42:00   8.7s   80 chars   9.2 chars/s
+[piece  59/102] range  8  42:00-42:10  10.6s  135 chars  12.7 chars/s
+[piece  60/102] range  8  42:10-42:22  11.2s  113 chars  10.1 chars/s
+[piece  61/102] range  8  42:22-42:29   7.7s   70 chars   9.1 chars/s
+[piece  62/102] range  8  42:29-42:40  10.8s  126 chars  11.6 chars/s
+[piece  63/102] range  8  42:40-42:48   8.3s   88 chars  10.6 chars/s
+[piece  64/102] range  8  42:48-42:57   8.8s   84 chars   9.6 chars/s
+[piece  65/102] range  8  42:57-43:07   9.8s  143 chars  14.5 chars/s
+[piece  66/102] range  8  43:07-43:17  10.5s  110 chars  10.5 chars/s
+[piece  67/102] range  8  43:17-43:29  11.5s  106 chars   9.2 chars/s
+[piece  68/102] range  8  43:29-43:38   8.6s   87 chars  10.1 chars/s
+[piece  69/102] range  8  43:38-43:47  10.0s  130 chars  13.0 chars/s
+[piece  70/102] range  8  43:47-43:59  11.4s  100 chars   8.8 chars/s
+[piece  71/102] range  8  43:59-44:10  11.4s  112 chars   9.8 chars/s
+[piece  72/102] range  8  44:10-44:22  11.5s   98 chars   8.5 chars/s
+[piece  73/102] range  8  44:22-44:29   7.7s  115 chars  14.9 chars/s
+[piece  74/102] range  8  44:29-44:40  10.4s  125 chars  12.0 chars/s
+[piece  75/102] range  8  44:40-44:49   8.9s  119 chars  13.3 chars/s
+[piece  76/102] range  8  44:49-44:57   8.6s   93 chars  10.8 chars/s
+[piece  77/102] range  8  44:57-45:05   7.8s   91 chars  11.7 chars/s
+[piece  78/102] range  8  45:05-45:15  10.1s   90 chars   8.9 chars/s
+[piece  79/102] range  8  45:15-45:23   7.5s   54 chars   7.2 chars/s
+[piece  80/102] range  8  45:23-45:32   9.6s   84 chars   8.8 chars/s
+[piece  81/102] range  8  45:32-45:36   4.0s   38 chars   9.6 chars/s
+[piece  82/102] range  9  45:56-46:06   9.2s  112 chars  12.2 chars/s
+[piece  83/102] range  9  46:06-46:16  10.7s  148 chars  13.8 chars/s
+[piece  84/102] range  9  46:16-46:28  12.1s  102 chars   8.5 chars/s
+[piece  85/102] range 10  47:50-48:00  10.0s   70 chars   7.0 chars/s
+[piece  86/102] range 10  48:00-48:09   9.1s  104 chars  11.4 chars/s
+[piece  87/102] range 10  48:09-48:18   9.1s  107 chars  11.8 chars/s
+[piece  88/102] range 10  48:18-48:28   9.9s  111 chars  11.2 chars/s
+[piece  89/102] range 10  48:28-48:39  11.0s  105 chars   9.6 chars/s
+[piece  90/102] range 10  48:39-48:48   8.8s  103 chars  11.7 chars/s
+[piece  91/102] range 10  48:48-48:56   8.1s  103 chars  12.7 chars/s
+[piece  92/102] range 11  51:04-51:14  10.0s   68 chars   6.8 chars/s
+[piece  93/102] range 11  51:14-51:22   8.0s  135 chars  16.8 chars/s
+[piece  94/102] range 11  51:22-51:32  10.4s   96 chars   9.2 chars/s
+[piece  95/102] range 11  51:32-51:37   5.3s   66 chars  12.3 chars/s
+[piece  96/102] range 12  51:51-52:00   9.7s  113 chars  11.6 chars/s
+[piece  97/102] range 12  52:00-52:09   8.3s   82 chars   9.9 chars/s
+[piece  98/102] range 12  52:09-52:19   9.7s  116 chars  11.9 chars/s
+[piece  99/102] range 12  52:19-52:28   9.7s  120 chars  12.4 chars/s
+[piece 100/102] range 12  52:28-52:38   9.4s  138 chars  14.6 chars/s
+[piece 101/102] range 12  52:38-52:49  11.5s  145 chars  12.6 chars/s
+[piece 102/102] range 12  52:49-52:53   3.8s   36 chars   9.6 chars/s
+[done] 102 pieces in 277 s
+[EXIT ok]

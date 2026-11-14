@@ -1,0 +1,192 @@
+{
+ "ranges": [
+  {
+   "start": 150.07,
+   "end": 165.78,
+   "blocks": []
+  },
+  {
+   "start": 1161.27,
+   "end": 1176.23,
+   "blocks": []
+  },
+  {
+   "start": 1454.55,
+   "end": 1467.69,
+   "blocks": []
+  },
+  {
+   "start": 1601.77,
+   "end": 1609.37,
+   "blocks": []
+  },
+  {
+   "start": 1769.69,
+   "end": 1782.77,
+   "blocks": []
+  }
+ ],
+ "pieces": [
+  {
+   "range": 1,
+   "start": 150.07,
+   "end": 160.73,
+   "segments": [
+    {
+     "start": 150.07,
+     "end": 160.69,
+     "text": "हुआ हुआ हुआ हुआ है",
+     "avg_logprob": -0.549,
+     "no_speech_prob": 0.884,
+     "compression_ratio": 2.0
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 160.73,
+   "end": 165.78,
+   "segments": [
+    {
+     "start": 160.73,
+     "end": 165.75,
+     "text": "विकद कुछ दिनों से",
+     "avg_logprob": -0.158,
+     "no_speech_prob": 0.768,
+     "compression_ratio": 0.94
+    }
+   ]
+  },
+  {
+   "range": 2,
+   "start": 1161.27,
+   "end": 1169.41,
+   "segments": [
+    {
+     "start": 1161.27,
+     "end": 1163.57,
+     "text": "कई लोग होते हैं अगर गाड़ी जाना होना",
+     "avg_logprob": -0.059,
+     "no_speech_prob": 0.145,
+     "compression_ratio": 1.84
+    },
+    {
+     "start": 1163.57,
+     "end": 1164.87,
+     "text": "तो जाने के लिए तैयार है",
+     "avg_logprob": -0.059,
+     "no_speech_prob": 0.145,
+     "compression_ratio": 1.84
+    },
+    {
+     "start": 1164.87,
+     "end": 1167.37,
+     "text": "और जैसे कहीं पे कुछ",
+     "avg_logprob": -0.059,
+     "no_speech_prob": 0.145,
+     "compression_ratio": 1.84
+    },
+    {
+     "start": 1167.37,
+     "end": 1168.53,
+     "text": "पेमेंट की बात आती है",
+     "avg_logprob": -0.059,
+     "no_speech_prob": 0.145,
+     "compression_ratio": 1.84
+    }
+   ]
+  },
+  {
+   "range": 2,
+   "start": 1169.41,
+   "end": 1176.23,
+   "segments": [
+    {
+     "start": 1169.41,
+     "end": 1176.07,
+     "text": "तो धीरे से खिसक जाएंगे, ऐसे लोग जीवन में कुछ नहीं कर पाएंगे, जो मित्र के साथ में हो धीरे से",
+     "avg_logprob": -0.047,
+     "no_speech_prob": 0.014,
+     "compression_ratio": 1.79
+    }
+   ]
+  },
+  {
+   "range": 3,
+   "start": 1454.55,
+   "end": 1467.69,
+   "segments": [
+    {
+     "start": 1454.55,
+     "end": 1467.69,
+     "text": "जीने जाने हैं लेकिन जिस तरह किसे आप परिशान हो जाते हैं जिस तरह से आपके अंदर वासनाएं होती हैं ये बहुत अच्छा है कि हमारा जीवन जिस लक्ष को लेकर चला है उस लक्ष",
+     "avg_logprob": -0.048,
+     "no_speech_prob": 0.131,
+     "compression_ratio": 2.28
+    }
+   ]
+  },
+  {
+   "range": 4,
+   "start": 1601.77,
+   "end": 1609.37,
+   "segments": [
+    {
+     "start": 1601.77,
+     "end": 1609.35,
+     "text": "के बंधन में मान दिया जाता था और सब पंचों के बीच में सारे पंचों के बीच में शादी के संसकार होते थे कि भाई इन दो का",
+     "avg_logprob": -0.059,
+     "no_speech_prob": 0.309,
+     "compression_ratio": 2.17
+    }
+   ]
+  },
+  {
+   "range": 5,
+   "start": 1769.69,
+   "end": 1782.77,
+   "segments": [
+    {
+     "start": 1769.69,
+     "end": 1773.15,
+     "text": "एक छोटे से छोटे उपद्रव यदि कुछ होते हैं",
+     "avg_logprob": -0.095,
+     "no_speech_prob": 0.014,
+     "compression_ratio": 2.32
+    },
+    {
+     "start": 1773.15,
+     "end": 1776.21,
+     "text": "तो कहीं न कहीं धन संपत्ती वैभाव के पीछे होते हैं",
+     "avg_logprob": -0.095,
+     "no_speech_prob": 0.014,
+     "compression_ratio": 2.32
+    },
+    {
+     "start": 1776.21,
+     "end": 1777.87,
+     "text": "और मूल कहीं कारण होता है",
+     "avg_logprob": -0.095,
+     "no_speech_prob": 0.014,
+     "compression_ratio": 2.32
+    },
+    {
+     "start": 1777.87,
+     "end": 1780.53,
+     "text": "तो वह कार्य होता है इस ती का राग",
+     "avg_logprob": -0.095,
+     "no_speech_prob": 0.014,
+     "compression_ratio": 2.32
+    },
+    {
+     "start": 1780.53,
+     "end": 1782.79,
+     "text": "मन में वास्माओ का राग",
+     "avg_logprob": -0.095,
+     "no_speech_prob": 0.014,
+     "compression_ratio": 2.32
+    }
+   ]
+  }
+ ]
+}

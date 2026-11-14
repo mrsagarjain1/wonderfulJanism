@@ -1,0 +1,39 @@
+SERIES PLAN: Inner Science
+"A new series where the mystery reveals itself."
+Two voices: Harry (host, knows nothing about Jainism) and Muniraj (Muni Shri Samatva Sagar Ji, first person).
+Each episode: about 20 minutes, about 3,000 words, rendered in 4 parts. Style rules: style-guide.txt.
+
+EPISODES  (numbering confirmed by the user on 9 Nov 2026; titles are placeholders)
+  demo   The whole talk in one 20-minute script. Style reference, not part of the release numbering.
+         Folder: 3-episodes\demo
+  ep01   "Coming Home to Yourself"      Source: 2-sources\rahasy-1, SRT 2:30-20:44, plus 31:35-32:50, 37:38-40:55.
+         Keeps the welcome and the guest intro. Ends on the question "Does anyone actually pull this off?"
+         Folder: 3-episodes\ep01-coming-home-to-yourself
+         Status: script written 9 Nov 2026, about 2,820 words, about 18.3 minutes. Not yet rendered.
+  ep02   "Purity in Real Life"          Source: SRT 20:46-31:24, 33:01-37:34, 40:55-48:34 (what ep01 does not take).
+         Opens with a short welcome back. Ends with the tease for episode 3.
+         Folder: 3-episodes\ep02-purity-in-real-life
+         Status: script written 9 Nov 2026, about 2,530 words, about 16.4 minutes. Not yet rendered.
+  Why not 20 minutes each: the talk holds about 34 minutes of content at this depth. To reach 20 minutes in both, more
+  material has to come in: for example the talk's own Kshamavani part (51:51-56:53, about 4 minutes) at the end of ep02.
+  ep03   Kshamavani (Festival of Forgiveness). The user will send the material ("I will give you episode 3 later").
+         The talk's own Kshamavani part (SRT 51:21-56:00) is left for it. The demo already holds a short Kshamavani
+         passage (the Prakrit verse, maitri with all beings), so do not repeat it word for word.
+         Folder: 3-episodes\ep03-kshamavani (create it when the material arrives)
+  Left out of ep01 and ep02: the community notes (SRT 48:56-51:21) and the harsh abortion lines.
+
+FRAMING LINES (Harry speaks them)
+  Episode 1 opens:  "Welcome to Inner Science, a new series where the mystery reveals itself. This is episode one."
+  Every episode ends: "Let's continue the conversation in episode N of Inner Science, where we talk about <next topic>",
+                      then a short summary of that topic (the user supplies the context).
+
+THE USER'S CONTEXT FOR EPISODE 3 (also the base for the tease at the end of episode 2)
+  The true meaning of क्षमावाणी पर्व, the Festival of Forgiveness. Forgiveness should not be a yearly ritual where we only say
+  मिच्छामि दुक्कडम्; it must come from within. We need the courage to accept our mistakes, sincerely ask others for forgiveness,
+  and genuinely forgive those who hurt us. True forgiveness means letting go of anger, ego, hatred and resentment and replacing
+  them with love, compassion and understanding. The purpose of Kshamavani is not one day of celebration but making forgiveness
+  part of everyday life, toward inner peace and self-purification.
+
+NEXT DISCOURSES
+  A new talk gets its own folder 2-sources\rahasy-2 (same shape as rahasy-1) and new episode folders in 3-episodes.
+  Run 4-tools\ingest\transcribe.py, then srt_gaps2.py: re-transcribe any cut-off blocks before writing from the transcript.

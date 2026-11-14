@@ -1,0 +1,22 @@
+[setup] CUDA DLL dir: C:\Users\user\AppData\Local\Programs\Python\Python312\Lib\site-packages\nvidia\cublas\bin
+[setup] CUDA DLL dir: C:\Users\user\AppData\Local\Programs\Python\Python312\Lib\site-packages\nvidia\cudnn\bin
+[plan] 5 ranges from thin-ranges.json
+[plan]   2:30-2:45
+[plan]   19:21-19:36
+[plan]   24:14-24:27
+[plan]   26:41-26:49
+[plan]   29:29-29:42
+[audio] decoding with ffmpeg -> 16 kHz mono float32
+[audio] rahasy-1-original.mp3: 3414.8 s
+[model] loading large-v3 on cuda (float16)
+[model] ready
+[plan] 7 pieces to transcribe
+[piece   1/7] range  1  2:30-2:40  10.7s   18 chars   1.7 chars/s
+[piece   2/7] range  1  2:40-2:45   5.1s   17 chars   3.4 chars/s
+[piece   3/7] range  2  19:21-19:29   8.1s  100 chars  12.3 chars/s
+[piece   4/7] range  2  19:29-19:36   6.8s   91 chars  13.3 chars/s
+[piece   5/7] range  3  24:14-24:27  13.1s  155 chars  11.8 chars/s
+[piece   6/7] range  4  26:41-26:49   7.6s  112 chars  14.7 chars/s
+[piece   7/7] range  5  29:29-29:42  13.1s  168 chars  12.8 chars/s
+[done] 7 pieces in 21 s
+[EXIT ok]

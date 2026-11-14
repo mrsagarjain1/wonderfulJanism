@@ -1,0 +1,43 @@
+PEOPLE AND FACTS (internal, not for import)
+
+HOST: Harry
+  An ordinary curious listener who knows almost nothing about Jainism. Understated, lightly funny about his own ignorance.
+  Says almost no Hindi (see style-guide.txt). Every term, story and doctrinal fact comes from Muniraj.
+
+GUEST: Muniraj = Muni Shri Samatva Sagar Ji Maharaj (मुनि श्री समत्व सागर जी महाराज), a Digambar muni, voiced in the first person.
+  Harry calls him मुनिराज.
+
+WHAT THE SCRIPTS MAY SAY ABOUT HIM
+  Approved by the user on 8-9 Nov 2026. Source of the career facts: a social-media post the user pasted (author unknown,
+  not independently verified).
+  - An electronics engineer, with a master's from BITS पिलानी. Worked at Motorola; became a Google employee when Google bought
+    Motorola's phone business in 2012 (Google completed that purchase on 22 May 2012, Wikipedia "Motorola Mobility").
+    Moved to San Diego to join Qualcomm. Had fast cars, like a Mustang. A bright career in America.
+    In his early thirties he left everything, came back to India, and became a monk.
+  - His name means "ocean of equanimity": समत्व = equanimity (sama, "even, equal"), सागर = ocean.
+  - A Digambar monk keeps almost nothing: a feather broom, a water pot, scriptures. ("No phone, no wallet" is a deduction from
+    that rule, not a sourced statement about him.)
+  - Digambar: the talk's opening honours Acharya Kundkund, Samantabhadra, Acharya Virag Sagar Ji and Acharya Vishuddh Sagar Ji
+    and chants the Navkar with आइरियाणं, the Digambar form (rahasy-1.srt 00:00:58-00:02:21). An invocation honours many people,
+    so this does not name his own guru.
+  - He says in the talk that reacting quickly is a sign of a weak mind (rahasy-1-full.srt about 30:13-30:45).
+  The guest intro is in 3-episodes\demo and goes into ep01. Do not repeat it in ep02.
+
+LEFT OUT ON PURPOSE
+  His earlier (pre-monk) name, the word "supercars", and Bangalore (the post does not say it).
+  Everything on the Wikipedia user page User:Samatvsagarji (one weak source, no references): birth date and place, parents,
+  schools, guru, diksha date and place, chaturmas places. It stays out of the audio unless the user confirms a detail.
+  The web search for him is finished. Ask the user for facts; do not search again.
+
+DOCTRINE ALREADY CHECKED (reusable; always check against the transcript before use)
+  - In uttam brahmacharya, "Brahma" means the self/ātmā, not a creator god. Jainism has no creator God.
+  - Vāsupūjya, the 12th Tīrthankar, is the first of the five lifelong-celibate Tirthankar. The Digambar five: Vāsupūjya, Mallinātha,
+    Neminātha, Pārśvanātha, Mahāvīra.
+  - In the Jain Rāmāyaṇa (Digambar Padmapurāṇa) Rāvaṇa is a noble vidyādhara and Prati-nārāyaṇa, not the villain of Vālmīki's story.
+    He is bound by a vow never to approach an unwilling woman, so when he disguised himself as Rāma his corrupt intent dissolved
+    and he never violated Sītā.
+  - The Kamaṭha upasarga / forgiveness story belongs to Lord Pārśvanāth (23rd Tīrthankar), not Mahāvīra.
+  - Kshamavani verse in the Digambar (Shauraseni) form the talk chants:
+    खम्मामि सव्वजीवाणं, सव्वे जीवा खमंतु मे, मित्ती मे सव्वभूदेसु, वेरं मज्झं ण केणवि
+  - Maitri prayer: "Maitrī bhāv jagat mein mera, sab jīvon se nitya rahe": friendship with ALL beings.
+  - Forms: Tirthankar (no English plural), kashayein, brahmachari (same singular and plural).
