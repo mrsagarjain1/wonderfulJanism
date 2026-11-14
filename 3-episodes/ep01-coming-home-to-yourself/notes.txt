@@ -5,11 +5,7 @@ Source: 2-sources\rahasy-1\transcript\rahasy-1-full-timed.txt (the repaired tran
 
 FILES
 - script.txt .......... the script (161 speech lines, about 2,820 words, about 18.3 minutes by the 2.58 words-per-second rule)
-- render-parts\ ........ the same script in 4 text parts (684 / 785 / 686 / 668 words); breaks at "Wait. Do I have to change my
-                         whole life?", "Hit me." and "So is there something simple I can actually try?"
-- backups\ ............. v01-before-ep01_edits_12.txt = the script before the last round (the watch story, 14 Nov 2026);
-                         backups\edit-lists\ = that round's edit list and log. The earlier backups (v01-v11) and edit lists 1-11
-                         were no longer in this folder when round 12 was applied; the tools do not delete files.
+- Versions: git history from the first commit on (14 Nov 2026). The numbered backups and render parts of rounds 1-12 were dropped.
 
 WHERE EACH SECTION COMES FROM (script order)
  1. Welcome and guest introduction ........ not from the talk. From the post the user pasted; see people-and-facts.txt.
@@ -73,7 +69,7 @@ THINGS TO CHECK BY EAR (machine transcript, see 2-sources\rahasy-1\transcript\ga
 - 31:04-31:24 ("no time for good talk") is in episode 2 now.
 
 VERSION LOG
- rounds 1-11 (their backups v01-v11 and edit lists are gone from the folder, see FILES)
+ rounds 1-12 were made before the first git commit; their backups and edit lists were dropped, git history starts after round 12
  round 1  added depth (journey, company, clean mind, the scolding, aloneness, the practice, hold something higher)
  round 2  look inside, the highest practice, Harry says it back, over-long line split
  round 3  Lord and teacher, "not alone at all", the name joke, a stronger cliffhanger

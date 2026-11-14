@@ -61,26 +61,6 @@ def spoken(line):
     return TAG.sub(" ", l).strip()
 
 
-def title_of(text):
-    for l in text.splitlines():
-        if l.startswith("# "):
-            return l[2:].strip()
-    return "Untitled"
-
-
-def next_backup_path(ep, label):
-    bdir = ep / "backups"
-    bdir.mkdir(exist_ok=True)
-    nums = []
-    for p in bdir.glob("v*.txt"):
-        m = re.match(r"v(\d+)", p.name)
-        if m:
-            nums.append(int(m.group(1)))
-    n = (max(nums) + 1) if nums else 1
-    safe = re.sub(r"[^A-Za-z0-9._-]+", "-", label).strip("-") or "backup"
-    return bdir / f"v{n:02d}-{safe}.txt"
-
-
 def report(name, lines, ep=None):
     """Print the report and keep a copy in 4-tools/_logs/<name>.log"""
     LOGS.mkdir(parents=True, exist_ok=True)

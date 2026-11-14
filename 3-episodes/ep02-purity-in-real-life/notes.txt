@@ -5,9 +5,7 @@ Source: 2-sources\rahasy-1\transcript\rahasy-1-full-timed.txt (the repaired tran
 
 FILES
 - script.txt .......... the script (about 2,530 words, about 16.4 minutes by the 2.58 words-per-second rule)
-- render-parts\ ........ the same script in 4 text parts (569 / 659 / 697 / 607 words); breaks at "Okay, real question",
-                         "Can I be honest?" and "That's actually beautiful. I did not expect to feel for रावण."
-- backups\ ............. v01-v04 = the script before each edit round; backups\edit-lists\ = the edit lists and their logs
+- Versions: git history from the first commit on (14 Nov 2026). The numbered backups and render parts of rounds 1-4 were dropped.
 
 WHERE EACH SECTION COMES FROM (script order)
  1. Welcome back and recap ................ the host's own words (a recap of episode 1)
@@ -66,7 +64,7 @@ THINGS TO CHECK BY EAR
 - 24:14-24:27, 26:41-26:49 and 29:29-29:42 were re-transcribed (gaps-report.txt, second pass).
 
 VERSION LOG
- v01-v04  edit rounds 1-4 (edit lists in backups\edit-lists\ep02_edits_N.txt, logs next to them)
+ rounds 1-4 were made before the first git commit; their backups and edit lists were dropped, git history starts after round 4
  round 1  more of the talk (stages, senses, marriage, lawyers, secrets, रावण's four gifts, the closing blessing)
  round 2  fixed the ज्ञानी rule, shorter lines, fillers, the seventy-year-old arrived from episode 1
  round 3  line splits, the two kinds of food, "take even one small thing"

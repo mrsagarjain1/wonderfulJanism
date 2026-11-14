@@ -15,17 +15,15 @@ A Jain discourse podcast in two voices (Harry and Muniraj). Folder layout set up
                  rahasy-1\source-map.txt  every minute of the talk: which episode uses it, or why it is skipped
 
 3-episodes\    One folder per episode. The same names inside every one:
-                 script.txt       the script you import into VoiceStudio
-                 render-parts\    the same script cut into text parts (part1.txt ...) so a crash costs one part
+                 script.txt       the script you import into VoiceStudio (rendered as one job)
                  notes.txt        DO NOT IMPORT: SRT timecodes per section, what was left out, version log
                  audio\           finished renders (drop the mp3 here)
-                 backups\         numbered copies of script.txt before every edit (vNN-label.txt)
                demo\                              the first 20-minute script (whole talk in one); the style reference
                ep01-coming-home-to-yourself\      Part 1
                ep02-purity-in-real-life\          Part 2
                ep03-kshamavani\                   created when the material arrives
 
-4-tools\       Python tools (see 4-tools\README.txt). script\ checks and splits a script, ingest\ makes transcripts,
+4-tools\       Python tools (see 4-tools\README.txt). script\ checks a script and applies edit lists, ingest\ makes transcripts,
                audit\ checks a finished render. _logs\ is scratch.
 
 5-archive\     Old logs, test clips, retakes and one-off scripts. Nothing was deleted.
@@ -34,7 +32,8 @@ A Jain discourse podcast in two voices (Harry and Muniraj). Folder layout set up
 RULES
 - One live copy of each script: 3-episodes\<episode>\script.txt. Edit that one.
 - Notes never go into script.txt. They go into notes.txt, which is never imported.
-- Back up before every edit (the tools do it). Delete nothing without asking.
+- Commit to git before each round of edits. Git history is the record of earlier versions; there are no backup folders.
+  Delete nothing without asking.
 - Voice is rendered only by the user, in VoiceStudio. Finished mp3 files go in the episode's audio\ folder.
 
 GIT
@@ -44,7 +43,6 @@ GIT
   folder in each episode folder for finished renders.
 - The repository is private on purpose: it holds the talk's transcript and notes with details about the Muni (3-episodes\demo\notes.txt
   names his earlier name). Before ever making it public, review 2-sources\, 1-guide\people-and-facts.txt and every notes.txt.
-- The render-parts\ and backups\ folders inside the episode folders were deleted by the user on 14 Nov 2026, before the first commit
-  (they are in the Recycle Bin). split_parts.py recreates render-parts\ from script.txt: ep01 and ep02 list their break phrases in
-  notes.txt; the demo's were "So that's the climb", "somewhere surprisingly modern", "if a person takes away just one thing".
-  From now on git history is the record of earlier versions; the edit tools still make a numbered backup when they run.
+- Render parts and numbered backups are no longer used (the user dropped them on 14 Nov 2026): each script is rendered as one job,
+  and git history is the record of earlier versions. The tools that made them (split_parts.py, verify_parts.py, backup_script.py)
+  were removed; commit 6b4f5d1 still has them, for example: git show 6b4f5d1:4-tools/script/split_parts.py

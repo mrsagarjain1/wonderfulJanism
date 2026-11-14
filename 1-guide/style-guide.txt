@@ -57,10 +57,9 @@ Every new script must read and sound like it. 4-tools\script\check_script.py tes
   Later episodes open with a short "welcome back" (two or three lines).
 - Every episode ends with Harry saying "Let's continue the conversation in episode N of Inner Science, where we talk about <topic>",
   then a short summary of that topic.
-- Render in 4 parts of about 5 minutes (split_parts.py), so a crash costs one part.
 
 7. BEFORE CALLING A SCRIPT FINAL
-- check_script.py (0 FAIL), list_words.py (no Hindi in Latin letters), split_parts.py, verify_parts.py.
-- A numbered backup exists before every edit (apply_edit_list.py and backup_script.py make them).
+- check_script.py (0 FAIL), list_words.py (no Hindi in Latin letters).
+- Commit to git before every round of edits, so the earlier version is in the history.
 - The user edits script.txt between turns: re-read the file before touching it, and leave his edits as he made them.
 - Never run the voice engine unless the user asks. Editing scripts and analysing a render he made are fine.

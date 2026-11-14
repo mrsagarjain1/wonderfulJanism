@@ -8,15 +8,14 @@ Edit line formats (lines starting with # are comments):
 In `old` and `new`, <<NL>> becomes a line break; in `new`, {HOST} becomes the host label (the label of the first speech line).
 To delete a line, put <<NL>> and the whole line in `old` and leave `new` empty.
 An edit that is already applied is skipped. The file keeps its line endings (CRLF or LF); nothing is written if
-the endings would become mixed. Before anything is written, the old script is copied to backups\\vNN-before-<edits name>.txt
+the endings would become mixed.
+No backup is made. Commit the script to git before running this: `git diff` then shows the change
+and `git restore <script.txt>` undoes it.
 """
 import re
-import shutil
 import sys
 
-from pathlib import Path
-
-from common import find_episode, next_backup_path, use_utf8
+from common import find_episode, use_utf8
 
 use_utf8()
 if len(sys.argv) < 4:
@@ -67,9 +66,6 @@ if stray:
 elif text == original:
     out.append("nothing to write (no change)")
 else:
-    bk = next_backup_path(ep, "before-" + Path(edits_path).stem)
-    shutil.copy2(SRC, bk)
-    out.append("backup: " + bk.name)
     open(SRC, "w", encoding="utf-8", newline="").write(text)
     out.append("written | lines after: %d" % text.count("\n"))
 out.append("applied=%d skipped=%d failed=%d" % (applied, skipped, failed))

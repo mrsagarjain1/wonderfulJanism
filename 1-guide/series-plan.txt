@@ -1,7 +1,7 @@
 SERIES PLAN: Inner Science
 "A new series where the mystery reveals itself."
 Two voices: Harry (host, knows nothing about Jainism) and Muniraj (Muni Shri Samatva Sagar Ji, first person).
-Each episode: about 20 minutes, about 3,000 words, rendered in 4 parts. Style rules: style-guide.txt.
+Each episode: about 20 minutes, about 3,000 words, rendered as one job. Style rules: style-guide.txt.
 
 EPISODES  (numbering confirmed by the user on 9 Nov 2026; titles are placeholders)
   demo   The whole talk in one 20-minute script. Style reference, not part of the release numbering.

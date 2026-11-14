@@ -5,13 +5,11 @@ Every script tool also writes its report to 4-tools\_logs\<tool>.log (read it wi
 
 script\
   check_script.py <episode>                  style check against 1-guide\style-guide.txt: FAIL (fix), WARN (look), NOTE
-  split_parts.py <episode> [--parts 4] [--markers "phrase|phrase|phrase"]
-                                             writes <episode>\render-parts\part1.txt ... (each phrase starts a new part)
-  verify_parts.py <episode>                  are the parts exactly the script's speech lines, in order?
   list_words.py <episode>                    every Latin-letter word in the spoken text (Hindi must be Devanagari)
-  apply_edit_list.py <episode> <edits> <log> applies "old ==> new" lines; makes a numbered backup first
-  backup_script.py <episode> <label>         copies script.txt to backups\vNN-<label>.txt
+  apply_edit_list.py <episode> <edits> <log> applies "old ==> new" lines to script.txt. No backup is made: commit first,
+                                             then git diff shows the change and git restore undoes it
   common.py                                  shared helpers (not run directly)
+  (split_parts.py, verify_parts.py and backup_script.py were removed on 14 Nov 2026; commit 6b4f5d1 still has them.)
 
 ingest\   (for a new talk, copy the rahasy-1 folder shape under 2-sources)
   Repair order for a new talk: srt_gaps2.py -> retranscribe_gaps.py -> merge_full_srt.py -> find_thin_ranges.py ->
