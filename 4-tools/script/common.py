@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Shared helpers for the script tools.
 
-An 'episode' is a folder under 3-episodes that holds script.txt (see README.txt at the project root).
+An 'episode' is a folder under 3-episodes that holds script.txt (see README.md at the project root).
 Every tool takes the episode as its first argument: a folder path, a folder name under
 3-episodes, or a unique name prefix such as ep01.
 """
