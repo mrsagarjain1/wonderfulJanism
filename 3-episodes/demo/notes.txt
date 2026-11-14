@@ -1,6 +1,6 @@
 === DO NOT IMPORT — reference / sources only ===
 Companion notes for the 20-minute script. For auditing only. Do not feed this file to VoiceStudio.
-PATHS (after the restructure of 9 Nov 2026): the file names below are from the old layout. rahasy-1-podcast-script-20min.txt is now script.txt in this folder;
+PATHS (after the restructure of 14 Nov 2026): the file names below are from the old layout. rahasy-1-podcast-script-20min.txt is now script.txt in this folder;
 voxcpm2-parts\ is render-parts\; build\script-backups\ is backups\ (vNN-label.txt); build\*.py tools are in 4-tools\ (see 4-tools\README.txt); old logs are in 5-archive\logs\.
 This folder is called demo: it holds the first, single 20-minute script, kept as the style reference.
 

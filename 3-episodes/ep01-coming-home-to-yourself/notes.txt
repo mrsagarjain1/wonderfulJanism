@@ -7,7 +7,7 @@ FILES
 - script.txt .......... the script (161 speech lines, about 2,820 words, about 18.3 minutes by the 2.58 words-per-second rule)
 - render-parts\ ........ the same script in 4 text parts (684 / 785 / 686 / 668 words); breaks at "Wait. Do I have to change my
                          whole life?", "Hit me." and "So is there something simple I can actually try?"
-- backups\ ............. v01-before-ep01_edits_12.txt = the script before the last round (the watch story, 10 Nov 2026);
+- backups\ ............. v01-before-ep01_edits_12.txt = the script before the last round (the watch story, 14 Nov 2026);
                          backups\edit-lists\ = that round's edit list and log. The earlier backups (v01-v11) and edit lists 1-11
                          were no longer in this folder when round 12 was applied; the tools do not delete files.
 
@@ -31,7 +31,7 @@ WHERE EACH SECTION COMES FROM (script order)
                                             the servant's hand; night 1 the master cannot sleep (12:57-13:10); night 2 the watch is in nobody's hand, the
                                             master sleeps soundly and the servant cannot sleep (13:10-13:20); the servant was not sad when it broke but
                                             was sad when it did not come into his hand (13:20-13:37); the moral 13:38-14:05. The reason for the
-                                            servant's sadness is not in the transcript (the talk only recaps the story). The user told it on 10 Nov 2026: the
+                                            servant's sadness is not in the transcript (the talk only recaps the story). The user told it on 14 Nov 2026: the
                                             master was going to give the watch to the servant, and the servant became sad when the master said so. The script
                                             has the master say it the next morning ("Don't worry. I was going to give you that watch anyway"); the
                                             morning and the words are my wording.

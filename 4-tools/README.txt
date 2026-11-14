@@ -15,7 +15,7 @@ script\
 
 ingest\   (for a new talk, copy the rahasy-1 folder shape under 2-sources)
   Repair order for a new talk: srt_gaps2.py -> retranscribe_gaps.py -> merge_full_srt.py -> find_thin_ranges.py ->
-  retranscribe_gaps.py <source> <thin-ranges.json> -> merge_ranges.py. (Done for rahasy-1 on 9 Nov 2026.)
+  retranscribe_gaps.py <source> <thin-ranges.json> -> merge_ranges.py. (Done for rahasy-1 on 14 Nov 2026.)
   retranscribe_gaps.py [source folder] [ranges json]
                                              without the json: finds SRT blocks of 25 s or more (cut off by Whisper's token limit);
                                              with thin-ranges.json: the ranges listed there. Transcribes them again in pieces of

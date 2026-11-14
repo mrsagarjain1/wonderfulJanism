@@ -1,5 +1,5 @@
 INNER SCIENCE: PROJECT MAP
-A Jain discourse podcast in two voices (Harry and Muniraj). Folder layout set up on 9 Nov 2026.
+A Jain discourse podcast in two voices (Harry and Muniraj). Folder layout set up on 14 Nov 2026.
 
 1-guide\       Rules and facts. Read first.
                  style-guide.txt       tone, words, layout: the rules every script follows
@@ -44,7 +44,7 @@ GIT
   folder in each episode folder for finished renders.
 - The repository is private on purpose: it holds the talk's transcript and notes with details about the Muni (3-episodes\demo\notes.txt
   names his earlier name). Before ever making it public, review 2-sources\, 1-guide\people-and-facts.txt and every notes.txt.
-- The render-parts\ and backups\ folders inside the episode folders were deleted by the user on 10 Nov 2026, before the first commit
-  (they can be in the Recycle Bin). split_parts.py recreates render-parts\ from script.txt: ep01 and ep02 list their break phrases in
+- The render-parts\ and backups\ folders inside the episode folders were deleted by the user on 14 Nov 2026, before the first commit
+  (they are in the Recycle Bin). split_parts.py recreates render-parts\ from script.txt: ep01 and ep02 list their break phrases in
   notes.txt; the demo's were "So that's the climb", "somewhere surprisingly modern", "if a person takes away just one thing".
   From now on git history is the record of earlier versions; the edit tools still make a numbered backup when they run.
