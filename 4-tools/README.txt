@@ -12,8 +12,17 @@ script\
   (split_parts.py, verify_parts.py and backup_script.py were removed on 14 Nov 2026; commit 6b4f5d1 still has them.)
 
 ingest\   (for a new talk, copy the rahasy-1 folder shape under 2-sources)
-  Repair order for a new talk: srt_gaps2.py -> retranscribe_gaps.py -> merge_full_srt.py -> find_thin_ranges.py ->
-  retranscribe_gaps.py <source> <thin-ranges.json> -> merge_ranges.py. (Done for rahasy-1 on 14 Nov 2026.)
+  New talk, one step: transcribe_pieces.py <source folder> [--resume] [--max-pieces N]
+                                             cuts the whole recording into pieces of about 10 s at the quietest moment and transcribes every
+                                             piece on its own, so nothing is cut off and no repair pass follows. Writes into transcript\:
+                                             <talk>-full.srt / .txt / -full-timed.txt (use these), <talk>-pieces.json, <talk>-check.txt (what
+                                             needs a listen: read it first) and <talk>-transcribe.log. A piece with no sound in the file is not
+                                             sent to Whisper (it invents text for silence) and is listed in the check report. --resume reuses
+                                             the pieces already done. GPU: about 13 minutes for 45 minutes of audio (rahasy-2, 14 Nov 2026).
+                                             Do not run it while VoiceStudio is rendering.
+  Older route, for a first pass made with transcribe.py (used for rahasy-1): srt_gaps2.py -> retranscribe_gaps.py ->
+  merge_full_srt.py -> find_thin_ranges.py -> retranscribe_gaps.py <source> <thin-ranges.json> -> merge_ranges.py.
+  retranscribe_gaps.py, merge_full_srt.py and merge_ranges.py still hold the rahasy-1 file names. (Done for rahasy-1 on 14 Nov 2026.)
   retranscribe_gaps.py [source folder] [ranges json]
                                              without the json: finds SRT blocks of 25 s or more (cut off by Whisper's token limit);
                                              with thin-ranges.json: the ranges listed there. Transcribes them again in pieces of

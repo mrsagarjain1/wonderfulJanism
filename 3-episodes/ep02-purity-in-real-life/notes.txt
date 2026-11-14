@@ -44,7 +44,9 @@ WHERE EACH SECTION COMES FROM (script order)
 19. Take one thing, the empty bottle ....... 46:28-47:50 (the talk's "ten days are done" is left out as day-specific)
 20. Stop insisting that you are right ...... 47:50-48:34
 21. Harry says it back, the heart of it ..... the host's words; the closing blessing gathers points from episode 1 and 2
-22. Bridge to forgiveness and outro ......... the user's context for episode 3 (1-guide\series-plan.txt)
+22. Bridge and outro ......................... the tease for episode 3, "who really decides your future" (the host's words, changed on
+                                            14 Nov 2026 at the user's choice). The "day of forgiveness" exchange before it stays;
+                                            Kshamavani is episode 4.
 
 WORD FOR WORD FROM THE DEMO (VoiceStudio may reuse the cached audio of an identical line)
  about 50 lines: Vāsupūjya, eighteen thousand, the start of the stages, the marriage lines, the pun, population, faces fall,
@@ -53,7 +55,7 @@ WORD FOR WORD FROM THE DEMO (VoiceStudio may reuse the cached audio of an identi
 LEFT OUT ON PURPOSE
 - The harsh lines on abortion (33:50-35:08). The script keeps only "regulate the wish, not just the result" (34:15-34:28).
 - The "two separate chapters" remark about a scripture (23:10): not checked against the book.
-- The community notes 48:34-51:44 (processions, shops): event-specific. Kshamavani 51:51-56:00: kept for episode 3.
+- The community notes 48:34-51:44 (processions, shops): event-specific. Kshamavani 51:51-56:00: not used so far (episode 4, from rahasy-2, is the Kshamavani episode).
 - The "today is a great day" remark 20:46 and "ten dharmas are done, tomorrow the time of enjoying begins" 46:16: day-specific.
 - The sit-up-straight practice 32:22-32:50 and the "Jina darshan" lines 31:35-32:03: these are in episode 1.
 
@@ -69,3 +71,6 @@ VERSION LOG
  round 2  fixed the ज्ञानी rule, shorter lines, fillers, the seventy-year-old arrived from episode 1
  round 3  line splits, the two kinds of food, "take even one small thing"
  round 4  the "weak mind" stretch arrived from episode 1
+ round 5  (14 Nov 2026) the closing tease changed from "episode 3, the true meaning of क्षमावाणी पर्व" to "episode 3, who really decides
+          your future", because the rahasy-2 scripts became episodes 3 and 4 (the user chose this). The user's Kshamavani wording moved to
+          the end of episode 3. Edit list: 4-tools\_logs\edits_ep02_r5.txt.

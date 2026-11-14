@@ -1,0 +1,96 @@
+=== DO NOT IMPORT — reference / sources only ===
+Notes for episode 3, "Who Decides Your Future?" (the first half of rahasy-2). For auditing. Do not feed this file to VoiceStudio.
+Rules: 1-guide\style-guide.txt. People and facts: 1-guide\people-and-facts.txt. Source map: 2-sources\rahasy-2\source-map.txt.
+Source: 2-sources\rahasy-2\transcript\rahasy-2-full-timed.txt (timecodes are [m:ss]). The transcript is Whisper's Hindi, with many spelling
+errors; the meaning was read from it line by line and garbled terms were restored (see "check by ear").
+The working title is a placeholder.
+Numbering: the user first called this episode 4, then corrected it to episode 3 (14 Nov 2026). The same day he chose to change episode 2's
+closing tease to point to this episode; his own Kshamavani wording now closes this episode as the tease for episode 4.
+
+FILES
+- script.txt .......... the script (about 2,235 words, about 14.5 minutes by the 2.58 words-per-second rule; the talk only holds about
+                        35 minutes of usable content for two episodes, so both scripts are shorter than 20 minutes)
+- Versions: not committed yet. The edit lists and logs of rounds 2 are in 4-tools\_logs\ (edits_ep03_r2.txt / .log).
+
+WHERE EACH SECTION COMES FROM (script order)
+ 1. Welcome, Harry's horoscope confession ... the host's own words (a joke about himself, not from the talk)
+ 2. The ten virtues, "the same old morning" .. 2:21-3:16 (2:42-3:01 is the "same old morning")
+ 3. Everyone asks about the future; the
+    astrologer; "did he decide it?" ........... 3:16-4:12
+ 4. Listen with full attention; how a future
+    is decided, who is responsible, whether the
+    scriptures have future results and remedies  4:12-5:10
+ 5. Not the Lord's hands; not astrology or the
+    planets; not the horoscope, not the palm .. 11:35-12:11
+ 6. Not even the केवली's knowledge; the decider
+    and the informer; the book ................ 11:43-12:36 (the book: 12:23-12:36)
+ 7. The tangle: the ordinary person (offering,
+    horoscope), the devout (pleasing, blaming),
+    the केवली's knowledge; the harm ............ 12:40-13:56 (13:10-13:30 the ordinary person; 12:51-13:10 blame, please, केवली;
+                                                 13:30-13:50 devout, "not necessarily Jain")
+ 8. Crowds around a god or a गुरु; cheated? .... 13:56-14:12
+ 9. "The monk tells futures"; पुरुषार्थ; the
+    truth of the केवली's knowledge; is what will
+    happen fixed? ............................. 14:12-15:28
+10. Saturn, राहु, केतु, an auspicious time,
+    remedies; "we reject it, and get caught" ... 15:47-15:54 and 17:13-18:00 (Saturn in the scriptures: 16:10-16:21)
+11. The smile; "I only plant the questions" .... 15:54-16:42 and 16:52-17:09 (the talk names a listener, Naveen ji; here it is Harry)
+12. The Lord saw all three; who decides when;
+    something invisible ....................... 18:00-19:20
+13. Faces, hair, eyes, voice, strength; who
+    wrote the horoscope; the special power .... 19:20-20:20
+14. Devotion; believing against deep conviction;
+    worship, night food, strained water ........ 20:20-21:43
+15. The exam, the match ........................ 21:43-22:25
+16. Why have faith; the four branches;
+    करणानुयोग; feed and weaken the power ....... 22:25-24:07
+17. It is कर्म ................................. 24:07-24:30
+18. Three ways: mind, speech, body ............. 24:30-24:52 (and 5:29-5:55)
+19. Fasting: what does going hungry achieve? .. 24:52-26:27
+20. Everyday questions: comforts, strength, the
+    gym, perfume, chants and spells, the shop,
+    the little one's illness, money, "why me?" . 26:27-28:29
+21. No tears about the future; whose
+    responsibility ............................ 28:29-28:57
+22. Harry says it back; the look on your face;
+    sign-off; the tease for episode 4 ......... the host's words; the look on the face leans on 7:25-10:11 (episode 4). The last three
+                                                lines are the user's own text about Kshamavani (moved here from the end of episode 2).
+
+LEFT OUT ON PURPOSE
+- The opening chant and invocation (0:00-2:21): garbled in the transcript, nothing to teach.
+- 5:56-7:25: no sound in the file.
+- Day-specific lines: "today Kshamavani is celebrated" (10:11-10:14, used in episode 5 without the day), "from today the class begins" (11:35),
+  "yesterday was the day of devotion, the Vishapahar hymn" (20:20-20:38; the script says "in our hymns"), "time is short today" (16:52),
+  "seat belts" (15:28-15:35).
+- The Muni's own fasting (24:52-25:33: three days, a month of sixteen-cause fasts, grain left out). The question "what does going hungry
+  achieve?" stays (25:04-26:27) without the personal facts, which are not in people-and-facts.txt.
+- "Naveen ji" (14:32-14:39, 15:54-16:21): the listener whose smile the Muni read becomes Harry.
+
+WORDS THAT ARE THE HOSTS' OWN (not from the talk)
+- Harry's jokes about himself: the horoscope on his phone before the weather, "I skip the offering", the platform after a missed train,
+  "my app says avoid conflict", "every young person I know asks the exam one", the crowd at a few temples, "I'd sign up for that last one".
+- Harry's questions that lead into the talk's points ("If someone sees my whole future, isn't it already decided?" leads into the decider
+  and the informer, 12:11-12:36) and his teach-back at the end.
+
+SOFTENED OR REWORDED (say if you want the talk's own strength)
+- 12:40-12:51: the talk says the world "ruins itself entirely" (सर्वनाश) in astrology; the script says "it does itself real harm".
+- 13:56-14:12: the talk asks why crowds gather around a god or a guru who "improves your future" and "so that we are not cheated";
+  the script keeps it as questions.
+
+THINGS TO CHECK BY EAR
+- 11:43-12:36: the talk's two words for the decider and the informer are garbled in the transcript ("निरणायक", "निरधायक", "ग्यापक");
+  read as निर्णायक/निर्धारक and ज्ञापक. The script says "decider" and "informer" in plain English.
+- 13:30-13:50: the transcript is broken where the talk names the second kind of person ("the devout, not necessarily Jain").
+- 17:18-17:28: "मुहूर्त" reads as "मूरत" in the transcript; the script says "an auspicious time".
+- 17:39-18:00: "we reject this, and many times we ourselves get caught in its fruit" (the transcript: "नकार देते हैं ... स्वयं ग्रसित भी होते हैं").
+- 23:27-23:31: the transcript says "गुणतम अनुयोग"; read as गूढ़तम ("the deepest"). The script says "the deepest one".
+- 5:22-5:29: a half sentence ("only from the present ... [write/learn?]") is not used.
+- 24:02-24:07: "when do we give that invisible power strength, and when do we weaken it" is used as the talk says it.
+
+VERSION LOG
+ round 1  first full draft; the checker found one Latin Hindi word, two runs of Muniraj lines and too few fillers
+ round 1b rewritten with shorter beats and Harry's reactions between them (0 FAIL, one length WARN)
+ round 2  more spoken fillers (13 edits), one more "Harry"
+ renumber the folder and the numbers inside the script: this was episode 4 and became episode 3 (the user's correction); title, "This is
+          episode three" and the tease ("episode 4") changed
+ round 3  the closing tease for episode 4 now uses the user's own Kshamavani wording (4-tools\_logs\edits_ep03_r3.txt)

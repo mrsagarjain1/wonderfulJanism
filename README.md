@@ -48,9 +48,10 @@ flowchart LR
 | :-: | :-- | :-- | :-- |
 | 01 | [Coming Home to Yourself](3-episodes/ep01-coming-home-to-yourself/) | about 18 min | ✅ Script written |
 | 02 | [Purity in Real Life](3-episodes/ep02-purity-in-real-life/) | about 16 min | ✅ Script written |
-| 03 | Kshamavani | | ⏳ Waiting for the material |
+| 03 | [Who Decides Your Future?](3-episodes/ep03-who-decides-your-future/) | about 14 min | ✅ Script written |
+| 04 | [Does Saying Sorry Change Your Future?](3-episodes/ep04-does-saying-sorry-change-your-future/) | about 12 min | ✅ Script written |
 
-Episodes 1 and 2 come from one talk, `rahasy-1` (Uttam Brahmacharya, by Muni Shri Samatva Sagar Ji). Lengths are estimated from the word count at 2.58 words per second. The target is about 3,000 words, which is about 20 minutes.
+Episodes 1 and 2 come from one talk, `rahasy-1` (Uttam Brahmacharya, by Muni Shri Samatva Sagar Ji). Episodes 3 and 4 come from `rahasy-2` (Future results and remedies, part 1, by the same Muni). Lengths are estimated from the word count at 2.58 words per second. The target is about 3,000 words, which is about 20 minutes.
 
 ## 📝 Script format
 
@@ -123,7 +124,7 @@ py -3.12 4-tools\script\list_words.py ep01
 | `script/check_script.py <episode>` | Checks a script against the style guide. Reports FAIL (fix it), WARN (look at it) and NOTE. |
 | `script/list_words.py <episode>` | Lists every Latin-letter word in the spoken text. Hindi must be Devanagari. |
 | `script/apply_edit_list.py <episode> <edits> <log>` | Applies `old ==> new` lines from an edits file to `script.txt`. It makes no backup. Git can undo a change to a committed file. |
-| `ingest/` | Transcribes a talk, finds the stretches Whisper cut off, transcribes them again and merges them in. The repair order, and the first-pass tools that still hold fixed paths, are in [`4-tools/README.txt`](4-tools/README.txt). |
+| `ingest/` | Transcribes a talk. `transcribe_pieces.py <source>` does the whole job in pieces of about 10 s, so nothing is cut off. The older route (first pass, then repair), and the first-pass tools that still hold fixed paths, are in [`4-tools/README.txt`](4-tools/README.txt). |
 | `audit/` | Audits a finished render. These tools still hold fixed paths from the old layout, so fix the paths at the top of a file before using it. |
 
 `<episode>` is a folder name under `3-episodes/` or a unique prefix such as `ep01`. Each script tool also saves its report to `4-tools/_logs/<tool>.log`. Read that file in an editor, because the console can garble Devanagari.

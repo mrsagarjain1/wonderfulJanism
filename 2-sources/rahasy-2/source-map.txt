@@ -1,0 +1,52 @@
+SOURCE MAP: rahasy-2
+The talk: "भविष्य फल एवं उपाय, भाग 01: क्षमावाणी पर्व क्यों" (Future results and remedies, part 1: why Kshamavani), by Muni Shri Samatva Sagar Ji,
+44 min 43 s (audio\rahasy-2-original.mp3, copied from the file received; its name ends with [08 10 25]). It is the first lecture of a new series,
+given on Kshamavani day, right after the ten days of Das Lakshan.
+Use the transcript: transcript\rahasy-2-full-timed.txt ([m:ss] at the start of each line) or rahasy-2-full.srt. They were made in pieces of about 10 s
+by 4-tools\ingest\transcribe_pieces.py (13 min of GPU); transcript\rahasy-2-check.txt lists what needs a listen.
+5:56-7:25 has NO SOUND in the file (90 s of digital silence, lost from the recording, not misheard). The text jumps from "mind, speech, body"
+(5:47) to the reaction example (7:25, which starts in the middle of a thought).
+
+Every stretch of the talk, and where it went. "ep03" and "ep04" are the scripts in 3-episodes; the numbers in brackets are the section numbers
+in each episode's notes.txt.
+
+  0:00-2:21    Invocation: the Navkar chant, honours Acharyas and the Jina-vani ... not used (garbled in the transcript)
+  2:21-3:16    "If the ten virtues came into your life, it has changed; if not, the same old morning" ........ ep03 (2)
+  3:16-5:10    Everyone asks about the future; the astrologer; "did he decide it?"; how a future is decided, who is
+               responsible, is there such a thing in the scriptures ........................................ ep03 (3-4)
+  5:10-5:55    Everything is decided by our process of doing कर्म: mind, speech, body ....................... ep03 (18), recap in ep04 (1)
+  5:56-7:25    NO SOUND IN THE FILE ........................................................................ lost
+  7:25-10:11   The face reacts; a reaction has a cause; a reaction to the reaction; its fruit ............. ep04 (2-4)
+ 10:11-11:35   Why Kshamavani? Can the fruit of reactions already made be changed? "Fight all year, ask
+               forgiveness once"; is it scientific; sweetness between brothers, between husband and wife ... ep04 (5)
+ 11:35-12:36   Not the Lord's hands, not the planets, not the horoscope, not the palm; not the केवली's
+               knowledge; the decider and the informer; the book ........................................... ep03 (5-6)
+ 12:40-14:12   Without this principle the world gets tangled: the ordinary person, the devout, the केवली's
+               knowledge; crowds around a god or a guru; are we cheated? ................................... ep03 (7-8)
+ 14:12-15:28   "Spread the word that the monk tells futures"; पुरुषार्थ; the truth of the केवली's knowledge;
+               is what will happen fixed? .................................................................. ep03 (9)
+ 15:28-15:35   "Seat belts": day-specific ................................................................... skipped
+ 15:35-17:09   Saturn; the smile and what it showed; "I only want to plant the questions" ................ ep03 (10-11)
+ 17:13-18:00   Rahu and Ketu periods, an auspicious time, remedies; "we reject it, and often get caught in it" ep03 (10)
+ 18:00-19:20   The Lord saw past, present and future; who decides which event happens when? invisible power ... ep03 (12)
+ 19:20-20:20   Faces, hair, eyes, voice, strength: who decided; who wrote the horoscope? ................... ep03 (13)
+ 20:20-21:43   Devotion, hymns; believing against deep conviction; worship, no night food, strained water ... ep03 (14)
+ 21:43-22:25   The exam, the match; who decides? ........................................................... ep03 (15)
+ 22:25-24:30   Why have faith in this doctrine; करणानुयोग; the invisible power is कर्म ..................... ep03 (16-17)
+ 24:30-24:52   कर्म is done in three ways: mind, speech, body; not only outer rituals ...................... ep03 (18)
+ 24:52-26:27   Fasting: "what does going hungry achieve?"; does it work? ................................... ep03 (19); the Muni's own
+                                                                                                          fasting is left out
+ 26:27-28:29   Everyday questions: comforts, strength, a gym, perfume, chants and spells, the shop, the
+               little one's illness, money, "why me?"; can I change it? .................................... ep03 (20)
+ 28:29-28:57   After this series: no tears about the future; whose responsibility ........................ ep03 (21)
+ 28:57-31:55   The little boy who falls; crying for attention; adults' tears; the pain against the
+               reaction; what कर्म did the reaction bind ................................................... ep04 (6-8)
+ 31:55-32:23   "Take just this much"; the surface sorry hardly happens now ................................. ep04 (9)
+ 32:23-37:25   Handwritten letters, printed cards, the diary and the wedding list, messages, forwards,
+               the status ................................................................................... ep04 (10-14)
+ 37:25-39:29   The old accounts; the उपसर्ग; कमठ; पार्श्वनाथ; the shop; "break what you did earlier" ....... ep04 (15-20)
+ 39:31-41:09   Start at home; whom do you shout at; कमठ and "I will not bow"; the grudge spoils your future . ep04 (21-22, 16)
+ 41:09-41:47   Jokes about wives and mothers-in-law turning into ghosts; the व्यंतर attack on पार्श्वनाथ ..... ep04 (16); the jokes are skipped
+ 41:47-43:22   The words to say; strangers' "उत्तम क्षमा"; the enemy; business; make him a friend ........ ep04 (23-25)
+ 43:22-43:40   "Time is up; we continue after three days": day-specific .................................... skipped
+ 43:40-44:43   Daily bickering; write a letter, not a forward; lightness and a beautiful future ........... ep04 (26)

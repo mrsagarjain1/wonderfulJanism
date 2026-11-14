@@ -1,0 +1,90 @@
+=== DO NOT IMPORT — reference / sources only ===
+Notes for episode 4, "Does Saying Sorry Change Your Future?" (the second half of rahasy-2). For auditing. Do not feed this file to VoiceStudio.
+Rules: 1-guide\style-guide.txt. People and facts: 1-guide\people-and-facts.txt. Source map: 2-sources\rahasy-2\source-map.txt.
+Source: 2-sources\rahasy-2\transcript\rahasy-2-full-timed.txt (timecodes are [m:ss]). The transcript is Whisper's Hindi, with many spelling
+errors; the meaning was read line by line.
+The working title is a placeholder. This is the Kshamavani episode, through the talk's own question "can the fruit of what I already did be
+changed?". Numbering: the user first called it episode 5, then corrected it to episode 4 (14 Nov 2026). The tease at the end of episode 3 is
+the user's own Kshamavani wording, and it leads into this episode.
+
+FILES
+- script.txt .......... the script (about 1,870 words, about 12.1 minutes by the 2.58 words-per-second rule; this half of the talk is dense
+                        but short: the Kshamavani part runs 12 minutes and its jokes about wives and mothers-in-law are left out)
+- Versions: not committed yet. The edit lists and logs of rounds 1 and 2 are in 4-tools\_logs\ (edits_ep04_r1 / r2 .txt and .log).
+
+WHERE EACH SECTION COMES FROM (script order)
+ 1. Welcome, recap of episode 3, "watching my
+    face all week" ............................ the host's words (the recap leans on 5:29-5:55 and 24:30-24:52)
+ 2. The face reacts ........................... 7:25-7:55 (the 90 s before it have no sound in the file; 7:25 starts mid-thought)
+ 3. A reaction has a cause; the face tells; a
+    reaction to the reaction; its fruit ........ 7:55-8:06 and 9:02-10:11
+ 4. Will I be helpless against the fruit? ..... 8:25-8:45 ("will it be my compulsion to suffer the fruit?")
+ 5. Why Kshamavani? Can the fruit be changed?
+    "fight all year, ask once"; is it
+    scientific; sweetness between brothers,
+    husband and wife ........................... 10:11-11:35
+ 6. The little boy who falls ................... 28:57-30:24 (the mothers and the "look away for a minute": 29:55-30:16)
+ 7. Grown-ups' tears; the pain was real; the
+    reaction ................................... 30:24-31:32 (the talk is blunter than the script: "alone, the tears would not come";
+                                                 the script keeps the claim in a gentler form and adds the Muni's own "the pain was there,
+                                                 I accept that", 31:08)
+ 8. What कर्म did that reaction bind? .......... 31:32-31:55 (the talk's list: शोक, ताप, आक्रंदन, loud wailing)
+ 9. "Take just this much"; the surface sorry
+    hardly happens ............................. 31:55-32:23
+10. Handwritten letters, ten days before; what
+    they said; the writer reads again .......... 32:23-32:51 and 33:10-33:30
+11. Printed cards; the diary; the printer ...... 33:30-33:52 ("you had not celebrated Kshamavani": 33:52)
+12. The wedding card list; the enemy's address
+    was never in the diary ..................... 33:56-35:46
+13. Mobile messages and phone numbers; free
+    messages; forwards; a game ................. 35:46-36:58
+14. The status .................................. 37:06-37:25
+15. The old accounts; the उपसर्ग; कमठ ........... 37:25-37:58
+16. पार्श्वनाथ and कमठ: brothers; "I will not
+    bow"; the व्यंतर attack ..................... 40:03-40:14 and 41:20-41:33
+17. Not outside the law of कर्म ................. 37:58-38:21
+18. The strength to bear it; no such calamity .. 38:21-38:39
+19. The shop ..................................... 38:39-39:00
+20. Break what you did earlier; "no, you do not
+    have to bear it"; the knot; "nodding along
+    will not do" ............................... 39:00-39:29 (the talk says "clapping will not do")
+21. Start at home; mothers and daughters-in-law;
+    whom do you shout at ....................... 39:31-40:03 and 40:25-40:54
+22. If that person holds the grudge ............ 40:54-41:09
+23. The words to say; "will you do it?" ........ 41:47-42:01
+24. Strangers' उत्तम क्षमा; the enemy; business;
+    make him a friend ......................... 42:01-43:03
+25. "He will say: you have a pure heart" ....... 43:03-43:22
+26. Daily bickering; the letter, not a forward;
+    lightness .................................. 43:40-44:43
+27. Harry says it back; thanks; sign-off ....... the host's words
+28. The tease for episode 5 ..................... the host's words, from the questions the talk promises to answer: is the future fixed and
+                                                 does effort count (14:39-15:28), devotion, fasting, chants and spells (20:20-21:43,
+                                                 24:52-28:29), how the invisible power gets strength and loses it (24:02-24:07)
+
+LEFT OUT ON PURPOSE
+- 41:09-41:47 and the "mother-in-law's daughter" lines (40:43-41:03): the jokes about wives and mothers-in-law turning into ghosts. The point
+  stays: go first to the people closest to you.
+- 43:22-43:40: "time is up, we continue after three days, I have to go": day-specific.
+- Every "today" of the Kshamavani day.
+- The audience's clapping and the Muni's answers to it (39:25-39:31), except as "nodding along will not do it".
+
+THINGS TO CHECK BY EAR
+- 37:54-38:21: "जितने कमठ तुमने तैयार करके रखे हैं" sits between two sentences and can attach to either. The script says "look how many कमठ
+  each of us has kept ready", which only states that we each keep some. The next lines ("I do not consider Parshvanath faultless; he had
+  also gathered कर्म; as a Lord I cannot separate him from the law of कर्म; he had invisible कर्म because of which this whole [chain/seat]
+  of enmity began") have a garbled last phrase ("बैर का स्थान"); the script says "set that whole chain of enmity moving". Please listen.
+- 40:03-40:14 and 41:20-41:33: the talk only alludes to कमठ and पार्श्वनाथ (brothers; the elder कमठ says "I will not bow"; later he has
+  become a व्यंतर, a ghostly being, and attacks his brother who is becoming a Lord). The script tells it just like that and does not add the
+  earlier lives. If you want the whole story told, please send it.
+- 30:24-30:51: the talk's lines on tears when alone are strong; the script softens them and Harry answers "that's a hard thing to say about grief".
+- 38:39-39:00: the shop lines are garbled ("जिनने बानी ना भी तुमारे बैरी होंगे"); the script says "someone who was already against you".
+- 41:41-41:58: "मन से मैं ... पैर पड़ के क्षमा मांगता हूँ" is used as "In my heart, I'm touching your feet".
+- 38:30-38:39: "तुम्हारे जीवन भविष्य का निर्धारण में करना हूँ ... आपके भविष्य में उपसर्ग ना आएं": the first half is unclear; the script says
+  "make sure no such calamity ever comes to you".
+
+VERSION LOG
+ round 1  first full draft and first edits (15 edits): the question "will I be helpless?", mothers and daughters-in-law, daily bickering, fillers
+ round 2  10 edits: a Harry line to break a run, the letter's words, glosses (उत्तम क्षमा, क्षमा धर्म), "Harry" and ज्ञानी, a wording fix
+ renumber the folder and the numbers inside the script: this was episode 5 and became episode 4 (the user's correction); title, "This is
+          episode four" and the tease ("episode 5") changed
