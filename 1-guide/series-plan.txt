@@ -23,12 +23,12 @@ EPISODES  (numbering confirmed by the user on 9 Nov 2026; titles are placeholder
          (the user's own Kshamavani wording).
          The talk's answer: not the Lord, not the planets, not the horoscope, not even the केवली's knowledge; कर्म.
          Folder: 3-episodes\ep03-who-decides-your-future
-         Status: script written 14 Nov 2026, about 2,260 words, about 14.6 minutes. Not yet rendered.
+         Status: script written 14 Nov 2026, about 2,253 words, about 14.6 minutes. Not yet rendered.
   ep04   "Does Saying Sorry Change Your Future?"   Source: rahasy-2, 7:25-11:35 and 28:57-44:43 (5:56-7:25 has no sound in the file).
          Opens with a recap of episode 3. This is the Kshamavani episode, through the talk's question "can the fruit of what I already did
          be changed?". Ends with the tease for episode 5: how कर्म really works, and what can change it.
          Folder: 3-episodes\ep04-does-saying-sorry-change-your-future
-         Status: script written 14 Nov 2026, about 1,870 words, about 12.1 minutes. Not yet rendered.
+         Status: script written 14 Nov 2026, about 1,860 words, about 12.0 minutes. Not yet rendered.
   DONE (14 Nov 2026, the user chose this): the tease at the end of episode 2 now points to episode 3, "who really decides your future".
   The user's own Kshamavani wording (context below) now closes episode 3, as the tease for episode 4, the Kshamavani episode.
   Why ep03 and ep04 are 12 to 15 minutes: the talk has about 35 minutes of usable content; adding more would be padding.

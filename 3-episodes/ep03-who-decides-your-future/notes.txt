@@ -10,7 +10,7 @@ The host's label in this script is Lina (the user renamed Harry after the 14 Nov
 the label Lina yet, so it was run on a copy with the label set back to Harry.
 
 FILES
-- script.txt .......... the script (about 2,260 words, about 14.6 minutes by the 2.58 words-per-second rule; the talk only holds about
+- script.txt .......... the script (about 2,253 words, about 14.6 minutes by the 2.58 words-per-second rule; the talk only holds about
                         35 minutes of usable content for two episodes, so both scripts are shorter than 20 minutes)
 - Versions: not committed yet. The edit lists and logs of rounds 2 are in 4-tools\_logs\ (edits_ep03_r2.txt / .log).
 
@@ -98,3 +98,14 @@ VERSION LOG
  round 3  the closing tease for episode 4 now uses the user's own Kshamavani wording (4-tools\_logs\edits_ep03_r3.txt)
  round 4  removed the exchange "Ouch. The same old morning." / "Heh. A gentle ouch. But, well, it leads somewhere." (the user's request, 14 Nov 2026);
           the bridge "So here's a subject that will shape your life and your future" is from the talk, 3:01-3:16 (4-tools\_logs\edits_ep03_r4.txt)
+ round 5  the laugh "Heh." / "Heh heh." became "Okay hehe." in all 11 places, the user's choice for a subtler laugh
+          (4-tools\_logs\edits_laugh_okay_hehe.txt); check_script.py counts only "Heh", so its laugh count now shows 0
+ round 6  option 1 (the user, 14 Nov 2026): the written laugh dropped from most Muniraj lines; kept only where the beat wants it,
+          spelled "Hmm.": the smile beat ("Hmm. See? You didn't say a word") and the gym line ("gym?"" Hmm. Can you?").
+          The other 9 "Okay hehe." and the user's own "Okay hm." on the "third kind" line were removed (4-tools\_logs\edits_ep03_r6.txt).
+ round 7  the six improvements the user approved (14 Nov 2026, 4-tools\_logs\edits_ep03_r7.txt): merged the remedies beat with "we reject it
+          and get caught" and dropped Lina's weakest line; trimmed the eyes-and-noses detail (19:31-19:48 stays as dark/fair faces, thin/thick
+          hair, brown/black eyes); "Fine." became "Say it is."; the hymn example became "chant the Lord's name ... and this or that just happens"
+          (20:29-20:38, without the day); the "scholars" clause folded into belief-vs-conviction; the talk's audience question became a direct
+          question to Lina (21:05-21:13); the "like the weather" simile (mine) became the talk's own "Pleased one day, blamed the next."
+          (12:51-13:10); added the tap vidya claim (25:50-25:58: "the science of तप. Austerity itself."); dropped an awkward "Actually,".

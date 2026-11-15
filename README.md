@@ -48,7 +48,7 @@ flowchart LR
 | :-: | :-- | :-- | :-- |
 | 01 | [Coming Home to Yourself](3-episodes/ep01-coming-home-to-yourself/) | about 18 min | ✅ Script written |
 | 02 | [Purity in Real Life](3-episodes/ep02-purity-in-real-life/) | about 16 min | ✅ Script written |
-| 03 | [Who Decides Your Future?](3-episodes/ep03-who-decides-your-future/) | about 14 min | ✅ Script written |
+| 03 | [Who Decides Your Future?](3-episodes/ep03-who-decides-your-future/) | about 15 min | ✅ Script written |
 | 04 | [Does Saying Sorry Change Your Future?](3-episodes/ep04-does-saying-sorry-change-your-future/) | about 12 min | ✅ Script written |
 
 Episodes 1 and 2 come from one talk, `rahasy-1` (Uttam Brahmacharya, by Muni Shri Samatva Sagar Ji). Episodes 3 and 4 come from `rahasy-2` (Future results and remedies, part 1, by the same Muni). Lengths are estimated from the word count at 2.58 words per second. The target is about 3,000 words, which is about 20 minutes.

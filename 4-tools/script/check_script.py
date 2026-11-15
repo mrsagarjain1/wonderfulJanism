@@ -4,6 +4,7 @@
 Usage:  py -3.12 check_script.py <episode>      (e.g. ep01, or a folder path)
 Levels: FAIL = fix before rendering, WARN = look at it, NOTE = information only.
 A copy of the report goes to 4-tools/_logs/check_script.log
+The host label is read from the script (the first speaker who is not Muniraj): Harry in ep01 and ep02, Lina in ep03 and ep04.
 """
 import re
 import sys
@@ -14,7 +15,11 @@ from common import (LABEL, TAG, WORDS_PER_SECOND, find_episode, read_script, rep
 
 use_utf8()
 GY = "ज्ञानी"
-HOST, GUEST = "Harry", "Muniraj"
+GUEST = "Muniraj"
+ep = find_episode(sys.argv[1] if len(sys.argv) > 1 else None)
+text = read_script(ep)
+# the host is the other speaker: the first label that is not the guest (Harry in ep01 and ep02, Lina in ep03 and ep04)
+HOST = next((m.group(1) for m in map(LABEL.match, text.splitlines()) if m and m.group(1) != GUEST), "Harry")
 BASE = {
     HOST: ["natural conversational tone", "natural pace", "understated"],
     GUEST: ["melodious", "soulful", "expressive voice", "natural pace"],
@@ -42,8 +47,6 @@ FORMAL = re.compile(r"\b(?:it is|that is|do not|does not|cannot|I will|you are|w
 PAUSE = re.compile(r"^\[pause [0-9.]+s\]$")
 DIR_AT_START = re.compile(r"^[A-Za-z][\w-]*:\s*\(([^()]*)\)")
 
-ep = find_episode(sys.argv[1] if len(sys.argv) > 1 else None)
-text = read_script(ep)
 all_lines = text.splitlines()
 fails, warns, info = [], [], []
 
@@ -118,7 +121,7 @@ for n, lab, l in speech:
     if "(" in body or ")" in body:
         warn(n, "parentheses inside the spoken text", l)
     if lab == HOST and "!" in body:
-        warn(n, "exclamation mark in a Harry line (he stays understated)", l)
+        warn(n, f"exclamation mark in a {HOST} line (the host stays understated)", l)
     if len(l) >= 800:
         fail(n, f"line is {len(l)} characters (limit 800)", l)
     for pat, what in BANNED:
@@ -136,10 +139,10 @@ for n, lab, l in speech:
             after = body[j:].strip()
             if not (prev == " " and nxt == " " and after and after[0].isalpha()):
                 fail(n, "ज्ञानी must sit inside the sentence: a word after it, no punctuation next to it", l)
-        for mm in re.finditer(r"\bHarry\b", body):
+        for mm in re.finditer(r"\b" + re.escape(HOST) + r"\b", body):
             i, j = mm.start(), mm.end()
             if "," in body[max(0, i - 2):i] or body[j:j + 1] == ",":
-                fail(n, "comma next to 'Harry' (the name must flow without a break)", l)
+                fail(n, f"comma next to '{HOST}' (the name must flow without a break)", l)
 
 for n, l in no_dir:
     info.append(f"line {n} has no direction (fine only when deliberate): {l[:60]}")
@@ -193,8 +196,8 @@ if wg:
         warn(0, f"{formal} formal forms against {contr} contractions: the speech will sound stiff")
 
 g_count = sum(l.count(GY) for _, lb, l in speech if lb == GUEST)
-h_count = sum(len(re.findall(r"\bHarry\b", spoken(l))) for _, lb, l in speech if lb == GUEST)
-info.append(f"{GUEST} addresses the host: Harry {h_count} times, {GY} {g_count} times")
+h_count = sum(len(re.findall(r"\b" + re.escape(HOST) + r"\b", spoken(l))) for _, lb, l in speech if lb == GUEST)
+info.append(f"{GUEST} addresses the host: {HOST} {h_count} times, {GY} {g_count} times")
 
 total_words = sum(wh) + sum(wg)
 pauses = sum(float(x) for x in re.findall(r"\[pause\s*([0-9.]+)s", text))

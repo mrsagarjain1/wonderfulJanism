@@ -8,7 +8,7 @@ changed?". Numbering: the user first called it episode 5, then corrected it to e
 the user's own Kshamavani wording, and it leads into this episode.
 
 FILES
-- script.txt .......... the script (about 1,870 words, about 12.1 minutes by the 2.58 words-per-second rule; this half of the talk is dense
+- script.txt .......... the script (about 1,860 words, about 12.0 minutes by the 2.58 words-per-second rule; this half of the talk is dense
                         but short: the Kshamavani part runs 12 minutes and its jokes about wives and mothers-in-law are left out)
 - Versions: not committed yet. The edit lists and logs of rounds 1 and 2 are in 4-tools\_logs\ (edits_ep04_r1 / r2 .txt and .log).
 
@@ -88,3 +88,8 @@ VERSION LOG
  round 2  10 edits: a Harry line to break a run, the letter's words, glosses (उत्तम क्षमा, क्षमा धर्म), "Harry" and ज्ञानी, a wording fix
  renumber the folder and the numbers inside the script: this was episode 5 and became episode 4 (the user's correction); title, "This is
           episode four" and the tease ("episode 5") changed
+ round 3  the laugh "Heh." / "Heh heh." became "Okay hehe." in all 12 places, the user's choice for a subtler laugh
+          (4-tools\_logs\edits_laugh_okay_hehe.txt); check_script.py counts only "Heh", so its laugh count now shows 0
+ round 4  option 1 (the user, 14 Nov 2026): the written laugh dropped from most Muniraj lines; kept only where the beat wants it,
+          spelled "Hmm.": the mothers beat, the status line ("never mind."" Hmm.") and the कमठ strength line.
+          The other 9 "Okay hehe." were removed (4-tools\_logs\edits_ep04_r4.txt).
