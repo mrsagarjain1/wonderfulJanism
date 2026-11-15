@@ -6,9 +6,11 @@ errors; the meaning was read from it line by line and garbled terms were restore
 The working title is a placeholder.
 Numbering: the user first called this episode 4, then corrected it to episode 3 (14 Nov 2026). The same day he chose to change episode 2's
 closing tease to point to this episode; his own Kshamavani wording now closes this episode as the tease for episode 4.
+The host's label in this script is Lina (the user renamed Harry after the 14 Nov 2026 commit); these notes still say Harry. check_script.py does not know
+the label Lina yet, so it was run on a copy with the label set back to Harry.
 
 FILES
-- script.txt .......... the script (about 2,235 words, about 14.5 minutes by the 2.58 words-per-second rule; the talk only holds about
+- script.txt .......... the script (about 2,260 words, about 14.6 minutes by the 2.58 words-per-second rule; the talk only holds about
                         35 minutes of usable content for two episodes, so both scripts are shorter than 20 minutes)
 - Versions: not committed yet. The edit lists and logs of rounds 2 are in 4-tools\_logs\ (edits_ep03_r2.txt / .log).
 
@@ -94,3 +96,5 @@ VERSION LOG
  renumber the folder and the numbers inside the script: this was episode 4 and became episode 3 (the user's correction); title, "This is
           episode three" and the tease ("episode 4") changed
  round 3  the closing tease for episode 4 now uses the user's own Kshamavani wording (4-tools\_logs\edits_ep03_r3.txt)
+ round 4  removed the exchange "Ouch. The same old morning." / "Heh. A gentle ouch. But, well, it leads somewhere." (the user's request, 14 Nov 2026);
+          the bridge "So here's a subject that will shape your life and your future" is from the talk, 3:01-3:16 (4-tools\_logs\edits_ep03_r4.txt)
