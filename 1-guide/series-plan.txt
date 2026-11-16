@@ -17,21 +17,19 @@ EPISODES  (numbering confirmed by the user on 9 Nov 2026; titles are placeholder
          Status: script written 14 Nov 2026, about 2,530 words, about 16.4 minutes. Not yet rendered.
   Why not 20 minutes each: the talk holds about 34 minutes of content at this depth. To reach 20 minutes in both, more
   material has to come in: for example the talk's own Kshamavani part (51:51-56:53, about 4 minutes) at the end of ep02.
-  ep03   "Who Decides Your Future?"     Source: 2-sources\rahasy-2 (part 1 of the series "Future results and remedies", 44:43), 2:21-5:10 and
-         11:35-28:57. The user first called it episode 4, then corrected it to episode 3 (14 Nov 2026).
-         Welcome back, no recap. Ends on कर्म (mind, speech, body) and "the look on your face", with the tease for episode 4
-         (the user's own Kshamavani wording).
-         The talk's answer: not the Lord, not the planets, not the horoscope, not even the केवली's knowledge; कर्म.
+  ep03   "Who Decides Your Future?"     Source: the whole of 2-sources\rahasy-2 (part 1 of the series "Future results and remedies", 44:43),
+         in the talk's own order, 2:21-44:43 (5:56-7:25 has no sound in the file). Host: Lina, who introduces herself and the guest.
+         On 15 Nov 2026 the user merged the earlier episodes 3 and 4 into this one long script ("time is no constraint, easy language,
+         take muniraj transcript"); it includes the ghost jokes and "time is up, in three days" at his request.
+         The talk's answer: not the Lord, not the planets, not the horoscope, not even the केवली's knowledge; कर्म. Then क्षमावाणी: a sorry
+         unties the knot of कर्म you tied, so go to the ones you bound enmity with.
+         Ends with the tease for episode 4: how कर्म really works, and what can change it.
          Folder: 3-episodes\ep03-who-decides-your-future
-         Status: script written 14 Nov 2026, about 2,253 words, about 14.6 minutes. Not yet rendered.
-  ep04   "Does Saying Sorry Change Your Future?"   Source: rahasy-2, 7:25-11:35 and 28:57-44:43 (5:56-7:25 has no sound in the file).
-         Opens with a recap of episode 3. This is the Kshamavani episode, through the talk's question "can the fruit of what I already did
-         be changed?". Ends with the tease for episode 5: how कर्म really works, and what can change it.
-         Folder: 3-episodes\ep04-does-saying-sorry-change-your-future
-         Status: script written 14 Nov 2026, about 1,860 words, about 12.0 minutes. Not yet rendered.
-  DONE (14 Nov 2026, the user chose this): the tease at the end of episode 2 now points to episode 3, "who really decides your future".
-  The user's own Kshamavani wording (context below) now closes episode 3, as the tease for episode 4, the Kshamavani episode.
-  Why ep03 and ep04 are 12 to 15 minutes: the talk has about 35 minutes of usable content; adding more would be padding.
+         Status: script written 15 Nov 2026, about 4,640 words, about 30 minutes. Not yet rendered.
+  ep04   Not written. The folder 3-episodes\ep04-does-saying-sorry-change-your-future was emptied at the user's request (15 Nov 2026);
+         the next talk will go there. The tease at the end of episode 3 promises it: how कर्म really works, and what can change it.
+  The tease at the end of episode 2 points to episode 3, "who really decides your future" (the user's choice, 14 Nov 2026).
+  The user's own Kshamavani wording (context below) was the tease for the old episode 4; episode 3 now covers Kshamavani itself.
   The talk's own Kshamavani part in rahasy-1 (SRT 51:21-56:53, about 5 minutes) is still unused. The demo held a short Kshamavani passage
   (the Prakrit verse, maitri with all beings), so do not repeat it word for word if it is used.
   Left out of ep01 and ep02: the community notes (SRT 48:56-51:21) and the harsh abortion lines.

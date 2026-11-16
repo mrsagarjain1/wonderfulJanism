@@ -1,111 +1,140 @@
 === DO NOT IMPORT — reference / sources only ===
-Notes for episode 3, "Who Decides Your Future?" (the first half of rahasy-2). For auditing. Do not feed this file to VoiceStudio.
+Notes for episode 3, "Who Decides Your Future?": the whole of rahasy-2 in one script, in the talk's own order. For auditing.
+Do not feed this file to VoiceStudio.
 Rules: 1-guide\style-guide.txt. People and facts: 1-guide\people-and-facts.txt. Source map: 2-sources\rahasy-2\source-map.txt.
 Source: 2-sources\rahasy-2\transcript\rahasy-2-full-timed.txt (timecodes are [m:ss]). The transcript is Whisper's Hindi, with many spelling
-errors; the meaning was read from it line by line and garbled terms were restored (see "check by ear").
+errors; the meaning was read line by line.
+Host: Lina (the user's choice for this episode on; episodes 1 and 2 have Harry). She introduces herself and the guest at the start.
 The working title is a placeholder.
-Numbering: the user first called this episode 4, then corrected it to episode 3 (14 Nov 2026). The same day he chose to change episode 2's
-closing tease to point to this episode; his own Kshamavani wording now closes this episode as the tease for episode 4.
-The host's label in this script is Lina (the user renamed Harry after the 14 Nov 2026 commit); these notes still say Harry. check_script.py does not know
-the label Lina yet, so it was run on a copy with the label set back to Harry.
 
 FILES
-- script.txt .......... the script (about 2,253 words, about 14.6 minutes by the 2.58 words-per-second rule; the talk only holds about
-                        35 minutes of usable content for two episodes, so both scripts are shorter than 20 minutes)
-- Versions: not committed yet. The edit lists and logs of rounds 2 are in 4-tools\_logs\ (edits_ep03_r2.txt / .log).
+- script.txt .......... the script (about 4,640 words, about 30 minutes by the 2.58 words-per-second rule). It covers the whole talk except
+                        what is listed under "left out"; the extra length comes only from the Muni's own words and examples.
+- Versions: the two earlier scripts (episode 3, 2:21-28:57, and episode 4, the Kshamavani half) are in git up to commit f44e424.
 
-WHERE EACH SECTION COMES FROM (script order)
- 1. Welcome, Harry's horoscope confession ... the host's own words (a joke about himself, not from the talk)
- 2. The ten virtues, "the same old morning" .. 2:21-3:16 (2:42-3:01 is the "same old morning")
- 3. Everyone asks about the future; the
-    astrologer; "did he decide it?" ........... 3:16-4:12
- 4. Listen with full attention; how a future
-    is decided, who is responsible, whether the
-    scriptures have future results and remedies  4:12-5:10
- 5. Not the Lord's hands; not astrology or the
-    planets; not the horoscope, not the palm .. 11:35-12:11
- 6. Not even the केवली's knowledge; the decider
-    and the informer; the book ................ 11:43-12:36 (the book: 12:23-12:36)
- 7. The tangle: the ordinary person (offering,
-    horoscope), the devout (pleasing, blaming),
-    the केवली's knowledge; the harm ............ 12:40-13:56 (13:10-13:30 the ordinary person; 12:51-13:10 blame, please, केवली;
-                                                 13:30-13:50 devout, "not necessarily Jain")
- 8. Crowds around a god or a गुरु; cheated? .... 13:56-14:12
- 9. "The monk tells futures"; पुरुषार्थ; the
-    truth of the केवली's knowledge; is what will
-    happen fixed? ............................. 14:12-15:28
-10. Saturn, राहु, केतु, an auspicious time,
-    remedies; "we reject it, and get caught" ... 15:47-15:54 and 17:13-18:00 (Saturn in the scriptures: 16:10-16:21)
-11. The smile; "I only plant the questions" .... 15:54-16:42 and 16:52-17:09 (the talk names a listener, Naveen ji; here it is Harry)
-12. The Lord saw all three; who decides when;
-    something invisible ....................... 18:00-19:20
-13. Faces, hair, eyes, voice, strength; who
-    wrote the horoscope; the special power .... 19:20-20:20
-14. Devotion; believing against deep conviction;
-    worship, night food, strained water ........ 20:20-21:43
-15. The exam, the match ........................ 21:43-22:25
-16. Why have faith; the four branches;
-    करणानुयोग; feed and weaken the power ....... 22:25-24:07
-17. It is कर्म ................................. 24:07-24:30
-18. Three ways: mind, speech, body ............. 24:30-24:52 (and 5:29-5:55)
-19. Fasting: what does going hungry achieve? .. 24:52-26:27
-20. Everyday questions: comforts, strength, the
-    gym, perfume, chants and spells, the shop,
-    the little one's illness, money, "why me?" . 26:27-28:29
-21. No tears about the future; whose
-    responsibility ............................ 28:29-28:57
-22. Harry says it back; the look on your face;
-    sign-off; the tease for episode 4 ......... the host's words; the look on the face leans on 7:25-10:11 (episode 4). The last three
-                                                lines are the user's own text about Kshamavani (moved here from the end of episode 2).
+WHERE EACH SECTION COMES FROM (script order = the talk's order, except where noted)
+ 1. Welcome; Lina introduces herself and her guest; the horoscope confession ..... the host's words
+ 2. The ten virtues; the same old morning ....................................... 2:21-3:01
+ 3. A subject that shapes your future; the astrologer; "did he decide it?" ........ 3:01-4:12
+ 4. Listen with full attention; how a future is decided, who is responsible,
+    results and remedies in the scriptures ....................................... 4:12-5:10
+ 5. "You can write your future only with what you do now"; the process depends
+    on how we act; mind, speech, body ............................................ 5:10-5:55 (5:10-5:29 is garbled, see below)
+    [5:56-7:25 has no sound in the file; 7:25 starts mid-thought]
+ 6. The face reacts; a reaction happened; something came first .................. 7:25-8:06
+ 7. Why my life is this way; why I react; the fruit; will I have to suffer it;
+    your life can change direction ............................................... 8:06-9:02
+ 8. Nothing without a reason; your own side, the other side; the question mark;
+    the reaction to the reaction; its fruit ...................................... 9:02-10:11
+ 9. Why क्षमावाणी? Can the fruit be changed? "first fight, then ask"; is it
+    scientific; brothers, husband and wife; "hold on to that doubt" .............. 10:11-11:35
+10. Not the Lord, not astrology or the planets, not the horoscope, not the palm,
+    not the केवली's knowledge; the decider and the informer; the book ............ 11:35-12:36
+11. The tangle: the ordinary person; the devout, pleased one day and blaming the
+    next; the केवली's knowledge; real harm; the crowds; "are we cheated?" ........ 12:40-14:12
+12. "The monk is telling futures"; "I'm putting it in your language"; the subtle
+    truths; पुरुषार्थ; what the केवली's knowledge really means; fixed or effort .. 14:12-15:28
+13. Fasten your seat belts; Saturn and its remedy; the smile and what it showed;
+    is Saturn in the scriptures; "I only plant the questions" ................... 15:35-17:09 (the listener the Muni read was
+                                                                                    Naveen ji; here Lina admits her own smile and
+                                                                                    Muniraj speaks in general)
+14. राहु and केतु; the auspicious time; the remedies; "we reject it, and many
+    times get caught in it" ...................................................... 17:13-18:00
+15. The principle behind it; the scriptures speak most about your present and
+    future; the Lord saw all three; who decides when; the invisible power ........ 18:00-19:20
+16. Faces, hair, eyes, noses, speech, voice, strength; who wrote the horoscope;
+    which God, sitting where; who keeps writing what comes next .................. 19:20-20:20
+17. Devotion; the विषापहार स्तोत्र; outer remedies; the scholars; the question to
+    Lina; believing against conviction; worship, no food after dark, strained water 20:20-21:43
+18. The exam and the match; who decides, how much in percent ...................... 21:43-22:25
+19. Why have faith; the Jain doctrines never touched; "are you following?";
+    करणानुयोग; entering the spiritual path; feeding and weakening the power ....... 22:25-24:07
+20. It is कर्म; "just keep doing your कर्म"; three ways; outer rituals ............ 24:07-24:52
+21. Fasting; the scholar; success in my work; obstacles ........................... 24:52-26:27 (see "left out")
+22. Comforts, strength, the gym, makeup and perfume, chants and spells; every
+    remedy laid open; the shop, the little one, money, "why me?" ................. 26:27-28:29
+23. No tears about the future; whose responsibility .............................. 28:29-28:57
+24. The little boy who falls; mothers; for an audience; grown-ups' tears; the
+    visitors and the grieving man; a positive or negative reaction; what कर्म it
+    binds (शोक, ताप, आक्रंदन, loud wailing) ....................................... 28:57-31:55
+25. "Take just this much"; the surface sorry; postcards ten days before; what the
+    letters said; the writer reads again; printed cards; the diary and the
+    printer; "you hadn't celebrated it at all" .................................... 31:55-33:56
+26. The diary is a wedding-card list; the enemy's address was never in it ........ 33:56-35:46
+27. Messages and calls; the price rise and "I'll say sorry tomorrow"; free
+    messages; forwards; the status ............................................... 35:46-37:25
+28. The old accounts; the उपसर्ग; how many कमठ we keep ready; who पार्श्वनाथ and
+    कमठ were; "I will not bow"; the attack lives later; "we only look at कमठ's
+    hatred"; not outside the law of कर्म; the strength to bear it ................ 37:25-38:30, with 40:03-40:14 and 41:20-41:31
+                                                                                    moved up so the story is told when they are named
+29. The shop "bound with a spell"; whoever did it is your enemy; say sorry ........ 38:30-39:00
+30. "Will I have to bear it? No"; the knot; nodding along ......................... 39:00-39:29 (the talk says "clapping")
+31. Start at home; mothers and daughters-in-law ("I'm touching the feet of the one
+    I held a grudge against"); whom you shout at; our own become strangers ....... 39:31-40:54
+32. The men and the mother-in-law's daughter; if she holds a grudge; if she
+    becomes a व्यंतर, a ghost; "go and meet पार्श्वनाथ"; your own wife as the
+    ghost; go now and touch her feet ............................................. 40:43-41:47 (put in at the user's request,
+                                                                                    15 Nov 2026)
+33. The words to say; "will you do it?" ........................................... 41:39-41:58
+34. Not the easy ones; strangers' उत्तम क्षमा; real forgiveness; how the future
+    gets decided; the enemy and your business; make him a friend; even your कमठ .. 41:58-43:22
+35. "Our time is up; in three days we'll take this up again" ...................... 43:22-43:31 (put in at the user's request)
+36. One thing can't wait; the mother-in-law's daughter and the son's wife; daily
+    bickering; the letter, not a forward; lightness; "the rest, next time" ....... 43:40-44:43
+37. Lina says it back; thanks; महावीर भगवान की जय; the tease for episode 4 ......... the host's words; the sign-off is the talk's
+                                                                                    own ending (44:37-44:43); the tease uses the
+                                                                                    questions the talk promises to answer
 
 LEFT OUT ON PURPOSE
-- The opening chant and invocation (0:00-2:21): garbled in the transcript, nothing to teach.
-- 5:56-7:25: no sound in the file.
-- Day-specific lines: "today Kshamavani is celebrated" (10:11-10:14, used in episode 5 without the day), "from today the class begins" (11:35),
-  "yesterday was the day of devotion, the Vishapahar hymn" (20:20-20:38; the script says "in our hymns"), "time is short today" (16:52),
-  "seat belts" (15:28-15:35).
-- The Muni's own fasting (24:52-25:33: three days, a month of sixteen-cause fasts, grain left out). The question "what does going hungry
-  achieve?" stays (25:04-26:27) without the personal facts, which are not in people-and-facts.txt.
-- "Naveen ji" (14:32-14:39, 15:54-16:21): the listener whose smile the Muni read becomes Harry.
-
-WORDS THAT ARE THE HOSTS' OWN (not from the talk)
-- Harry's jokes about himself: the horoscope on his phone before the weather, "I skip the offering", the platform after a missed train,
-  "my app says avoid conflict", "every young person I know asks the exam one", the crowd at a few temples, "I'd sign up for that last one".
-- Harry's questions that lead into the talk's points ("If someone sees my whole future, isn't it already decided?" leads into the decider
-  and the informer, 12:11-12:36) and his teach-back at the end.
-
-SOFTENED OR REWORDED (say if you want the talk's own strength)
-- 12:40-12:51: the talk says the world "ruins itself entirely" (सर्वनाश) in astrology; the script says "it does itself real harm".
-- 13:56-14:12: the talk asks why crowds gather around a god or a guru who "improves your future" and "so that we are not cheated";
-  the script keeps it as questions.
+- The opening chant and invocation (0:00-2:21): garbled in the transcript. Left out at the user's choice.
+- 5:56-7:25: no sound in the file. Left out at the user's choice.
+- The Muni's own fasting (24:52-25:33: three days, the sixteen-cause fasts): personal facts that are not in people-and-facts.txt.
+- 25:50-25:58 "यह तप्त विद्या है": the word may be तप विद्या (austerity) or तत्त्व विद्या (the science of reality). Left out until the user
+  has listened.
+- 37:25 "धन्य तुम्हारे परिणामों की दशा ...": sarcasm (style rule: no sarcasm from Muniraj).
+- 43:22-43:31 "आज महाराज जी को अपने [?] है": a garbled half sentence.
+- Every "today" of the Kshamavani day (style rule: day-neutral). The "in three days" line is kept at the user's request.
 
 THINGS TO CHECK BY EAR
-- 11:43-12:36: the talk's two words for the decider and the informer are garbled in the transcript ("निरणायक", "निरधायक", "ग्यापक");
-  read as निर्णायक/निर्धारक and ज्ञापक. The script says "decider" and "informer" in plain English.
-- 13:30-13:50: the transcript is broken where the talk names the second kind of person ("the devout, not necessarily Jain").
-- 17:18-17:28: "मुहूर्त" reads as "मूरत" in the transcript; the script says "an auspicious time".
-- 17:39-18:00: "we reject this, and many times we ourselves get caught in its fruit" (the transcript: "नकार देते हैं ... स्वयं ग्रसित भी होते हैं").
-- 23:27-23:31: the transcript says "गुणतम अनुयोग"; read as गूढ़तम ("the deepest"). The script says "the deepest one".
-- 5:22-5:29: a half sentence ("only from the present ... [write/learn?]") is not used.
-- 24:02-24:07: "when do we give that invisible power strength, and when do we weaken it" is used as the talk says it.
+- 5:10-5:29 "मात्र वर्तमान से लिख सकते हैं": garbled; used as "You can write your future only with what you do now, in the present".
+- 11:43-12:36: the Muni's words for the decider and the informer are garbled ("निरणायक", "निरधायक", "ग्यापक"); read as निर्णायक and ज्ञापक.
+- 13:30-13:50: the transcript is broken where the Muni names the devout ("not necessarily Jain").
+- 15:35: "सीट बैल ठान लीजिए" in the transcript, read as "सीट बेल्ट बाँध लीजिए", fasten your seat belts.
+- 17:18-17:28: "मूरत" read as मुहूर्त, an auspicious time.
+- 23:27-23:31: "गुणतम अनुयोग" read as गूढ़तम, the deepest.
+- 30:24-30:51: the talk's lines on tears when alone are blunter; the script keeps them a little gentler.
+- 37:54-38:21: the lines on पार्श्वनाथ ("I do not consider him faultless; he too had gathered कर्म") end in a garbled phrase; the script
+  says "set that whole chain of enmity moving".
+- 38:39-39:00: "दुकान को मान दी" read as "दुकान बाँध दी", the folk belief that someone has bound a shop with a spell.
+- 40:03: "long ago, in an earlier life" and "lives later ... the one who had been his brother": कमठ and मरुभूति, who became पार्श्वनाथ, were
+  brothers in his first life, not his last. This is the only addition from outside the talk; take it out if you prefer the talk's wording.
+- 41:20-41:31: the Muni calls कमठ's later form a व्यंतर, a भूत-पिशाच. Digambar accounts usually name the attacker संवर (शंबर) and call him a
+  ज्योतिष्क देव. The script keeps the Muni's word.
+- 41:41-41:58: "मन से मैं ... पैर पड़ के क्षमा माँगता हूँ" is used as "From my heart, I ask your forgiveness. I'm touching your feet."
+
+LAUGHS
+ Five written laughs, all "Hmm." (the user's option 1): the smile beat, the gym line, the mothers beat, the status line, the कमठ strength
+ line. Everywhere else Muniraj's smile is in the direction only.
 
 VERSION LOG
- round 1  first full draft; the checker found one Latin Hindi word, two runs of Muniraj lines and too few fillers
- round 1b rewritten with shorter beats and Harry's reactions between them (0 FAIL, one length WARN)
- round 2  more spoken fillers (13 edits), one more "Harry"
- renumber the folder and the numbers inside the script: this was episode 4 and became episode 3 (the user's correction); title, "This is
-          episode three" and the tease ("episode 4") changed
- round 3  the closing tease for episode 4 now uses the user's own Kshamavani wording (4-tools\_logs\edits_ep03_r3.txt)
- round 4  removed the exchange "Ouch. The same old morning." / "Heh. A gentle ouch. But, well, it leads somewhere." (the user's request, 14 Nov 2026);
-          the bridge "So here's a subject that will shape your life and your future" is from the talk, 3:01-3:16 (4-tools\_logs\edits_ep03_r4.txt)
- round 5  the laugh "Heh." / "Heh heh." became "Okay hehe." in all 11 places, the user's choice for a subtler laugh
-          (4-tools\_logs\edits_laugh_okay_hehe.txt); check_script.py counts only "Heh", so its laugh count now shows 0
- round 6  option 1 (the user, 14 Nov 2026): the written laugh dropped from most Muniraj lines; kept only where the beat wants it,
-          spelled "Hmm.": the smile beat ("Hmm. See? You didn't say a word") and the gym line ("gym?"" Hmm. Can you?").
-          The other 9 "Okay hehe." and the user's own "Okay hm." on the "third kind" line were removed (4-tools\_logs\edits_ep03_r6.txt).
- round 7  the six improvements the user approved (14 Nov 2026, 4-tools\_logs\edits_ep03_r7.txt): merged the remedies beat with "we reject it
-          and get caught" and dropped Lina's weakest line; trimmed the eyes-and-noses detail (19:31-19:48 stays as dark/fair faces, thin/thick
-          hair, brown/black eyes); "Fine." became "Say it is."; the hymn example became "chant the Lord's name ... and this or that just happens"
-          (20:29-20:38, without the day); the "scholars" clause folded into belief-vs-conviction; the talk's audience question became a direct
-          question to Lina (21:05-21:13); the "like the weather" simile (mine) became the talk's own "Pleased one day, blamed the next."
-          (12:51-13:10); added the tap vidya claim (25:50-25:58: "the science of तप. Austerity itself."); dropped an awkward "Actually,".
+ 15 Nov 2026  merge. The user asked for one long script from rahasy-2 in place of episodes 3 and 4 ("make it very elaborative, time is no
+              constraint, easy language, take muniraj transcript"). Written in three parts (4-tools\_logs\merge_part1-3.txt) and joined,
+              then rounds r2-r4 (4-tools\_logs\edits_ep03_merge_r2.txt to r4.txt): the विषापहार स्तोत्र, "are you following?", the
+              wedding-card list in full, "write your future only with the present", "every remedy laid open", "that's how your future gets
+              decided", and spoken fillers.
+              Carried over from the episode 3 review (not applied before): "what the केवली's knowledge really means" (not "test its truth"),
+              "you won't be left with those questions", "many times" restored, "pleased with the Lord one day", belief against conviction in
+              the talk's order, the crowds line, "just keep doing your कर्म", "I'm putting it in your language", fasten your seat belts,
+              "the scriptures speak most about your present and future", fewer "Okay" for Lina, and the small wording fixes.
+              Carried over from the episode 4 fixes of 15 Nov 2026 (round 5): your own side, the price rise, कमठ's hatred, the bound shop,
+              "even your कमठ", "he never turns against you again", the hard ones, the earlier-life precision.
+              New at the user's request: the ghost jokes (40:43-41:47) and "our time is up, in three days" (43:22). The episode 4 folder was
+              emptied at the user's request.
+ 16 Nov 2026  the user's own edits: "expressive voice" dropped from the directions of the first two Muniraj lines and of the sign-off,
+              and the sign-off is now "भगवान महावीर स्वामी की जय। आचार्य श्री विशुद्ध सागर जी महाराज की जय". check_script.py flags those three
+              directions (its baseline needs "expressive voice"); left as he wrote them.
+ 16 Nov 2026  round 5 (4-tools\_logs\edits_ep03_merge_r5.txt), at the user's request ("muniraj should not say lina name and her pronoun.
+              use in generic terms"): Muniraj no longer says "Lina" (4 places) or points at her personally. The smile beat now has Lina
+              admit her own smile while Muniraj speaks of people in general; the devotion question is "how many of us really believe";
+              the ghost joke speaks of "a wife ... her husband", "a man ... his own wife" and "the husband" instead of "you ... your own
+              wife"; the words to say end "Who among us will do it?".
