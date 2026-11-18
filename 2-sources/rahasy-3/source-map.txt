@@ -1,0 +1,24 @@
+SOURCE MAP: rahasy-3
+The talk: "भविष्य फल एवं उपाय भाग - 02: मेरे जीवन को कौन चलाता है" (Future results and remedies, part 2: who runs my life), by Muni Shri
+Samatva Sagar Ji, 49 min 33 s (audio\rahasy-3-original.mp3, copied on 18 Nov 2026 from the file received; its name ends with "[09 09 2").
+It follows rahasy-2 (part 1) and refers back to it ("since yesterday I said I'll tell your future").
+Use the transcript: transcript\rahasy-3-full-timed.txt ([m:ss] at the start of each line) or rahasy-3-full.srt. They were made in pieces of about 10 s
+by 4-tools\ingest\transcribe_pieces.py (22 min of GPU, while the episode 3 video was being built); transcript\rahasy-3-check.txt lists what needs a listen.
+No silent stretches in the file.
+
+The whole talk is ONE episode: 3-episodes\ep04-who-runs-your-life. The numbers in brackets are the section numbers in that episode's notes.txt.
+
+  0:00-2:04    Invocation: the Navkar chant, honours to Acharyas and the Jina-vani ........ not used (the user's standing choice)
+  2:04-4:54    Doer, deed and instrument; the letter; the purpose and fruit of actions ..... ep04 (2-5)
+  4:54-7:31    Someone else's name on your work; the Lord's name on everything ............ ep04 (6-7)
+  7:31-11:14   Where धर्म takes you; cause and effect; करणानुयोग; forgery ................... ep04 (8-10)
+ 11:14-17:30   "The Lord wanted it"; zero for a good paper; who messes it up; the teacher ... ep04 (11-14)
+ 17:30-21:44   Horoscopes and प्रसाद; dharma does make life good; devotion and logic ....... ep04 (15-18)
+ 21:44-28:34   Scams, the tender and the bribe; the officer; agents, PAs, the priest ........ ep04 (19-22)
+ 28:34-32:21   Faces and voices; the world not made or run by God; the गीता; the three ..... ep04 (23-25)
+ 32:21-35:29   The mirror; the soot; all-powerful by knowledge; compassion; truth not made . ep04 (26-27)
+ 35:29-38:59   The fists; the sparrow; truth and untruth; forged documents ................. ep04 (28)
+ 38:59-41:18   The magician; "I have never made anything"; compassion without राग-द्वेष .... ep04 (29-30)
+ 41:18-44:17   Time is up; the Lord exists; the mirror; the pandemic; fire and ice; tamarind  ep04 (31-33)
+ 44:17-46:27   Soot and the mirror's आरती; my own blackened face; the monkeys ............... ep04 (34-35)
+ 46:27-49:33   The principles behind पूजा; the horoscope and the दक्षिणा; stop blaming ....... ep04 (36-38)

@@ -1,0 +1,15 @@
+Decoding audio with ffmpeg to 16 kHz mono float32...
+Decoded 27,091,302 samples (1693.2s). Loading faster-whisper large-v3 on CUDA...
+Model ready. Transcribing audio with word timestamps.
+Processed 50 segments through 214.8s
+Processed 100 segments through 416.9s
+Processed 150 segments through 524.8s
+Processed 200 segments through 624.4s
+Processed 250 segments through 729.6s
+Processed 300 segments through 861.3s
+Processed 350 segments through 975.1s
+Processed 400 segments through 1097.5s
+Processed 450 segments through 1320.9s
+Processed 500 segments through 1446.7s
+Processed 550 segments through 1565.2s
+Done: 591 segments, 1693.2s audio in 301.2s.

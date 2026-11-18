@@ -1,0 +1,642 @@
+{
+ "windows": [
+  [
+   37.55,
+   58.5
+  ],
+  [
+   1594.15,
+   1609.65
+  ],
+  [
+   1638.2,
+   1641.68
+  ]
+ ],
+ "words": [
+  {
+   "start": 37.55,
+   "end": 38.19,
+   "text": " Well,",
+   "probability": 0.697
+  },
+  {
+   "start": 38.31,
+   "end": 38.93,
+   "text": " let",
+   "probability": 0.994
+  },
+  {
+   "start": 38.93,
+   "end": 39.11,
+   "text": " me",
+   "probability": 0.998
+  },
+  {
+   "start": 39.11,
+   "end": 39.33,
+   "text": " begin",
+   "probability": 0.997
+  },
+  {
+   "start": 39.33,
+   "end": 39.57,
+   "text": " with",
+   "probability": 0.996
+  },
+  {
+   "start": 39.57,
+   "end": 39.71,
+   "text": " the",
+   "probability": 0.976
+  },
+  {
+   "start": 39.71,
+   "end": 40.15,
+   "text": " ten",
+   "probability": 0.311
+  },
+  {
+   "start": 40.15,
+   "end": 40.51,
+   "text": " virtues",
+   "probability": 0.996
+  },
+  {
+   "start": 40.51,
+   "end": 40.87,
+   "text": " we've",
+   "probability": 0.852
+  },
+  {
+   "start": 40.87,
+   "end": 40.97,
+   "text": " been",
+   "probability": 0.998
+  },
+  {
+   "start": 40.97,
+   "end": 41.25,
+   "text": " climbing",
+   "probability": 0.997
+  },
+  {
+   "start": 41.25,
+   "end": 41.53,
+   "text": " through.",
+   "probability": 0.995
+  },
+  {
+   "start": 41.67,
+   "end": 42.07,
+   "text": " If",
+   "probability": 0.99
+  },
+  {
+   "start": 42.07,
+   "end": 42.27,
+   "text": " they've",
+   "probability": 0.918
+  },
+  {
+   "start": 42.27,
+   "end": 42.51,
+   "text": " really",
+   "probability": 0.997
+  },
+  {
+   "start": 42.51,
+   "end": 42.79,
+   "text": " come",
+   "probability": 0.999
+  },
+  {
+   "start": 42.79,
+   "end": 43.01,
+   "text": " into",
+   "probability": 0.996
+  },
+  {
+   "start": 43.01,
+   "end": 43.17,
+   "text": " your",
+   "probability": 0.998
+  },
+  {
+   "start": 43.17,
+   "end": 43.49,
+   "text": " life,",
+   "probability": 1.0
+  },
+  {
+   "start": 43.61,
+   "end": 43.87,
+   "text": " then",
+   "probability": 0.996
+  },
+  {
+   "start": 43.87,
+   "end": 44.01,
+   "text": " your",
+   "probability": 0.996
+  },
+  {
+   "start": 44.01,
+   "end": 44.27,
+   "text": " life",
+   "probability": 1.0
+  },
+  {
+   "start": 44.27,
+   "end": 44.43,
+   "text": " has",
+   "probability": 0.997
+  },
+  {
+   "start": 44.43,
+   "end": 44.69,
+   "text": " already",
+   "probability": 0.998
+  },
+  {
+   "start": 44.69,
+   "end": 45.15,
+   "text": " changed.",
+   "probability": 0.999
+  },
+  {
+   "start": 45.31,
+   "end": 45.67,
+   "text": " And",
+   "probability": 0.988
+  },
+  {
+   "start": 45.67,
+   "end": 45.79,
+   "text": " if",
+   "probability": 0.992
+  },
+  {
+   "start": 45.79,
+   "end": 45.89,
+   "text": " they",
+   "probability": 0.999
+  },
+  {
+   "start": 45.89,
+   "end": 46.39,
+   "text": " haven't,",
+   "probability": 1.0
+  },
+  {
+   "start": 46.39,
+   "end": 46.55,
+   "text": " you",
+   "probability": 0.984
+  },
+  {
+   "start": 46.55,
+   "end": 46.75,
+   "text": " see,",
+   "probability": 1.0
+  },
+  {
+   "start": 46.83,
+   "end": 47.27,
+   "text": " then",
+   "probability": 0.995
+  },
+  {
+   "start": 47.27,
+   "end": 47.51,
+   "text": " every",
+   "probability": 0.998
+  },
+  {
+   "start": 47.51,
+   "end": 47.81,
+   "text": " morning",
+   "probability": 0.998
+  },
+  {
+   "start": 47.81,
+   "end": 48.09,
+   "text": " is",
+   "probability": 0.996
+  },
+  {
+   "start": 48.09,
+   "end": 48.21,
+   "text": " the",
+   "probability": 0.999
+  },
+  {
+   "start": 48.21,
+   "end": 48.41,
+   "text": " same",
+   "probability": 1.0
+  },
+  {
+   "start": 48.41,
+   "end": 48.57,
+   "text": " old",
+   "probability": 0.999
+  },
+  {
+   "start": 48.57,
+   "end": 48.87,
+   "text": " morning,",
+   "probability": 0.999
+  },
+  {
+   "start": 49.01,
+   "end": 49.71,
+   "text": " the",
+   "probability": 0.998
+  },
+  {
+   "start": 49.71,
+   "end": 49.89,
+   "text": " one",
+   "probability": 1.0
+  },
+  {
+   "start": 49.89,
+   "end": 50.03,
+   "text": " you've",
+   "probability": 0.988
+  },
+  {
+   "start": 50.03,
+   "end": 50.23,
+   "text": " already",
+   "probability": 0.994
+  },
+  {
+   "start": 50.23,
+   "end": 50.55,
+   "text": " lived",
+   "probability": 1.0
+  },
+  {
+   "start": 50.55,
+   "end": 50.91,
+   "text": " countless",
+   "probability": 0.999
+  },
+  {
+   "start": 50.91,
+   "end": 51.33,
+   "text": " times.",
+   "probability": 1.0
+  },
+  {
+   "start": 51.83,
+   "end": 52.33,
+   "text": " So",
+   "probability": 0.998
+  },
+  {
+   "start": 52.33,
+   "end": 52.51,
+   "text": " now",
+   "probability": 0.882
+  },
+  {
+   "start": 52.51,
+   "end": 52.69,
+   "text": " we",
+   "probability": 0.861
+  },
+  {
+   "start": 52.69,
+   "end": 52.85,
+   "text": " take",
+   "probability": 0.477
+  },
+  {
+   "start": 52.85,
+   "end": 53.17,
+   "text": " up",
+   "probability": 1.0
+  },
+  {
+   "start": 53.17,
+   "end": 53.27,
+   "text": " a",
+   "probability": 1.0
+  },
+  {
+   "start": 53.27,
+   "end": 53.59,
+   "text": " subject",
+   "probability": 1.0
+  },
+  {
+   "start": 53.59,
+   "end": 53.91,
+   "text": " that",
+   "probability": 0.999
+  },
+  {
+   "start": 53.91,
+   "end": 54.19,
+   "text": " shapes",
+   "probability": 1.0
+  },
+  {
+   "start": 54.19,
+   "end": 54.51,
+   "text": " your",
+   "probability": 1.0
+  },
+  {
+   "start": 54.51,
+   "end": 54.81,
+   "text": " life",
+   "probability": 1.0
+  },
+  {
+   "start": 54.81,
+   "end": 55.53,
+   "text": " and",
+   "probability": 0.983
+  },
+  {
+   "start": 55.53,
+   "end": 55.65,
+   "text": " your",
+   "probability": 1.0
+  },
+  {
+   "start": 55.65,
+   "end": 56.03,
+   "text": " future.",
+   "probability": 1.0
+  },
+  {
+   "start": 56.03,
+   "end": 57.17,
+   "text": " because",
+   "probability": 0.552
+  },
+  {
+   "start": 57.17,
+   "end": 57.47,
+   "text": " deep",
+   "probability": 0.979
+  },
+  {
+   "start": 57.47,
+   "end": 57.77,
+   "text": " down",
+   "probability": 0.997
+  },
+  {
+   "start": 1594.15,
+   "end": 1594.83,
+   "text": " Let",
+   "probability": 0.508
+  },
+  {
+   "start": 1594.83,
+   "end": 1595.15,
+   "text": " me",
+   "probability": 0.999
+  },
+  {
+   "start": 1595.15,
+   "end": 1595.53,
+   "text": " say",
+   "probability": 0.999
+  },
+  {
+   "start": 1595.53,
+   "end": 1595.71,
+   "text": " it",
+   "probability": 1.0
+  },
+  {
+   "start": 1595.71,
+   "end": 1595.99,
+   "text": " back.",
+   "probability": 0.999
+  },
+  {
+   "start": 1596.69,
+   "end": 1597.37,
+   "text": " My",
+   "probability": 1.0
+  },
+  {
+   "start": 1597.37,
+   "end": 1597.97,
+   "text": " future",
+   "probability": 1.0
+  },
+  {
+   "start": 1597.97,
+   "end": 1598.65,
+   "text": " isn't",
+   "probability": 0.999
+  },
+  {
+   "start": 1598.65,
+   "end": 1599.05,
+   "text": " decided",
+   "probability": 1.0
+  },
+  {
+   "start": 1599.05,
+   "end": 1599.45,
+   "text": " by",
+   "probability": 1.0
+  },
+  {
+   "start": 1599.45,
+   "end": 1599.63,
+   "text": " the",
+   "probability": 1.0
+  },
+  {
+   "start": 1599.63,
+   "end": 1599.91,
+   "text": " Lord,",
+   "probability": 0.982
+  },
+  {
+   "start": 1600.05,
+   "end": 1600.45,
+   "text": " or",
+   "probability": 0.998
+  },
+  {
+   "start": 1600.45,
+   "end": 1600.59,
+   "text": " the",
+   "probability": 1.0
+  },
+  {
+   "start": 1600.59,
+   "end": 1601.05,
+   "text": " planets,",
+   "probability": 1.0
+  },
+  {
+   "start": 1601.33,
+   "end": 1601.69,
+   "text": " or",
+   "probability": 1.0
+  },
+  {
+   "start": 1601.69,
+   "end": 1601.87,
+   "text": " my",
+   "probability": 1.0
+  },
+  {
+   "start": 1601.87,
+   "end": 1602.43,
+   "text": " horoscope.",
+   "probability": 1.0
+  },
+  {
+   "start": 1603.25,
+   "end": 1603.93,
+   "text": " Even",
+   "probability": 1.0
+  },
+  {
+   "start": 1603.93,
+   "end": 1604.17,
+   "text": " the",
+   "probability": 1.0
+  },
+  {
+   "start": 1604.17,
+   "end": 1604.75,
+   "text": " Kevali",
+   "probability": 0.767
+  },
+  {
+   "start": 1604.75,
+   "end": 1605.09,
+   "text": " who",
+   "probability": 0.964
+  },
+  {
+   "start": 1605.09,
+   "end": 1605.53,
+   "text": " sees",
+   "probability": 1.0
+  },
+  {
+   "start": 1605.53,
+   "end": 1605.77,
+   "text": " it",
+   "probability": 1.0
+  },
+  {
+   "start": 1605.77,
+   "end": 1606.09,
+   "text": " all,",
+   "probability": 1.0
+  },
+  {
+   "start": 1606.19,
+   "end": 1606.91,
+   "text": " only",
+   "probability": 1.0
+  },
+  {
+   "start": 1606.91,
+   "end": 1607.35,
+   "text": " sees",
+   "probability": 1.0
+  },
+  {
+   "start": 1607.35,
+   "end": 1607.67,
+   "text": " it.",
+   "probability": 1.0
+  },
+  {
+   "start": 1607.93,
+   "end": 1608.61,
+   "text": " He",
+   "probability": 1.0
+  },
+  {
+   "start": 1608.61,
+   "end": 1609.05,
+   "text": " doesn't",
+   "probability": 1.0
+  },
+  {
+   "start": 1609.05,
+   "end": 1609.31,
+   "text": " write",
+   "probability": 1.0
+  },
+  {
+   "start": 1609.31,
+   "end": 1609.53,
+   "text": " it.",
+   "probability": 1.0
+  },
+  {
+   "start": 1638.2,
+   "end": 1638.84,
+   "text": " I",
+   "probability": 0.958
+  },
+  {
+   "start": 1638.84,
+   "end": 1639.2,
+   "text": " think",
+   "probability": 0.991
+  },
+  {
+   "start": 1639.2,
+   "end": 1639.64,
+   "text": " I",
+   "probability": 0.991
+  },
+  {
+   "start": 1639.64,
+   "end": 1639.96,
+   "text": " know",
+   "probability": 0.999
+  },
+  {
+   "start": 1639.96,
+   "end": 1640.22,
+   "text": " who",
+   "probability": 0.995
+  },
+  {
+   "start": 1640.22,
+   "end": 1640.38,
+   "text": " my",
+   "probability": 0.999
+  },
+  {
+   "start": 1640.38,
+   "end": 1640.8,
+   "text": " first",
+   "probability": 0.995
+  },
+  {
+   "start": 1640.8,
+   "end": 1641.08,
+   "text": " one",
+   "probability": 0.999
+  },
+  {
+   "start": 1641.08,
+   "end": 1641.32,
+   "text": " is.",
+   "probability": 0.999
+  }
+ ]
+}

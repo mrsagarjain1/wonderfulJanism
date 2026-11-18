@@ -26,8 +26,15 @@ EPISODES  (numbering confirmed by the user on 9 Nov 2026; titles are placeholder
          Ends with the tease for episode 4: how कर्म really works, and what can change it.
          Folder: 3-episodes\ep03-who-decides-your-future
          Status: script written 15 Nov 2026, about 4,640 words, about 30 minutes. Not yet rendered.
-  ep04   Not written. The folder 3-episodes\ep04-does-saying-sorry-change-your-future was emptied at the user's request (15 Nov 2026);
-         the next talk will go there. The tease at the end of episode 3 promises it: how कर्म really works, and what can change it.
+  ep04   "Who Runs Your Life?"          Source: the whole of 2-sources\rahasy-3 (part 2 of "Future results and remedies": मेरे जीवन को कौन
+         चलाता है, 49:33), in the talk's own order, 2:04-49:33. Host: Lina. The talk's answer: we do the work and write the Lord's name on
+         it, which is forgery; the Lord doesn't make or run the world and takes no bribe; He is like a mirror that shows the soot on our
+         face, but we put it there. Ends with the tease for episode 5: how कर्म really works, who the doer is, and what takes the soot off.
+         Folder: 3-episodes\ep04-who-runs-your-life (the emptied ep04 folder, renamed on 18 Nov 2026)
+         Status: script written 18 Nov 2026, about 6,060 words, about 39 minutes. Not yet rendered.
+         Episode 3's tease (already rendered) also promises fasting, chants, effort and "how to give the invisible power strength";
+         this talk doesn't reach those. Episode 4 opens with Lina saying the episode was meant to be about how कर्म works, and asking
+         first who runs her life.
   The tease at the end of episode 2 points to episode 3, "who really decides your future" (the user's choice, 14 Nov 2026).
   The user's own Kshamavani wording (context below) was the tease for the old episode 4; episode 3 now covers Kshamavani itself.
   The talk's own Kshamavani part in rahasy-1 (SRT 51:21-56:53, about 5 minutes) is still unused. The demo held a short Kshamavani passage
@@ -47,6 +54,6 @@ THE USER'S CONTEXT FOR KSHAMAVANI (now the tease at the end of episode 3; the Ks
   part of everyday life, toward inner peace and self-purification.
 
 NEXT DISCOURSES
-  A new talk gets its own folder 2-sources\rahasy-3 (same shape as rahasy-1 and rahasy-2) and new episode folders in 3-episodes.
+  A new talk gets its own folder 2-sources\rahasy-4 (same shape as rahasy-1 to rahasy-3) and new episode folders in 3-episodes.
   Run 4-tools\ingest\transcribe_pieces.py <source folder> (see 4-tools\README.txt), read the <talk>-check.txt report first, and write
   from <talk>-full-timed.txt.

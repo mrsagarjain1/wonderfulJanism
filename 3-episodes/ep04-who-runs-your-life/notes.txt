@@ -1,0 +1,125 @@
+=== DO NOT IMPORT — reference / sources only ===
+Notes for episode 4, "Who Runs Your Life?": the whole of rahasy-3 in one script, in the talk's own order. For auditing.
+Do not feed this file to VoiceStudio.
+Rules: 1-guide\style-guide.txt. People and facts: 1-guide\people-and-facts.txt. Source map: 2-sources\rahasy-3\source-map.txt.
+Source: 2-sources\rahasy-3\transcript\rahasy-3-full-timed.txt (timecodes are [m:ss]). The talk: "भविष्य फल एवं उपाय भाग - 02:
+मेरे जीवन को कौन चलाता है" (Future results and remedies, part 2: who runs my life), Muni Shri Samatva Sagar Ji, 49:33. The transcript is
+Whisper's Hindi, with many spelling errors; the meaning was read line by line.
+Host: Lina. Muniraj never says her name or singles her out. The working title is the talk's own question.
+
+FILES
+- script.txt .......... the script (about 6,060 words, about 39 minutes by the 2.58 words-per-second rule). It covers the whole talk except
+                        what is listed under "left out"; the extra length comes only from the Muni's own words and examples.
+
+WHERE EACH SECTION COMES FROM (script order = the talk's order)
+ 1. Welcome; recap of episode 3; "who is actually running my life?" ............ the host's words (the question is the talk's title)
+ 2. Talks on धर्म teach us to do it; every gathering connects you to an action,
+    so that a कर्म gets done .................................................... 2:04-2:41
+ 3. The letter: कर्ता, कर्म, करण (doer, deed, instrument); three questions ....... 2:41-3:36
+ 4. A purpose behind every action; letters of the past and of now; the fruit ...... 3:36-4:34
+ 5. The actions of धर्म: पूजा, and real effort ..................................... 4:34-4:54
+ 6. Someone else's name on your answer paper; articles printed under another
+    name; who earns and who works .................................................. 4:54-6:14
+ 7. The Lord's name on everything: ghostwriting, royalties; "why even come to the
+    temple?"; "it's all the Lord's doing" .......................................... 6:14-7:31
+ 8. Where धर्म takes you; devotion, logic and conduct studied before; the
+    principles underneath; cause and effect; so many kinds of people ............... 7:31-9:11
+ 9. करणानुयोग; the Lord never claimed to have made it; "whose letter it is" ........ 9:11-9:46
+10. कूटलेख क्रिया, forgery: the land, the exam card, the false record ............. 9:46-11:14
+11. "Because the Lord wanted it"; no devotion?; the कर्म is mine and the name His;
+    the biggest liar; zero for a good paper ....................................... 11:14-12:19
+12. Good work zero, bad work top marks; "we've worshipped You all our lives"; who
+    is messing it up; the flat nose, the hair, the teeth ........................... 12:19-13:35
+13. When things go well; why have faith; "God does nothing"; who catches a
+    forgery; the teacher who helps you copy ........................................ 13:35-14:47
+14. Teachers are pleased quickly; the practicals; the neighbour's son; merit or
+    something mixed in; राग and द्वेष; are the Lord and the teacher the same ....... 14:47-17:30
+15. "Last time I said I'd tell your future"; exams, business, planets, प्रसाद;
+    please the god like the teacher; दर्शन; "it's gone very quiet" ................. 17:30-18:39
+16. Bad days; someone is messing it up; a power to please .......................... 18:39-19:35
+17. The actions of धर्म do make life good; the language of devotion and of logic;
+    "the Lord gives"; angry and pleased like the teacher ........................... 19:35-21:09
+18. Should I give up the actions? A good person doesn't make a mess; the
+    responsibility isn't the Lord's ................................................. 21:09-21:44
+19. A world of scams; connections and bribes; the tender (fifty thousand rupees of
+    work, a bill for five lakh); the man at the top fed a bribe; प्रसाद to pass the
+    tender .......................................................................... 21:44-23:23
+20. The officer nobody points at; behind bars; the Lord as the biggest officer;
+    "let the scam-world run" ....................................................... 23:34-25:01
+21. "ज्ञानियों, think": then the Lord runs a scam; why do His devotion; the little
+    bribe, पूजा and अभिषेक; we can't speak because He's big; who is big; we never
+    question Him but we blame Him .................................................. 25:01-26:57
+22. Agents and PAs; "why do people come to us monks?"; the priest and the
+    butter-polish; frightened people; pointing a finger at the Lord himself;
+    someone else will take the bribe ............................................... 26:57-28:34
+23. If the Lord did this; crooked and beautiful faces, sweet and harsh voices ...... 28:34-29:08
+24. Did the Lord make us? In the Jain view the world is not made or run by God;
+    the गीता; other traditions ...................................................... 29:08-30:13
+25. All-powerful, all-knowing, full of compassion: the three together; why the
+    world cries ..................................................................... 30:13-32:21
+26. The answer: nobody's doer; doesn't impose; as you did, so it will be; the
+    mirror; doesn't arrange; the soot; why all-powerful; in every particle; His
+    compassion: "you did this, this is its fruit, now do this" .................... 32:21-34:46
+27. "Nobody runs it, I didn't make it, I only tell it"; truth can't be made ........ 34:46-35:29
+28. The closed fists; the philosopher and the sparrow; the trap; the Lord knows the
+    intention; truth turned into a lie; making what wasn't there; forged documents;
+    not the maker, destroyer or runner .............................................. 35:29-38:59
+29. The magician: ताज महल, शिखर जी, the लाल मंदिर; illusion or not .................. 38:59-40:17
+30. "I have never made anything"; compassion free of राग and द्वेष, not the
+    teacher's pity; purity, complete knowledge, teaching for the good of all ........ 40:17-41:18
+31. "Time is up; stay near the Lord longer and He'll be more pleased" (the Muni's
+    own joke); none of it is the Lord's making; a scammer can't be a good person ... 41:18-41:50
+    (Lina's "Was that a test?" and Muniraj's "A small one" are the hosts' framing)
+32. The Lord exists but doesn't mess; the mirror; the pandemic; the Lord doesn't
+    melt; things happen by themselves and He knows them; don't lose faith ........... 41:50-43:10
+33. Fire and ice in the mirror; the sour tamarind; राग and द्वेष ...................... 43:10-44:17
+34. The mirror shows the soot; आरती and food for the mirror; will devotion destroy
+    कर्म? the Lord or I? ............................................................ 44:17-45:02
+35. I blacken my own face; dark deeds; the monkeys; the mirror shows the soot but
+    doesn't put it on or take it off ................................................ 45:02-46:27 (see "softened")
+36. The principles behind पूजा; करणानुयोग; the horoscope; nobody up there; the Lord
+    exists; faith in His truth; the अरहंत .......................................... 46:27-47:52
+37. Who wrote your horoscope; the holy man as PA; the son's exam; the दक्षिणा; why
+    the planets went bad; the theory of कर्म ........................................ 47:52-48:54
+38. Stop blaming; the headache; the Lord isn't the doer; doer and deed next time ... 48:54-49:33
+39. Lina says it back; thanks; sign-off; the tease for episode 5 ................... the host's words. The sign-off is the user's
+                                                                                      own from episode 3 (the talk ends "बोलिए महावीर
+                                                                                      भगवान की जय"). The tease uses what the talk says
+                                                                                      comes next (41:39-41:42, 47:04, 49:18-49:33).
+
+LEFT OUT ON PURPOSE
+- 0:00-2:04: the opening chant and invocation (the user's standing choice).
+- 6:25-6:33: an 8-second stretch Whisper heard only as "येस"; nothing usable.
+- 13:15 "मेरी आँखों को बहना कर दिया": garbled (perhaps भैंगा, cross-eyed); the list keeps the nose, the hair and the teeth.
+- The listeners the Muni names: संजीव भैया (14:38) and प्रियांक (16:40, 26:01, 35:38).
+- 23:23-23:34 "are you hearing me, or understanding me?": teasing the hall; the "it's gone very quiet" joke at 18:22 is kept instead.
+- 8:01 the name of the text स्वरूप संबोधन (the script says "the books of logic, and the books of conduct").
+- Every "today", "since yesterday" and "from today" (day-neutral rule): the script says "last time" and "from now on".
+
+SOFTENED (say if you want the talk's own strength)
+- 45:02-45:38: the Muni speaks of dark and fair faces as skin ("who made the dark faces? Don't be angry that you're dark"). The script keeps his
+  point, that the soot is our own doing, through the idiom मुँह काला करना and the black-faced and red-faced monkeys, without skin colour.
+- 7:01 "you people shouldn't come to the temple at all": kept as the rhetorical "So why even come to the temple?", with Lina's answer that it
+  isn't really about the temple.
+
+THINGS TO CHECK BY EAR
+- 29:34-29:56, the गीता: the Muni's words ("I am not the doer of creation, it is not my deed, nobody made it, nobody makes it") go further than
+  the verse. The script follows the verse itself, गीता 5.14: न कर्तृत्वं न कर्माणि लोकस्य सृजति प्रभुः । न कर्मफलसंयोगं स्वभावस्तु प्रवर्तते ॥
+  (the Lord does not create doership, or deeds, or the link between a deed and its fruit; nature does). Please listen.
+- 35:58-37:30, the sparrow: the transcript doesn't give how the Lord answers. It says only that He isn't trapped, because He knows the
+  questioner's intention, and then turns to truth and untruth. The script tells it that way. If you know the ending, send it.
+- 35:18-35:29 "यदि सत्य ही बनने लग गया तो बड़ा सत्य हो जाएगा": read as "the biggest lie".
+- 13:55-14:00 "ऐसा नए वक्त यही सोचते हैं": read as "that's how some people think these days".
+- 22:43 the tender: "50,000 का काम ... 5,00,000 का बिल", as heard.
+- 39:18 "लाल मंदिर जो लाल किले के सम्मुख है": the Digambar Jain Lal Mandir in Chandni Chowk, Delhi.
+- 44:50 "कर्म छह हो जाएं": read as "कर्म क्षय हो जाएं", may our कर्म be destroyed.
+
+LAUGHS
+ Five written laughs, all "Hmm." (the user's rule for the Lina episodes): "just introduce me to him once", "it's gone very quiet", the
+ monks as the Lord's PAs, "a small one", the sour tamarind. Everywhere else Muniraj's smile is in the direction only.
+
+VERSION LOG
+ 18 Nov 2026  first draft, written in four parts while the transcription ran (4-tools\_logs\ep04_part1-4.txt), then round 1 (76 edits,
+              4-tools\_logs\edits_ep04_r1.txt: short Lina lines to break long runs of Muniraj, long lines split, spoken fillers) and
+              round 2 (13 more splits, edits_ep04_r2.txt). check_script.py: 0 FAIL; the two WARNs are length and Muniraj's average line
+              (27 words against a target of 20). Directions use the full baseline with "expressive voice". Not rendered.
