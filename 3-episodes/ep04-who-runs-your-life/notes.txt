@@ -8,7 +8,7 @@ Whisper's Hindi, with many spelling errors; the meaning was read line by line.
 Host: Lina. Muniraj never says her name or singles her out. The working title is the talk's own question.
 
 FILES
-- script.txt .......... the script (about 6,060 words, about 39 minutes by the 2.58 words-per-second rule). It covers the whole talk except
+- script.txt .......... the script (about 6,130 words, about 40 minutes by the 2.58 words-per-second rule). It covers the whole talk except
                         what is listed under "left out"; the extra length comes only from the Muni's own words and examples.
 
 WHERE EACH SECTION COMES FROM (script order = the talk's order)
@@ -57,9 +57,10 @@ WHERE EACH SECTION COMES FROM (script order = the talk's order)
     the गीता; other traditions ...................................................... 29:08-30:13
 25. All-powerful, all-knowing, full of compassion: the three together; why the
     world cries ..................................................................... 30:13-32:21
-26. The answer: nobody's doer; doesn't impose; as you did, so it will be; the
-    mirror; doesn't arrange; the soot; why all-powerful; in every particle; His
-    compassion: "you did this, this is its fruit, now do this" .................... 32:21-34:46
+26. The answer: infinite knowledge and infinite power within the Lord's own soul,
+    not control over another soul; nobody's doer; doesn't impose; as you did,
+    so it will be; the mirror; no particle outside His knowledge (not a soul
+    spread through the universe); compassion as revealing the path ................. 32:21-34:46
 27. "Nobody runs it, I didn't make it, I only tell it"; truth can't be made ........ 34:46-35:29
 28. The closed fists; the philosopher and the sparrow; the trap; the Lord knows the
     intention; truth turned into a lie; making what wasn't there; forged documents;
@@ -70,8 +71,9 @@ WHERE EACH SECTION COMES FROM (script order = the talk's order)
 31. "Time is up; stay near the Lord longer and He'll be more pleased" (the Muni's
     own joke); none of it is the Lord's making; a scammer can't be a good person ... 41:18-41:50
     (Lina's "Was that a test?" and Muniraj's "A small one" are the hosts' framing)
-32. The Lord exists but doesn't mess; the mirror; the pandemic; the Lord doesn't
-    melt; things happen by themselves and He knows them; don't lose faith ........... 41:50-43:10
+32. The Lord exists but doesn't manipulate results; the mirror; the pandemic;
+    not emotionally shaken; events unfold through their own causes and कर्म and
+    He knows them completely; don't lose faith ...................................... 41:50-43:10
 33. Fire and ice in the mirror; the sour tamarind; राग and द्वेष ...................... 43:10-44:17
 34. The mirror shows the soot; आरती and food for the mirror; will devotion destroy
     कर्म? the Lord or I? ............................................................ 44:17-45:02
@@ -121,5 +123,12 @@ LAUGHS
 VERSION LOG
  18 Nov 2026  first draft, written in four parts while the transcription ran (4-tools\_logs\ep04_part1-4.txt), then round 1 (76 edits,
               4-tools\_logs\edits_ep04_r1.txt: short Lina lines to break long runs of Muniraj, long lines split, spoken fillers) and
-              round 2 (13 more splits, edits_ep04_r2.txt). check_script.py: 0 FAIL; the two WARNs are length and Muniraj's average line
-              (27 words against a target of 20). Directions use the full baseline with "expressive voice". Not rendered.
+              round 2 (13 more splits, edits_ep04_r2.txt).
+ 18 Nov 2026  review rounds 3-6, approved by the user: doctrinal clarity and easy English (r3); "scam"/"mess" reduced from 34 uses to 2
+              while keeping the tender, bribe and PA examples (r4); 24 dense Muniraj turns split (r5); six serious Lina paraphrases added
+              to break the remaining five-line runs (r6). Key corrections: events unfold through their own causes and कर्म, not "by
+              themselves"; infinite power is within the Lord's own soul, not control over another; every particle is known to Him, His
+              soul is not spread through the universe; the गीता wording is neutral; the real cause is our own कर्म; Lina no longer jokes
+              about monks or invents an office for herself. The sparrow's missing answer was not invented.
+              check_script.py: 0 FAIL, 0 WARN after the user removed the fixed-duration rule (18 Nov 2026). 6,133 words, about 39.6 minutes;
+              Muniraj averages 23.9 words per line, down from 32.1 in the first draft. Not rendered.

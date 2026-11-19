@@ -175,7 +175,7 @@ if wg:
     avg_g = sum(wg) / len(wg)
     info.append(f"{GUEST}: {len(wg)} lines | {sum(wg)} words | avg {avg_g:.1f} | longest {max(wg)}")
     if not 15 <= avg_g <= 25:
-        warn(0, f"{GUEST} averages {avg_g:.1f} words per line (target about 20)")
+        warn(0, f"{GUEST} averages {avg_g:.1f} words per line (preferred about 20 words for natural delivery)")
     for n, lb, l in speech:
         w = len(spoken(l).split())
         if lb == GUEST and w > 48:
@@ -202,9 +202,7 @@ info.append(f"{GUEST} addresses the host: {HOST} {h_count} times, {GY} {g_count}
 total_words = sum(wh) + sum(wg)
 pauses = sum(float(x) for x in re.findall(r"\[pause\s*([0-9.]+)s", text))
 est_min = (total_words / WORDS_PER_SECOND + pauses) / 60
-info.append(f"TOTAL {total_words} words | pauses {pauses:.1f}s | about {est_min:.1f} min of audio (target 19-21 min, about 3,000 words)")
-if not 2850 <= total_words <= 3150:
-    warn(0, f"{total_words} words is outside 2,850-3,150 (about 20 minutes)")
+info.append(f"TOTAL {total_words} words | pauses {pauses:.1f}s | about {est_min:.1f} min of audio (no fixed duration target)")
 
 out = info + [""] + fails + warns + ["", f"RESULT: {len(fails)} FAIL, {len(warns)} WARN"]
 report("check_script", out, ep)

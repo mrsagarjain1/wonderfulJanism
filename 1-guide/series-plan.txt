@@ -1,7 +1,7 @@
 SERIES PLAN: Inner Science
 "A new series where the mystery reveals itself."
 Two voices: Harry (host, knows nothing about Jainism) and Muniraj (Muni Shri Samatva Sagar Ji, first person).
-Each episode: about 20 minutes, about 3,000 words, rendered as one job. Style rules: style-guide.txt.
+Each episode: no fixed duration or word target. Use the source as fully as its topic needs; keep it clear, natural and complete. Never pad or cut to meet a time. Style rules: style-guide.txt.
 
 EPISODES  (numbering confirmed by the user on 9 Nov 2026; titles are placeholders)
   demo   The whole talk in one 20-minute script. Style reference, not part of the release numbering.
@@ -15,8 +15,7 @@ EPISODES  (numbering confirmed by the user on 9 Nov 2026; titles are placeholder
          it used to tease Kshamavani).
          Folder: 3-episodes\ep02-purity-in-real-life
          Status: script written 14 Nov 2026, about 2,530 words, about 16.4 minutes. Not yet rendered.
-  Why not 20 minutes each: the talk holds about 34 minutes of content at this depth. To reach 20 minutes in both, more
-  material has to come in: for example the talk's own Kshamavani part (51:51-56:53, about 4 minutes) at the end of ep02.
+  ep01 and ep02 use all of the relevant material chosen from rahasy-1. Their shorter lengths are natural; do not pad them with matter outside the talk.
   ep03   "Who Decides Your Future?"     Source: the whole of 2-sources\rahasy-2 (part 1 of the series "Future results and remedies", 44:43),
          in the talk's own order, 2:21-44:43 (5:56-7:25 has no sound in the file). Host: Lina, who introduces herself and the guest.
          On 15 Nov 2026 the user merged the earlier episodes 3 and 4 into this one long script ("time is no constraint, easy language,
@@ -31,7 +30,7 @@ EPISODES  (numbering confirmed by the user on 9 Nov 2026; titles are placeholder
          it, which is forgery; the Lord doesn't make or run the world and takes no bribe; He is like a mirror that shows the soot on our
          face, but we put it there. Ends with the tease for episode 5: how कर्म really works, who the doer is, and what takes the soot off.
          Folder: 3-episodes\ep04-who-runs-your-life (the emptied ep04 folder, renamed on 18 Nov 2026)
-         Status: script written 18 Nov 2026, about 6,060 words, about 39 minutes. Not yet rendered.
+         Status: script revised 18 Nov 2026, 6,133 words, about 40 minutes. Not yet rendered.
          Episode 3's tease (already rendered) also promises fasting, chants, effort and "how to give the invisible power strength";
          this talk doesn't reach those. Episode 4 opens with Lina saying the episode was meant to be about how कर्म works, and asking
          first who runs her life.

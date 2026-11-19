@@ -52,7 +52,9 @@ Every new script must read and sound like it. 4-tools\script\check_script.py tes
 - If the talk is unclear or the transcript is garbled, leave the point out or ask the user. Do not guess.
 
 6. LENGTH AND SHAPE
-- About 3,000 words = about 20 minutes (the demo's 3,050 words rendered to 19.7 min, about 2.58 words per second).
+- No fixed duration or word target. Use as much of the source as the topic needs for a complete, clear and natural conversation.
+  Never pad with outside material or cut a complete point merely to reach a time. The measured rate, about 2.58 words per second,
+  is only for estimating the finished audio length.
 - Episode 1 opens: "Welcome to Inner Science, a new series where the mystery reveals itself. This is episode one." Then the guest intro.
   Later episodes open with a short "welcome back" (two or three lines).
 - Every episode ends with Harry saying "Let's continue the conversation in episode N of Inner Science, where we talk about <topic>",
