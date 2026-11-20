@@ -1,0 +1,1472 @@
+[
+  {
+    "start": 0.0,
+    "end": 12.8,
+    "speaker": "Lina",
+    "words": 32
+  },
+  {
+    "start": 12.8,
+    "end": 13.4,
+    "speaker": "Muniraj",
+    "words": 1
+  },
+  {
+    "start": 13.58,
+    "end": 15.9,
+    "speaker": "Lina",
+    "words": 5
+  },
+  {
+    "start": 16.6,
+    "end": 17.4,
+    "speaker": "Lina",
+    "words": 3
+  },
+  {
+    "start": 17.4,
+    "end": 18.02,
+    "speaker": "Muniraj",
+    "words": 1
+  },
+  {
+    "start": 18.02,
+    "end": 26.34,
+    "speaker": "Lina",
+    "words": 21
+  },
+  {
+    "start": 26.34,
+    "end": 26.86,
+    "speaker": "Muniraj",
+    "words": 1
+  },
+  {
+    "start": 26.86,
+    "end": 35.34,
+    "speaker": "Lina",
+    "words": 24
+  },
+  {
+    "start": 36.06,
+    "end": 36.58,
+    "speaker": "Muniraj",
+    "words": 1
+  },
+  {
+    "start": 36.68,
+    "end": 37.86,
+    "speaker": "Lina",
+    "words": 5
+  },
+  {
+    "start": 38.08,
+    "end": 64.22,
+    "speaker": "Muniraj",
+    "words": 83
+  },
+  {
+    "start": 65.58,
+    "end": 75.84,
+    "speaker": "Muniraj",
+    "words": 36
+  },
+  {
+    "start": 75.84,
+    "end": 82.46,
+    "speaker": "Lina",
+    "words": 13
+  },
+  {
+    "start": 82.82,
+    "end": 111.84,
+    "speaker": "Muniraj",
+    "words": 96
+  },
+  {
+    "start": 112.0,
+    "end": 115.22,
+    "speaker": "Lina",
+    "words": 13
+  },
+  {
+    "start": 115.7,
+    "end": 130.08,
+    "speaker": "Muniraj",
+    "words": 34
+  },
+  {
+    "start": 131.04,
+    "end": 152.54,
+    "speaker": "Muniraj",
+    "words": 62
+  },
+  {
+    "start": 153.26,
+    "end": 155.26,
+    "speaker": "Muniraj",
+    "words": 8
+  },
+  {
+    "start": 155.52,
+    "end": 161.64,
+    "speaker": "Lina",
+    "words": 15
+  },
+  {
+    "start": 161.84,
+    "end": 185.04,
+    "speaker": "Muniraj",
+    "words": 82
+  },
+  {
+    "start": 185.28,
+    "end": 188.4,
+    "speaker": "Lina",
+    "words": 11
+  },
+  {
+    "start": 188.52,
+    "end": 202.96,
+    "speaker": "Muniraj",
+    "words": 66
+  },
+  {
+    "start": 203.08,
+    "end": 206.92,
+    "speaker": "Lina",
+    "words": 10
+  },
+  {
+    "start": 207.16,
+    "end": 229.86,
+    "speaker": "Muniraj",
+    "words": 71
+  },
+  {
+    "start": 230.12,
+    "end": 233.26,
+    "speaker": "Lina",
+    "words": 11
+  },
+  {
+    "start": 233.42,
+    "end": 257.8,
+    "speaker": "Muniraj",
+    "words": 81
+  },
+  {
+    "start": 257.92,
+    "end": 258.8,
+    "speaker": "Lina",
+    "words": 4
+  },
+  {
+    "start": 259.28,
+    "end": 278.32,
+    "speaker": "Muniraj",
+    "words": 65
+  },
+  {
+    "start": 278.52,
+    "end": 280.4,
+    "speaker": "Lina",
+    "words": 7
+  },
+  {
+    "start": 280.82,
+    "end": 290.04,
+    "speaker": "Muniraj",
+    "words": 24
+  },
+  {
+    "start": 291.02,
+    "end": 293.44,
+    "speaker": "Muniraj",
+    "words": 9
+  },
+  {
+    "start": 294.36,
+    "end": 306.16,
+    "speaker": "Muniraj",
+    "words": 40
+  },
+  {
+    "start": 306.32,
+    "end": 310.0,
+    "speaker": "Lina",
+    "words": 11
+  },
+  {
+    "start": 310.42,
+    "end": 317.16,
+    "speaker": "Muniraj",
+    "words": 16
+  },
+  {
+    "start": 317.98,
+    "end": 321.46,
+    "speaker": "Muniraj",
+    "words": 13
+  },
+  {
+    "start": 322.34,
+    "end": 326.88,
+    "speaker": "Muniraj",
+    "words": 13
+  },
+  {
+    "start": 327.04,
+    "end": 328.92,
+    "speaker": "Lina",
+    "words": 5
+  },
+  {
+    "start": 329.02,
+    "end": 357.14,
+    "speaker": "Muniraj",
+    "words": 98
+  },
+  {
+    "start": 357.3,
+    "end": 361.58,
+    "speaker": "Lina",
+    "words": 13
+  },
+  {
+    "start": 361.84,
+    "end": 369.64,
+    "speaker": "Muniraj",
+    "words": 29
+  },
+  {
+    "start": 369.78,
+    "end": 374.38,
+    "speaker": "Lina",
+    "words": 13
+  },
+  {
+    "start": 374.88,
+    "end": 405.76,
+    "speaker": "Muniraj",
+    "words": 100
+  },
+  {
+    "start": 406.0,
+    "end": 408.8,
+    "speaker": "Lina",
+    "words": 9
+  },
+  {
+    "start": 409.18,
+    "end": 424.84,
+    "speaker": "Muniraj",
+    "words": 50
+  },
+  {
+    "start": 425.0,
+    "end": 427.86,
+    "speaker": "Lina",
+    "words": 10
+  },
+  {
+    "start": 428.16,
+    "end": 447.36,
+    "speaker": "Muniraj",
+    "words": 76
+  },
+  {
+    "start": 447.36,
+    "end": 449.9,
+    "speaker": "Lina",
+    "words": 8
+  },
+  {
+    "start": 452.36,
+    "end": 473.32,
+    "speaker": "Muniraj",
+    "words": 69
+  },
+  {
+    "start": 474.08,
+    "end": 475.12,
+    "speaker": "Muniraj",
+    "words": 3
+  },
+  {
+    "start": 475.3,
+    "end": 477.88,
+    "speaker": "Lina",
+    "words": 9
+  },
+  {
+    "start": 478.1,
+    "end": 501.94,
+    "speaker": "Muniraj",
+    "words": 84
+  },
+  {
+    "start": 502.26,
+    "end": 504.32,
+    "speaker": "Lina",
+    "words": 7
+  },
+  {
+    "start": 504.64,
+    "end": 521.28,
+    "speaker": "Muniraj",
+    "words": 49
+  },
+  {
+    "start": 522.08,
+    "end": 525.9,
+    "speaker": "Muniraj",
+    "words": 8
+  },
+  {
+    "start": 526.6,
+    "end": 540.1,
+    "speaker": "Muniraj",
+    "words": 48
+  },
+  {
+    "start": 540.34,
+    "end": 544.0,
+    "speaker": "Lina",
+    "words": 12
+  },
+  {
+    "start": 544.36,
+    "end": 558.88,
+    "speaker": "Muniraj",
+    "words": 43
+  },
+  {
+    "start": 559.08,
+    "end": 560.8,
+    "speaker": "Lina",
+    "words": 3
+  },
+  {
+    "start": 561.02,
+    "end": 566.08,
+    "speaker": "Muniraj",
+    "words": 17
+  },
+  {
+    "start": 566.86,
+    "end": 572.58,
+    "speaker": "Muniraj",
+    "words": 18
+  },
+  {
+    "start": 572.82,
+    "end": 576.74,
+    "speaker": "Lina",
+    "words": 12
+  },
+  {
+    "start": 577.08,
+    "end": 602.44,
+    "speaker": "Muniraj",
+    "words": 87
+  },
+  {
+    "start": 602.66,
+    "end": 608.0,
+    "speaker": "Lina",
+    "words": 10
+  },
+  {
+    "start": 608.28,
+    "end": 620.854,
+    "speaker": "Muniraj",
+    "words": 39
+  },
+  {
+    "start": 622.1340000000001,
+    "end": 625.3740000000001,
+    "speaker": "Muniraj",
+    "words": 10
+  },
+  {
+    "start": 625.5140000000001,
+    "end": 628.2740000000001,
+    "speaker": "Lina",
+    "words": 8
+  },
+  {
+    "start": 628.714,
+    "end": 632.094,
+    "speaker": "Muniraj",
+    "words": 11
+  },
+  {
+    "start": 632.8140000000001,
+    "end": 656.5740000000001,
+    "speaker": "Muniraj",
+    "words": 64
+  },
+  {
+    "start": 656.8340000000001,
+    "end": 660.3740000000001,
+    "speaker": "Lina",
+    "words": 10
+  },
+  {
+    "start": 660.594,
+    "end": 689.354,
+    "speaker": "Muniraj",
+    "words": 85
+  },
+  {
+    "start": 690.0740000000001,
+    "end": 692.3340000000001,
+    "speaker": "Muniraj",
+    "words": 9
+  },
+  {
+    "start": 693.0740000000001,
+    "end": 700.3140000000001,
+    "speaker": "Muniraj",
+    "words": 23
+  },
+  {
+    "start": 700.5140000000001,
+    "end": 704.0340000000001,
+    "speaker": "Lina",
+    "words": 11
+  },
+  {
+    "start": 704.0740000000001,
+    "end": 707.5340000000001,
+    "speaker": "Muniraj",
+    "words": 12
+  },
+  {
+    "start": 708.474,
+    "end": 723.354,
+    "speaker": "Muniraj",
+    "words": 36
+  },
+  {
+    "start": 723.5540000000001,
+    "end": 724.7540000000001,
+    "speaker": "Lina",
+    "words": 4
+  },
+  {
+    "start": 725.0140000000001,
+    "end": 751.8940000000001,
+    "speaker": "Muniraj",
+    "words": 89
+  },
+  {
+    "start": 752.0540000000001,
+    "end": 753.3140000000001,
+    "speaker": "Lina",
+    "words": 5
+  },
+  {
+    "start": 753.714,
+    "end": 772.5140000000001,
+    "speaker": "Muniraj",
+    "words": 65
+  },
+  {
+    "start": 772.8940000000001,
+    "end": 774.7540000000001,
+    "speaker": "Lina",
+    "words": 7
+  },
+  {
+    "start": 775.1140000000001,
+    "end": 777.6540000000001,
+    "speaker": "Muniraj",
+    "words": 7
+  },
+  {
+    "start": 778.4540000000001,
+    "end": 780.5340000000001,
+    "speaker": "Muniraj",
+    "words": 7
+  },
+  {
+    "start": 781.3140000000001,
+    "end": 788.9140000000001,
+    "speaker": "Muniraj",
+    "words": 20
+  },
+  {
+    "start": 789.984,
+    "end": 790.8140000000001,
+    "speaker": "Muniraj",
+    "words": 3
+  },
+  {
+    "start": 791.5340000000001,
+    "end": 795.8940000000001,
+    "speaker": "Muniraj",
+    "words": 16
+  },
+  {
+    "start": 796.7740000000001,
+    "end": 803.214,
+    "speaker": "Muniraj",
+    "words": 14
+  },
+  {
+    "start": 803.3140000000001,
+    "end": 805.7540000000001,
+    "speaker": "Lina",
+    "words": 7
+  },
+  {
+    "start": 806.0140000000001,
+    "end": 809.9340000000001,
+    "speaker": "Muniraj",
+    "words": 17
+  },
+  {
+    "start": 810.7740000000001,
+    "end": 821.234,
+    "speaker": "Muniraj",
+    "words": 30
+  },
+  {
+    "start": 821.974,
+    "end": 825.1740000000001,
+    "speaker": "Muniraj",
+    "words": 8
+  },
+  {
+    "start": 825.214,
+    "end": 826.354,
+    "speaker": "Lina",
+    "words": 4
+  },
+  {
+    "start": 826.5740000000001,
+    "end": 839.8140000000001,
+    "speaker": "Muniraj",
+    "words": 45
+  },
+  {
+    "start": 840.0140000000001,
+    "end": 842.9940000000001,
+    "speaker": "Lina",
+    "words": 9
+  },
+  {
+    "start": 843.1540000000001,
+    "end": 852.354,
+    "speaker": "Muniraj",
+    "words": 26
+  },
+  {
+    "start": 853.4340000000001,
+    "end": 856.5740000000001,
+    "speaker": "Muniraj",
+    "words": 13
+  },
+  {
+    "start": 857.6140000000001,
+    "end": 859.4540000000001,
+    "speaker": "Muniraj",
+    "words": 9
+  },
+  {
+    "start": 860.7540000000001,
+    "end": 865.1740000000001,
+    "speaker": "Muniraj",
+    "words": 15
+  },
+  {
+    "start": 865.354,
+    "end": 869.7740000000001,
+    "speaker": "Lina",
+    "words": 11
+  },
+  {
+    "start": 869.974,
+    "end": 889.4940000000001,
+    "speaker": "Muniraj",
+    "words": 62
+  },
+  {
+    "start": 890.5540000000001,
+    "end": 892.2540000000001,
+    "speaker": "Muniraj",
+    "words": 6
+  },
+  {
+    "start": 892.734,
+    "end": 896.6140000000001,
+    "speaker": "Lina",
+    "words": 9
+  },
+  {
+    "start": 896.854,
+    "end": 917.8340000000001,
+    "speaker": "Muniraj",
+    "words": 68
+  },
+  {
+    "start": 918.5540000000001,
+    "end": 924.0340000000001,
+    "speaker": "Muniraj",
+    "words": 21
+  },
+  {
+    "start": 924.8140000000001,
+    "end": 925.2540000000001,
+    "speaker": "Muniraj",
+    "words": 1
+  },
+  {
+    "start": 925.4140000000001,
+    "end": 928.0140000000001,
+    "speaker": "Lina",
+    "words": 10
+  },
+  {
+    "start": 928.1140000000001,
+    "end": 942.0740000000001,
+    "speaker": "Muniraj",
+    "words": 46
+  },
+  {
+    "start": 943.1540000000001,
+    "end": 945.214,
+    "speaker": "Muniraj",
+    "words": 9
+  },
+  {
+    "start": 947.8940000000001,
+    "end": 948.6140000000001,
+    "speaker": "Lina",
+    "words": 3
+  },
+  {
+    "start": 948.9540000000001,
+    "end": 954.8740000000001,
+    "speaker": "Muniraj",
+    "words": 22
+  },
+  {
+    "start": 955.7740000000001,
+    "end": 967.1540000000001,
+    "speaker": "Muniraj",
+    "words": 41
+  },
+  {
+    "start": 968.5340000000001,
+    "end": 975.5540000000001,
+    "speaker": "Muniraj",
+    "words": 29
+  },
+  {
+    "start": 975.7940000000001,
+    "end": 978.6940000000001,
+    "speaker": "Lina",
+    "words": 10
+  },
+  {
+    "start": 978.9540000000001,
+    "end": 985.214,
+    "speaker": "Muniraj",
+    "words": 25
+  },
+  {
+    "start": 986.4340000000001,
+    "end": 997.714,
+    "speaker": "Muniraj",
+    "words": 36
+  },
+  {
+    "start": 999.1740000000001,
+    "end": 1006.534,
+    "speaker": "Muniraj",
+    "words": 23
+  },
+  {
+    "start": 1006.534,
+    "end": 1006.994,
+    "speaker": "Lina",
+    "words": 1
+  },
+  {
+    "start": 1006.994,
+    "end": 1008.474,
+    "speaker": "Muniraj",
+    "words": 4
+  },
+  {
+    "start": 1009.534,
+    "end": 1022.234,
+    "speaker": "Muniraj",
+    "words": 30
+  },
+  {
+    "start": 1023.254,
+    "end": 1031.9940000000001,
+    "speaker": "Muniraj",
+    "words": 31
+  },
+  {
+    "start": 1033.3540000000003,
+    "end": 1036.9940000000001,
+    "speaker": "Lina",
+    "words": 10
+  },
+  {
+    "start": 1037.134,
+    "end": 1053.734,
+    "speaker": "Muniraj",
+    "words": 69
+  },
+  {
+    "start": 1053.734,
+    "end": 1056.3740000000003,
+    "speaker": "Lina",
+    "words": 7
+  },
+  {
+    "start": 1056.3740000000003,
+    "end": 1057.214,
+    "speaker": "Muniraj",
+    "words": 2
+  },
+  {
+    "start": 1058.114,
+    "end": 1060.8740000000003,
+    "speaker": "Muniraj",
+    "words": 10
+  },
+  {
+    "start": 1061.8340000000003,
+    "end": 1074.5140000000001,
+    "speaker": "Muniraj",
+    "words": 43
+  },
+  {
+    "start": 1075.554,
+    "end": 1096.3940000000002,
+    "speaker": "Muniraj",
+    "words": 64
+  },
+  {
+    "start": 1097.594,
+    "end": 1100.094,
+    "speaker": "Muniraj",
+    "words": 10
+  },
+  {
+    "start": 1100.9540000000002,
+    "end": 1102.8940000000002,
+    "speaker": "Muniraj",
+    "words": 6
+  },
+  {
+    "start": 1103.194,
+    "end": 1105.8140000000003,
+    "speaker": "Lina",
+    "words": 9
+  },
+  {
+    "start": 1106.134,
+    "end": 1139.9740000000002,
+    "speaker": "Muniraj",
+    "words": 104
+  },
+  {
+    "start": 1140.194,
+    "end": 1141.614,
+    "speaker": "Lina",
+    "words": 4
+  },
+  {
+    "start": 1142.114,
+    "end": 1146.8740000000003,
+    "speaker": "Muniraj",
+    "words": 13
+  },
+  {
+    "start": 1148.4340000000002,
+    "end": 1154.8740000000003,
+    "speaker": "Muniraj",
+    "words": 19
+  },
+  {
+    "start": 1156.2939999999999,
+    "end": 1162.4740000000002,
+    "speaker": "Muniraj",
+    "words": 20
+  },
+  {
+    "start": 1162.614,
+    "end": 1166.4540000000002,
+    "speaker": "Lina",
+    "words": 9
+  },
+  {
+    "start": 1167.114,
+    "end": 1174.3940000000002,
+    "speaker": "Muniraj",
+    "words": 18
+  },
+  {
+    "start": 1175.174,
+    "end": 1192.154,
+    "speaker": "Muniraj",
+    "words": 50
+  },
+  {
+    "start": 1192.8740000000003,
+    "end": 1195.2939999999999,
+    "speaker": "Lina",
+    "words": 8
+  },
+  {
+    "start": 1195.4340000000002,
+    "end": 1208.9740000000002,
+    "speaker": "Muniraj",
+    "words": 44
+  },
+  {
+    "start": 1210.174,
+    "end": 1219.8140000000003,
+    "speaker": "Muniraj",
+    "words": 31
+  },
+  {
+    "start": 1219.9340000000002,
+    "end": 1223.8340000000003,
+    "speaker": "Lina",
+    "words": 12
+  },
+  {
+    "start": 1224.194,
+    "end": 1248.3340000000003,
+    "speaker": "Muniraj",
+    "words": 70
+  },
+  {
+    "start": 1248.554,
+    "end": 1252.554,
+    "speaker": "Lina",
+    "words": 13
+  },
+  {
+    "start": 1252.8340000000003,
+    "end": 1268.8540000000003,
+    "speaker": "Muniraj",
+    "words": 47
+  },
+  {
+    "start": 1268.9340000000002,
+    "end": 1272.714,
+    "speaker": "Lina",
+    "words": 10
+  },
+  {
+    "start": 1272.9140000000002,
+    "end": 1273.8940000000002,
+    "speaker": "Muniraj",
+    "words": 3
+  },
+  {
+    "start": 1275.174,
+    "end": 1278.3340000000003,
+    "speaker": "Muniraj",
+    "words": 7
+  },
+  {
+    "start": 1279.074,
+    "end": 1290.3940000000002,
+    "speaker": "Muniraj",
+    "words": 27
+  },
+  {
+    "start": 1291.194,
+    "end": 1300.9540000000002,
+    "speaker": "Muniraj",
+    "words": 34
+  },
+  {
+    "start": 1301.2939999999999,
+    "end": 1304.074,
+    "speaker": "Lina",
+    "words": 9
+  },
+  {
+    "start": 1304.234,
+    "end": 1330.074,
+    "speaker": "Muniraj",
+    "words": 88
+  },
+  {
+    "start": 1330.234,
+    "end": 1332.254,
+    "speaker": "Lina",
+    "words": 7
+  },
+  {
+    "start": 1332.8140000000003,
+    "end": 1355.714,
+    "speaker": "Muniraj",
+    "words": 67
+  },
+  {
+    "start": 1356.034,
+    "end": 1361.034,
+    "speaker": "Lina",
+    "words": 15
+  },
+  {
+    "start": 1361.4540000000002,
+    "end": 1377.174,
+    "speaker": "Muniraj",
+    "words": 63
+  },
+  {
+    "start": 1377.3940000000002,
+    "end": 1379.274,
+    "speaker": "Lina",
+    "words": 7
+  },
+  {
+    "start": 1379.4740000000002,
+    "end": 1388.694,
+    "speaker": "Muniraj",
+    "words": 21
+  },
+  {
+    "start": 1389.4740000000002,
+    "end": 1394.9540000000002,
+    "speaker": "Muniraj",
+    "words": 17
+  },
+  {
+    "start": 1396.194,
+    "end": 1405.8540000000003,
+    "speaker": "Muniraj",
+    "words": 28
+  },
+  {
+    "start": 1406.654,
+    "end": 1408.3540000000003,
+    "speaker": "Muniraj",
+    "words": 6
+  },
+  {
+    "start": 1408.634,
+    "end": 1410.5140000000001,
+    "speaker": "Lina",
+    "words": 6
+  },
+  {
+    "start": 1410.8340000000003,
+    "end": 1427.9740000000002,
+    "speaker": "Muniraj",
+    "words": 53
+  },
+  {
+    "start": 1428.694,
+    "end": 1436.9340000000002,
+    "speaker": "Muniraj",
+    "words": 27
+  },
+  {
+    "start": 1437.8140000000003,
+    "end": 1439.174,
+    "speaker": "Muniraj",
+    "words": 6
+  },
+  {
+    "start": 1439.3340000000003,
+    "end": 1444.594,
+    "speaker": "Lina",
+    "words": 15
+  },
+  {
+    "start": 1444.9940000000001,
+    "end": 1470.614,
+    "speaker": "Muniraj",
+    "words": 76
+  },
+  {
+    "start": 1471.8940000000002,
+    "end": 1477.574,
+    "speaker": "Muniraj",
+    "words": 23
+  },
+  {
+    "start": 1477.654,
+    "end": 1479.174,
+    "speaker": "Lina",
+    "words": 4
+  },
+  {
+    "start": 1479.3540000000003,
+    "end": 1485.074,
+    "speaker": "Muniraj",
+    "words": 22
+  },
+  {
+    "start": 1485.8740000000003,
+    "end": 1489.214,
+    "speaker": "Muniraj",
+    "words": 10
+  },
+  {
+    "start": 1490.3740000000003,
+    "end": 1494.694,
+    "speaker": "Muniraj",
+    "words": 17
+  },
+  {
+    "start": 1494.8540000000003,
+    "end": 1497.9540000000002,
+    "speaker": "Lina",
+    "words": 7
+  },
+  {
+    "start": 1498.3940000000002,
+    "end": 1527.534,
+    "speaker": "Muniraj",
+    "words": 88
+  },
+  {
+    "start": 1527.9140000000002,
+    "end": 1530.234,
+    "speaker": "Lina",
+    "words": 8
+  },
+  {
+    "start": 1530.574,
+    "end": 1536.174,
+    "speaker": "Muniraj",
+    "words": 16
+  },
+  {
+    "start": 1536.9340000000002,
+    "end": 1549.9540000000002,
+    "speaker": "Muniraj",
+    "words": 49
+  },
+  {
+    "start": 1550.9940000000001,
+    "end": 1555.614,
+    "speaker": "Muniraj",
+    "words": 19
+  },
+  {
+    "start": 1555.8540000000003,
+    "end": 1557.134,
+    "speaker": "Lina",
+    "words": 4
+  },
+  {
+    "start": 1557.4140000000002,
+    "end": 1557.674,
+    "speaker": "Muniraj",
+    "words": 1
+  },
+  {
+    "start": 1558.3740000000003,
+    "end": 1559.3940000000002,
+    "speaker": "Muniraj",
+    "words": 3
+  },
+  {
+    "start": 1560.114,
+    "end": 1562.554,
+    "speaker": "Muniraj",
+    "words": 9
+  },
+  {
+    "start": 1563.4340000000002,
+    "end": 1573.2939999999999,
+    "speaker": "Muniraj",
+    "words": 32
+  },
+  {
+    "start": 1574.3140000000003,
+    "end": 1580.774,
+    "speaker": "Muniraj",
+    "words": 24
+  },
+  {
+    "start": 1581.8140000000003,
+    "end": 1585.9940000000001,
+    "speaker": "Muniraj",
+    "words": 15
+  },
+  {
+    "start": 1586.154,
+    "end": 1587.2939999999999,
+    "speaker": "Lina",
+    "words": 3
+  },
+  {
+    "start": 1587.574,
+    "end": 1597.194,
+    "speaker": "Muniraj",
+    "words": 34
+  },
+  {
+    "start": 1598.074,
+    "end": 1598.8540000000003,
+    "speaker": "Muniraj",
+    "words": 2
+  },
+  {
+    "start": 1599.574,
+    "end": 1602.634,
+    "speaker": "Muniraj",
+    "words": 13
+  },
+  {
+    "start": 1602.634,
+    "end": 1605.9740000000002,
+    "speaker": "Lina",
+    "words": 7
+  },
+  {
+    "start": 1605.9740000000002,
+    "end": 1607.214,
+    "speaker": "Muniraj",
+    "words": 3
+  },
+  {
+    "start": 1607.9940000000001,
+    "end": 1632.8740000000003,
+    "speaker": "Muniraj",
+    "words": 71
+  },
+  {
+    "start": 1633.034,
+    "end": 1636.4340000000002,
+    "speaker": "Lina",
+    "words": 10
+  },
+  {
+    "start": 1636.694,
+    "end": 1655.614,
+    "speaker": "Muniraj",
+    "words": 56
+  },
+  {
+    "start": 1656.3540000000003,
+    "end": 1667.054,
+    "speaker": "Muniraj",
+    "words": 34
+  },
+  {
+    "start": 1667.774,
+    "end": 1672.774,
+    "speaker": "Muniraj",
+    "words": 14
+  },
+  {
+    "start": 1672.774,
+    "end": 1675.9740000000002,
+    "speaker": "Lina",
+    "words": 6
+  },
+  {
+    "start": 1675.9740000000002,
+    "end": 1676.4740000000002,
+    "speaker": "Muniraj",
+    "words": 2
+  },
+  {
+    "start": 1677.4940000000001,
+    "end": 1678.9340000000002,
+    "speaker": "Muniraj",
+    "words": 4
+  },
+  {
+    "start": 1679.8140000000003,
+    "end": 1696.174,
+    "speaker": "Muniraj",
+    "words": 41
+  },
+  {
+    "start": 1697.214,
+    "end": 1700.4140000000002,
+    "speaker": "Muniraj",
+    "words": 9
+  },
+  {
+    "start": 1701.9940000000001,
+    "end": 1703.9140000000002,
+    "speaker": "Muniraj",
+    "words": 6
+  },
+  {
+    "start": 1704.074,
+    "end": 1707.234,
+    "speaker": "Lina",
+    "words": 9
+  },
+  {
+    "start": 1707.3340000000003,
+    "end": 1709.534,
+    "speaker": "Muniraj",
+    "words": 12
+  },
+  {
+    "start": 1710.3140000000003,
+    "end": 1711.4940000000001,
+    "speaker": "Muniraj",
+    "words": 5
+  },
+  {
+    "start": 1712.234,
+    "end": 1714.9940000000001,
+    "speaker": "Muniraj",
+    "words": 11
+  },
+  {
+    "start": 1716.634,
+    "end": 1717.9340000000002,
+    "speaker": "Muniraj",
+    "words": 5
+  },
+  {
+    "start": 1719.074,
+    "end": 1720.3940000000002,
+    "speaker": "Muniraj",
+    "words": 5
+  },
+  {
+    "start": 1720.4940000000001,
+    "end": 1722.3140000000003,
+    "speaker": "Lina",
+    "words": 7
+  },
+  {
+    "start": 1722.574,
+    "end": 1740.9340000000002,
+    "speaker": "Muniraj",
+    "words": 62
+  },
+  {
+    "start": 1741.4540000000002,
+    "end": 1744.714,
+    "speaker": "Lina",
+    "words": 11
+  },
+  {
+    "start": 1744.8740000000003,
+    "end": 1751.9740000000002,
+    "speaker": "Muniraj",
+    "words": 25
+  },
+  {
+    "start": 1752.714,
+    "end": 1763.194,
+    "speaker": "Muniraj",
+    "words": 35
+  },
+  {
+    "start": 1764.054,
+    "end": 1765.5140000000001,
+    "speaker": "Muniraj",
+    "words": 4
+  },
+  {
+    "start": 1766.4540000000002,
+    "end": 1770.8740000000003,
+    "speaker": "Muniraj",
+    "words": 15
+  },
+  {
+    "start": 1771.0140000000001,
+    "end": 1773.174,
+    "speaker": "Lina",
+    "words": 6
+  },
+  {
+    "start": 1773.254,
+    "end": 1801.714,
+    "speaker": "Muniraj",
+    "words": 94
+  },
+  {
+    "start": 1801.8540000000003,
+    "end": 1804.3540000000003,
+    "speaker": "Lina",
+    "words": 7
+  },
+  {
+    "start": 1804.674,
+    "end": 1839.734,
+    "speaker": "Muniraj",
+    "words": 100
+  },
+  {
+    "start": 1839.9540000000002,
+    "end": 1842.134,
+    "speaker": "Lina",
+    "words": 8
+  },
+  {
+    "start": 1842.3540000000003,
+    "end": 1856.234,
+    "speaker": "Muniraj",
+    "words": 55
+  },
+  {
+    "start": 1856.4940000000001,
+    "end": 1860.9540000000002,
+    "speaker": "Lina",
+    "words": 11
+  },
+  {
+    "start": 1861.074,
+    "end": 1868.8540000000003,
+    "speaker": "Muniraj",
+    "words": 25
+  },
+  {
+    "start": 1869.634,
+    "end": 1874.234,
+    "speaker": "Muniraj",
+    "words": 15
+  },
+  {
+    "start": 1875.114,
+    "end": 1879.614,
+    "speaker": "Muniraj",
+    "words": 14
+  },
+  {
+    "start": 1879.694,
+    "end": 1885.154,
+    "speaker": "Lina",
+    "words": 19
+  },
+  {
+    "start": 1885.4540000000002,
+    "end": 1885.734,
+    "speaker": "Muniraj",
+    "words": 1
+  },
+  {
+    "start": 1886.534,
+    "end": 1887.714,
+    "speaker": "Muniraj",
+    "words": 4
+  },
+  {
+    "start": 1888.4140000000002,
+    "end": 1902.114,
+    "speaker": "Muniraj",
+    "words": 49
+  },
+  {
+    "start": 1902.8340000000003,
+    "end": 1919.234,
+    "speaker": "Muniraj",
+    "words": 58
+  },
+  {
+    "start": 1919.4140000000002,
+    "end": 1924.034,
+    "speaker": "Lina",
+    "words": 12
+  },
+  {
+    "start": 1924.534,
+    "end": 1929.554,
+    "speaker": "Muniraj",
+    "words": 21
+  },
+  {
+    "start": 1929.8140000000003,
+    "end": 1931.3940000000002,
+    "speaker": "Lina",
+    "words": 5
+  },
+  {
+    "start": 1931.574,
+    "end": 1944.134,
+    "speaker": "Muniraj",
+    "words": 30
+  },
+  {
+    "start": 1945.194,
+    "end": 1957.3740000000003,
+    "speaker": "Muniraj",
+    "words": 40
+  },
+  {
+    "start": 1958.2939999999999,
+    "end": 1969.9540000000002,
+    "speaker": "Muniraj",
+    "words": 33
+  },
+  {
+    "start": 1969.9540000000002,
+    "end": 1976.714,
+    "speaker": "Lina",
+    "words": 18
+  },
+  {
+    "start": 1977.4740000000002,
+    "end": 1989.634,
+    "speaker": "Lina",
+    "words": 33
+  },
+  {
+    "start": 1990.674,
+    "end": 2007.634,
+    "speaker": "Lina",
+    "words": 54
+  },
+  {
+    "start": 2007.8140000000003,
+    "end": 2012.734,
+    "speaker": "Muniraj",
+    "words": 14
+  },
+  {
+    "start": 2013.054,
+    "end": 2013.5140000000001,
+    "speaker": "Lina",
+    "words": 2
+  },
+  {
+    "start": 2013.5140000000001,
+    "end": 2013.9740000000002,
+    "speaker": "Muniraj",
+    "words": 1
+  },
+  {
+    "start": 2014.194,
+    "end": 2017.0140000000001,
+    "speaker": "Lina",
+    "words": 7
+  },
+  {
+    "start": 2017.3340000000003,
+    "end": 2019.134,
+    "speaker": "Muniraj",
+    "words": 5
+  },
+  {
+    "start": 2020.034,
+    "end": 2023.554,
+    "speaker": "Muniraj",
+    "words": 7
+  },
+  {
+    "start": 2023.774,
+    "end": 2048.194,
+    "speaker": "Lina",
+    "words": 69
+  }
+]

@@ -1,0 +1,816 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Arial,64,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.50,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Welcome back to Inner Science.
+Dialogue: 0,0:00:01.78,0:00:03.78,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}This is episode four.
+Dialogue: 0,0:00:04.14,0:00:07.02,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Last time we asked\Nwho decides our future.
+Dialogue: 0,0:00:07.52,0:00:10.72,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Not the Lord, not the planets,\Nnot the horoscope.
+Dialogue: 0,0:00:10.78,0:00:15.90,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Not even the knowledge of a Kavali,\Nthe one who knows everything.
+Dialogue: 0,0:00:16.60,0:00:21.00,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The answer was Karam, what\Nwe ourselves do, with the mind,
+Dialogue: 0,0:00:21.12,0:00:22.86,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}with words and with the body.
+Dialogue: 0,0:00:22.98,0:00:27.54,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We said this episode would be\Nabout how Karam really works.
+Dialogue: 0,0:00:28.08,0:00:30.36,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But I went home with a simpler question.
+Dialogue: 0,0:00:30.62,0:00:34.48,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If the Lord isn't the one\Ndeciding, then who is actually
+Dialogue: 0,0:00:34.48,0:00:35.48,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}running my life?
+Dialogue: 0,0:00:36.06,0:00:37.86,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Muniraj, I'd like to start there.
+Dialogue: 0,0:00:38.08,0:00:39.82,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Well, let's start with something simple.
+Dialogue: 0,0:00:40.22,0:00:44.20,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We've all heard talks on dharam,\Nthe spiritual path, many times.
+Dialogue: 0,0:00:44.64,0:00:47.68,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And after a while, those talks\Nstart teaching us how to
+Dialogue: 0,0:00:47.68,0:00:50.88,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}actually do it. Go to any religious\Ngathering, you know, and
+Dialogue: 0,0:00:50.88,0:00:53.18,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}they'll connect you to some action.
+Dialogue: 0,0:00:53.18,0:00:56.98,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Some practice. Why? Because every\Nsuch action becomes a karam a
+Dialogue: 0,0:00:56.98,0:00:57.98,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}deed with a result.
+Dialogue: 0,0:00:58.10,0:01:01.30,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Whenever work is done, there\Nis someone doing it, an act
+Dialogue: 0,0:01:01.30,0:01:03.36,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}being done, and a means\Nthrough which it happens.
+Dialogue: 0,0:01:03.56,0:01:04.56,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Take a letter.
+Dialogue: 0,0:01:05.58,0:01:06.82,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}say you're writing a letter.
+Dialogue: 0,0:01:07.38,0:01:10.66,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Writing the letter is your\Nkaram You, the one writing it,
+Dialogue: 0,0:01:10.66,0:01:12.18,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}you're the karta The doer.
+Dialogue: 0,0:01:12.18,0:01:14.54,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And you write it with a pen, so the pen is
+Dialogue: 0,0:01:14.54,0:01:15.84,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}the current The instrument.
+Dialogue: 0,0:01:15.84,0:01:18.70,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The doer, the deed and the tool.
+Dialogue: 0,0:01:18.90,0:01:22.46,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I'm having flashbacks to grammar class.
+Dialogue: 0,0:01:22.82,0:01:24.40,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It is a bit like grammar, you see.
+Dialogue: 0,0:01:24.48,0:01:26.52,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But it matters. The action is one.
+Dialogue: 0,0:01:26.96,0:01:27.91,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}A letter got written.
+Dialogue: 0,0:01:27.94,0:01:29.88,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And right away three questions come up.
+Dialogue: 0,0:01:29.88,0:01:31.32,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Who wrote it? What was written?
+Dialogue: 0,0:01:31.32,0:01:35.98,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And with what? And, I mean, behind\Nevery action there's a purpose.
+Dialogue: 0,0:01:36.66,0:01:38.20,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Why did I write the letter?
+Dialogue: 0,0:01:38.56,0:01:39.90,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Because I'm going to use it.
+Dialogue: 0,0:01:40.30,0:01:41.56,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It's useful for something.
+Dialogue: 0,0:01:41.78,0:01:44.64,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Some letters were written long\Nago, and we read them now.
+Dialogue: 0,0:01:44.98,0:01:47.20,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The letter we write now,\Nsomeone will read later.
+Dialogue: 0,0:01:47.32,0:01:50.66,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But either way an action\Nhappened, someone did it, and its
+Dialogue: 0,0:01:50.66,0:01:51.84,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}fruit shows up for sure.
+Dialogue: 0,0:01:52.00,0:01:55.22,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So what does a letter have\Nto do with how my life goes?
+Dialogue: 0,0:01:55.70,0:01:56.70,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}A lot.
+Dialogue: 0,0:01:56.74,0:01:58.76,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Think about the actions of dharam.
+Dialogue: 0,0:01:59.32,0:02:00.60,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You did them, yes.
+Dialogue: 0,0:02:01.26,0:02:03.22,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But what will their fruit be?
+Dialogue: 0,0:02:03.54,0:02:08.04,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Say, I came to the temple\Nand did puja, the worship.
+Dialogue: 0,0:02:08.54,0:02:10.08,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Was that only an action?
+Dialogue: 0,0:02:11.04,0:02:14.30,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Or did I put in some\Npurusharth, some real effort of
+Dialogue: 0,0:02:14.30,0:02:16.24,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}my own, to do something more?
+Dialogue: 0,0:02:16.38,0:02:17.86,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Now, picture this.
+Dialogue: 0,0:02:18.54,0:02:19.60,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You're a fine writer.
+Dialogue: 0,0:02:19.80,0:02:21.20,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You've studied the scriptures.
+Dialogue: 0,0:02:21.48,0:02:25.10,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You get a good question paper,\Nand you start writing the answers.
+Dialogue: 0,0:02:25.62,0:02:27.68,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Beautiful work. You write everything.
+Dialogue: 0,0:02:28.02,0:02:30.66,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And where your own name\Nshould go, you leave it out,
+Dialogue: 0,0:02:30.80,0:02:32.54,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}and you write somebody else's name.
+Dialogue: 0,0:02:33.26,0:02:35.26,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Imagine the joy. You\Nwrote the whole thing.
+Dialogue: 0,0:02:35.52,0:02:37.94,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}In school I'd have loved the reverse deal.
+Dialogue: 0,0:02:38.12,0:02:41.64,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Someone else's answers,\Nmy name on top.
+Dialogue: 0,0:02:41.84,0:02:43.76,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And people really do that, you know.
+Dialogue: 0,0:02:43.80,0:02:46.48,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}They get an article written by\Nsomeone else, and they print
+Dialogue: 0,0:02:46.48,0:02:47.60,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}it with their own name on it.
+Dialogue: 0,0:02:47.68,0:02:50.20,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But, what if life worked like that?
+Dialogue: 0,0:02:50.54,0:02:53.60,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You do the work, and someone\Nelse puts his name on it.
+Dialogue: 0,0:02:53.90,0:02:55.04,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Then there's real trouble.
+Dialogue: 0,0:02:55.36,0:02:56.29,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Who's earning the money?
+Dialogue: 0,0:02:56.32,0:02:58.34,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He earns, and we work?
+Dialogue: 0,0:02:58.86,0:03:00.10,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Nobody would accept that.
+Dialogue: 0,0:03:00.24,0:03:02.40,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If you're the one doing the\Nwriting, you want to stay
+Dialogue: 0,0:03:02.40,0:03:05.04,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}the doer. So that the fruit\Ncomes to you too.
+Dialogue: 0,0:03:05.28,0:03:08.40,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Fair. If I wrote it, I want my name on it.
+Dialogue: 0,0:03:08.52,0:03:09.64,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Now look at how we live.
+Dialogue: 0,0:03:09.70,0:03:12.52,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Whatever I do, I worship\Nthe Lord, I pray, and then
+Dialogue: 0,0:03:12.52,0:03:13.92,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I write His name on all of it.
+Dialogue: 0,0:03:14.12,0:03:15.34,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It's ghostwriting, you see.
+Dialogue: 0,0:03:15.54,0:03:17.98,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You do the writing, and it\Ngoes out under His name.
+Dialogue: 0,0:03:18.06,0:03:20.10,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If you wrote it well,\Nit's in the Lord's name.
+Dialogue: 0,0:03:20.24,0:03:21.90,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If you wrote it badly,\Nit's in the Lord's name.
+Dialogue: 0,0:03:21.92,0:03:22.96,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}that's in the Lord's name too.
+Dialogue: 0,0:03:23.08,0:03:24.82,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So I'm the Lord's ghostwriter.
+Dialogue: 0,0:03:25.06,0:03:26.92,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's a strange job title.
+Dialogue: 0,0:03:27.16,0:03:31.34,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And, you know, when an article gets\Nprinted, the royalties start coming in.
+Dialogue: 0,0:03:31.80,0:03:33.22,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Can the ghostwriter collect them?
+Dialogue: 0,0:03:33.38,0:03:35.60,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}No. They belong to the\Nname on the cover.
+Dialogue: 0,0:03:35.98,0:03:37.52,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So why even come to the temple?
+Dialogue: 0,0:03:37.68,0:03:39.34,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We've already put His\Nname on everything.
+Dialogue: 0,0:03:39.56,0:03:43.54,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Whatever we do in life, whatever\Nkaram happens, whose head do
+Dialogue: 0,0:03:43.54,0:03:44.54,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}we hang it on?
+Dialogue: 0,0:03:44.76,0:03:45.98,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It's all the Lord's doing.
+Dialogue: 0,0:03:46.58,0:03:49.86,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}This whole world you see,\Nit's all the Lord's doing.
+Dialogue: 0,0:03:50.12,0:03:53.26,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I can tell that's not really a\Nquestion about the temple.
+Dialogue: 0,0:03:53.42,0:03:56.36,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It isn't. It's a question about\Nwhere dharam actually takes you.
+Dialogue: 0,0:03:56.48,0:03:58.80,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's the question we\Nstarted this whole series with.
+Dialogue: 0,0:03:59.06,0:04:01.56,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Before this, we looked at devotion.
+Dialogue: 0,0:04:01.80,0:04:03.14,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We studied the books of logic.
+Dialogue: 0,0:04:03.14,0:04:06.30,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And the books of conduct,\Nthe ones that tell us how
+Dialogue: 0,0:04:06.30,0:04:07.30,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}our actions should be.
+Dialogue: 0,0:04:07.30,0:04:11.00,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But while we do all those actions, which\Nprinciples are working underneath?
+Dialogue: 0,0:04:11.24,0:04:13.28,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That, we hadn't touched yet.
+Dialogue: 0,0:04:13.40,0:04:16.16,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It's the deepest knowledge\Nin the Jain view, the one that
+Dialogue: 0,0:04:16.16,0:04:17.80,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}answers every question the world has.
+Dialogue: 0,0:04:17.92,0:04:18.92,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's a big promise.
+Dialogue: 0,0:04:19.28,0:04:22.66,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Look, everything you see in the\Nworld shows up as an effect.
+Dialogue: 0,0:04:22.66,0:04:26.56,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And whenever there's an effect,\Nwe go looking for its cause.
+Dialogue: 0,0:04:26.78,0:04:28.12,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Everything has a cause, no?
+Dialogue: 0,0:04:28.24,0:04:30.52,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So what's the cause\Nof the joy and the sorrow in
+Dialogue: 0,0:04:30.52,0:04:32.94,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}your life? So many kinds\Nof people in the world.
+Dialogue: 0,0:04:33.02,0:04:34.66,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So many kinds of nature.
+Dialogue: 0,0:04:34.90,0:04:36.28,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Whose doing is all of this?
+Dialogue: 0,0:04:36.84,0:04:38.32,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's where the question begins.
+Dialogue: 0,0:04:38.52,0:04:40.40,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And that's what we're opening up now.
+Dialogue: 0,0:04:40.82,0:04:45.76,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Yes. The deep, subtle knowledge\Nof Karnanuyog, the part of our
+Dialogue: 0,0:04:45.76,0:04:48.10,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}scriptures that maps how Karam works.
+Dialogue: 0,0:04:48.28,0:04:50.04,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The world could never quite grasp it.
+Dialogue: 0,0:04:51.02,0:04:53.44,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But it was fully known\Nby the Jnendra Bhagwan.
+Dialogue: 0,0:04:54.36,0:04:56.44,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}the Lord who conquered\Nhis own passions.
+Dialogue: 0,0:04:56.74,0:04:57.90,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And, here's the thing.
+Dialogue: 0,0:04:58.00,0:04:59.12,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He never claimed it.
+Dialogue: 0,0:04:59.22,0:05:00.72,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He never said, I made this.
+Dialogue: 0,0:05:00.90,0:05:04.52,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He only said, Whose letter\Nit is, let it stay in his name.
+Dialogue: 0,0:05:04.90,0:05:06.16,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Don't put my name on it.
+Dialogue: 0,0:05:06.32,0:05:10.00,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So even the Lord wouldn't take\Ncredit for someone else's letter.
+Dialogue: 0,0:05:10.42,0:05:12.40,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Exactly. In fact his teaching forbids it.
+Dialogue: 0,0:05:12.80,0:05:14.98,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It's called Kootlek Kriya.
+Dialogue: 0,0:05:15.36,0:05:17.16,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Forgery. What's a forged document?
+Dialogue: 0,0:05:17.98,0:05:21.46,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The work is done by one person,\Nand the earning goes to another.
+Dialogue: 0,0:05:22.34,0:05:24.06,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The Lord said it plainly.
+Dialogue: 0,0:05:24.10,0:05:26.88,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}A forged document\Ncan never be the truth.
+Dialogue: 0,0:05:27.04,0:05:28.92,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}What counts as forgery, though?
+Dialogue: 0,0:05:29.02,0:05:31.76,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Say a piece of land\Nbelongs to one man, and it's
+Dialogue: 0,0:05:31.76,0:05:32.92,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}put in another man's name.
+Dialogue: 0,0:05:33.48,0:05:36.10,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Or a student walks into an\Nexam on someone else's card.
+Dialogue: 0,0:05:36.24,0:05:39.70,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Or, I mean, someone writes a record that\Nsays something that never happened.
+Dialogue: 0,0:05:40.16,0:05:43.26,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}All of that is kutle kriya\Nand the Lord forbade it.
+Dialogue: 0,0:05:43.54,0:05:47.02,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Because when we put work\Non the head of someone who
+Dialogue: 0,0:05:47.02,0:05:48.64,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}never did it, everything goes wrong.
+Dialogue: 0,0:05:49.20,0:05:50.36,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It turns into a lie.
+Dialogue: 0,0:05:50.36,0:05:52.28,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So, um, ask yourself.
+Dialogue: 0,0:05:52.28,0:05:54.32,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Is there forgery like that in our own lives?
+Dialogue: 0,0:05:54.84,0:05:57.14,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Whatever we do, do we put\Nit all on the Lord's head?
+Dialogue: 0,0:05:57.30,0:06:00.82,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I've said it's all in God's\Nhands more times than
+Dialogue: 0,0:06:00.82,0:06:02.88,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I can count. Then think about it.
+Dialogue: 0,0:06:02.96,0:06:05.32,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Why is your life the way it is right now?
+Dialogue: 0,0:06:05.60,0:06:07.10,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Because the Lord wanted it that way?
+Dialogue: 0,0:06:07.16,0:06:08.98,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's why we came into this world?
+Dialogue: 0,0:06:09.16,0:06:10.88,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}True? I want to say yes.
+Dialogue: 0,0:06:11.22,0:06:14.38,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But then the Lord becomes\Nresponsible for everything.
+Dialogue: 0,0:06:14.88,0:06:16.80,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}What, no devotion to the Lord?
+Dialogue: 0,0:06:17.04,0:06:19.10,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Are we saying the Lord\Ncan't do anything?
+Dialogue: 0,0:06:19.36,0:06:21.04,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}What kind of devotees are we?
+Dialogue: 0,0:06:21.16,0:06:24.48,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}After all, that's why we\Ncome to the temple, isn't it?
+Dialogue: 0,0:06:24.92,0:06:27.10,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The Lord is going to set\Neverything right for me.
+Dialogue: 0,0:06:27.70,0:06:29.44,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But then it's the same story again.
+Dialogue: 0,0:06:29.98,0:06:32.50,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The Karam is mine, and the name is His.
+Dialogue: 0,0:06:32.82,0:06:34.76,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And the Lord himself forbids exactly that.
+Dialogue: 0,0:06:34.96,0:06:38.52,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's forgery. It would make\Nthe Lord the biggest liar of all.
+Dialogue: 0,0:06:38.68,0:06:41.42,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If I do the work and the\NLord decides everything,
+Dialogue: 0,0:06:41.70,0:06:45.00,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}then I could write a good\Npaper, and He could still
+Dialogue: 0,0:06:45.00,0:06:47.54,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}give me zero. Zero for a good paper.
+Dialogue: 0,0:06:47.70,0:06:48.80,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That would be unfair.
+Dialogue: 0,0:06:49.18,0:06:50.86,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And it does seem to happen, doesn't it?
+Dialogue: 0,0:06:51.04,0:06:54.54,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Good work, zero. Bad work, top marks.
+Dialogue: 0,0:06:54.72,0:06:56.20,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}People say it to me all the time.
+Dialogue: 0,0:06:56.24,0:06:57.09,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Look at those people.
+Dialogue: 0,0:06:57.12,0:06:59.54,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}They do everything wrong,\Nand still they prosper.
+Dialogue: 0,0:06:59.76,0:07:03.62,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And we've worshipped You all\Nour lives, Lord, and still nothing
+Dialogue: 0,0:07:03.62,0:07:04.84,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}good happens to us.
+Dialogue: 0,0:07:05.00,0:07:07.86,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I think everyone has prayed\Nthat prayer at least once.
+Dialogue: 0,0:07:08.16,0:07:10.72,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So, where is the mismatch coming from?
+Dialogue: 0,0:07:10.92,0:07:12.52,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You do good, and bad happens to you.
+Dialogue: 0,0:07:12.88,0:07:14.50,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Others do wrong, and\Ngood happens to them.
+Dialogue: 0,0:07:14.62,0:07:15.62,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Who's running this whole scam?
+Dialogue: 0,0:07:15.86,0:07:16.86,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Just tell me his name.
+Dialogue: 0,0:07:16.88,0:07:18.38,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I'd like to go and meet him once.
+Dialogue: 0,0:07:18.66,0:07:20.46,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Brother, why did you do this to me?
+Dialogue: 0,0:07:20.56,0:07:21.64,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You gave me a flat nose.
+Dialogue: 0,0:07:22.04,0:07:23.24,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You made my hair stand on end.
+Dialogue: 0,0:07:23.24,0:07:24.90,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And him, you gave a big nose.
+Dialogue: 0,0:07:24.90,0:07:27.36,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And that one, his teeth stick out.
+Dialogue: 0,0:07:27.36,0:07:29.90,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I'd have a few complaints for him myself.
+Dialogue: 0,0:07:32.36,0:07:33.88,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Just introduce me to him once.
+Dialogue: 0,0:07:34.42,0:07:35.96,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Who's playing games with my life?
+Dialogue: 0,0:07:36.10,0:07:37.74,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And when things go well?
+Dialogue: 0,0:07:37.86,0:07:40.52,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Then it's, Wow, my life is going so nicely.
+Dialogue: 0,0:07:40.74,0:07:43.30,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So who's running it, the\Ngood days and the bad?
+Dialogue: 0,0:07:43.78,0:07:45.34,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It's the Lord, isn't it?
+Dialogue: 0,0:07:45.60,0:07:48.74,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Think about it. And if the\NLord isn't doing it, then
+Dialogue: 0,0:07:48.74,0:07:49.76,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}why have faith in Him?
+Dialogue: 0,0:07:50.02,0:07:51.20,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Why come to His temple?
+Dialogue: 0,0:07:51.48,0:07:53.32,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's how some people think these days.
+Dialogue: 0,0:07:54.08,0:07:57.88,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}God does nothing. I know a few\Npeople who'd say exactly that.
+Dialogue: 0,0:07:58.10,0:07:59.68,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And actually, it's absolutely true.
+Dialogue: 0,0:07:59.84,0:08:01.10,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The Lord doesn't do forgery.
+Dialogue: 0,0:08:01.62,0:08:03.26,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But think about who catches a forgery.
+Dialogue: 0,0:08:03.38,0:08:04.70,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The one who knows you did it.
+Dialogue: 0,0:08:04.82,0:08:06.40,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}In school, who catches you cheating?
+Dialogue: 0,0:08:06.60,0:08:07.60,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The teacher.
+Dialogue: 0,0:08:07.60,0:08:10.00,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So if you did one thing and\Nreceived a different fruit,
+Dialogue: 0,0:08:10.12,0:08:13.12,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}and the Lord Himself altered the\Nresult, He couldn't be the Lord.
+Dialogue: 0,0:08:13.24,0:08:14.52,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He wouldn't even be a good teacher.
+Dialogue: 0,0:08:14.66,0:08:16.34,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}A teacher who helps you copy?
+Dialogue: 0,0:08:16.44,0:08:20.26,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Who passes his favourite student\Nwhen he hasn't written a word?
+Dialogue: 0,0:08:20.78,0:08:21.94,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Is that a good teacher?
+Dialogue: 0,0:08:22.26,0:08:24.32,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}No. That wouldn't be a fair result.
+Dialogue: 0,0:08:24.64,0:08:27.66,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And, let me tell the students\Nsomething about teachers.
+Dialogue: 0,0:08:28.00,0:08:29.46,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}They're pleased very quickly.
+Dialogue: 0,0:08:29.58,0:08:31.96,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Stay on good terms all\Nyear, show a little Vinay.
+Dialogue: 0,0:08:32.22,0:08:34.78,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}a little humility and respect,\Nand see what happens.
+Dialogue: 0,0:08:35.00,0:08:38.56,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}In the written exam, sure,\Nthere's only a roll number.
+Dialogue: 0,0:08:39.22,0:08:41.28,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He can't tell whose paper is whose.
+Dialogue: 0,0:08:42.08,0:08:44.58,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But then come the practicals.
+Dialogue: 0,0:08:44.58,0:08:45.90,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Face to face.
+Dialogue: 0,0:08:46.60,0:08:48.72,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And maybe that student\Nnever learned a thing.
+Dialogue: 0,0:08:48.86,0:08:50.62,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So let me ask the teachers among us.
+Dialogue: 0,0:08:50.92,0:08:54.28,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The student who stayed humble\Nwith you all year, the one
+Dialogue: 0,0:08:54.28,0:08:56.86,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}you're fond of, maybe your neighbour's\Nson, maybe your friend's son.
+Dialogue: 0,0:08:57.38,0:09:00.10,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Do his marks come out\Na little different, or not?
+Dialogue: 0,0:09:00.34,0:09:02.02,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I'm not going to answer that.
+Dialogue: 0,0:09:02.38,0:09:04.00,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I have friends who are teachers.
+Dialogue: 0,0:09:04.36,0:09:07.60,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Then, the result he gave, was it the truth?
+Dialogue: 0,0:09:07.84,0:09:11.58,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Was it given on merit, or did\Nsomething else get mixed in?
+Dialogue: 0,0:09:11.80,0:09:13.54,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Something did get mixed in.
+Dialogue: 0,0:09:13.80,0:09:15.72,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The student's devotion to the teacher.
+Dialogue: 0,0:09:16.10,0:09:18.88,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So tell me. Is a teacher\Nlike that a fair one?
+Dialogue: 0,0:09:19.08,0:09:20.03,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}No.
+Dialogue: 0,0:09:20.06,0:09:21.62,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Not really. Then think.
+Dialogue: 0,0:09:21.72,0:09:24.76,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If the Lord started doing\Nthe same thing in the middle,
+Dialogue: 0,0:09:24.84,0:09:26.08,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}if He had and
+Dialogue: 0,0:09:26.86,0:09:29.62,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}like us, liking some people\Nand disliking others?
+Dialogue: 0,0:09:29.82,0:09:32.58,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Then He'd make one person\Nhappy and another one miserable.
+Dialogue: 0,0:09:32.82,0:09:36.74,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Then the result would depend on\Nfavour, not on what someone did.
+Dialogue: 0,0:09:37.08,0:09:40.80,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Someone works very hard,\Nyou know, and gets no fruit.
+Dialogue: 0,0:09:40.96,0:09:41.96,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And the explanation?
+Dialogue: 0,0:09:42.50,0:09:44.72,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You didn't stay on good\Nterms with your teacher.
+Dialogue: 0,0:09:45.00,0:09:48.00,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's why you got zero, even\Nafter writing a good paper.
+Dialogue: 0,0:09:48.28,0:09:49.64,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Is it like that with the Lord too?
+Dialogue: 0,0:09:50.12,0:09:52.00,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Fall out with the teacher,\Nand you get zero.
+Dialogue: 0,0:09:52.58,0:09:55.50,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Fall out with the Lord, and you\Nfail even when you do well?
+Dialogue: 0,0:09:56.06,0:09:57.06,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Decide it for yourself.
+Dialogue: 0,0:09:57.24,0:09:59.02,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Are the Lord and that teacher the same?
+Dialogue: 0,0:09:59.66,0:10:02.44,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And if they aren't, then where is\Nthe unfair result coming from?
+Dialogue: 0,0:10:02.66,0:10:08.00,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I think I always quietly assumed\Nthe Lord has favourites.
+Dialogue: 0,0:10:08.28,0:10:08.97,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Most people do.
+Dialogue: 0,0:10:09.00,0:10:12.26,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And that's exactly why I\Nsaid last time that I'd tell
+Dialogue: 0,0:10:12.26,0:10:14.20,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}you your future, and the remedies too.
+Dialogue: 0,0:10:14.20,0:10:16.78,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Because people do get their\Nhoroscopes read, don't they?
+Dialogue: 0,0:10:17.17,0:10:19.21,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Our business isn't running.
+Dialogue: 0,0:10:19.41,0:10:20.85,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We can't pass our exams.
+Dialogue: 0,0:10:22.13,0:10:25.37,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Tell us which planets\Nand stars are sitting on us.
+Dialogue: 0,0:10:25.51,0:10:28.27,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I may have asked that\Nquestion once myself.
+Dialogue: 0,0:10:28.71,0:10:30.31,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Which god is upset with us?
+Dialogue: 0,0:10:30.49,0:10:32.09,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We'll offer him some prasad.
+Dialogue: 0,0:10:32.81,0:10:34.67,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Prasad, a sweet offering.
+Dialogue: 0,0:10:34.89,0:10:37.73,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Um, isn't that how the world thinks?
+Dialogue: 0,0:10:37.97,0:10:41.71,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I'm working hard. But let me\Njust please that god a little.
+Dialogue: 0,0:10:42.31,0:10:45.53,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Like that teacher. If he's\Npleased with me, he'll raise my
+Dialogue: 0,0:10:45.53,0:10:46.81,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}marks, and I'll pass.
+Dialogue: 0,0:10:47.01,0:10:49.85,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's why we come to the\Ntemple for darshan, to see
+Dialogue: 0,0:10:49.85,0:10:50.99,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}the Lord, isn't it?
+Dialogue: 0,0:10:51.77,0:10:52.77,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Hmm.
+Dialogue: 0,0:10:53.11,0:10:54.61,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Now it's gone very quiet.
+Dialogue: 0,0:10:55.03,0:10:56.57,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But somebody has to answer.
+Dialogue: 0,0:10:56.83,0:11:00.37,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It's quiet because that's\Nexactly why I used to go.
+Dialogue: 0,0:11:00.59,0:11:03.69,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Either it isn't making\Nsense yet, so we go quiet.
+Dialogue: 0,0:11:04.03,0:11:08.23,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Or, until now, that's exactly\Nwhat we came to the temple for.
+Dialogue: 0,0:11:08.51,0:11:10.51,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The Lord will do good for me.
+Dialogue: 0,0:11:10.81,0:11:14.25,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And, when bad days come,\Nwe think, I did nothing wrong.
+Dialogue: 0,0:11:14.73,0:11:16.89,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Yet something is going wrong.
+Dialogue: 0,0:11:17.03,0:11:19.63,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You work hard and the fruit doesn't come.
+Dialogue: 0,0:11:20.05,0:11:21.13,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}No result in the exam.
+Dialogue: 0,0:11:21.27,0:11:22.33,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}No success in business.
+Dialogue: 0,0:11:22.53,0:11:23.95,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It isn't your doing, is it?
+Dialogue: 0,0:11:24.25,0:11:26.55,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Then someone else must\Nbe changing the result.
+Dialogue: 0,0:11:26.75,0:11:27.75,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So find out who.
+Dialogue: 0,0:11:27.75,0:11:29.35,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Who's playing with your life?
+Dialogue: 0,0:11:30.07,0:11:32.33,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Is there some power\Nthat plays with my life?
+Dialogue: 0,0:11:33.07,0:11:37.15,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}One I can please with worship\Nand prayers and dharma, so
+Dialogue: 0,0:11:37.15,0:11:40.31,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}that even if I keep doing wrong,\Nmy life still goes nicely?
+Dialogue: 0,0:11:40.51,0:11:44.03,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}When you say it out loud,\Nit sounds like a bribe.
+Dialogue: 0,0:11:44.07,0:11:44.86,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It does.
+Dialogue: 0,0:11:44.89,0:11:47.53,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And now there's a stir\Nin the mind, isn't there?
+Dialogue: 0,0:11:48.47,0:11:53.59,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Until now, people tell me, I did all the
+Dialogue: 0,0:11:53.59,0:11:57.37,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}actions of dharma only so\Nthat my life would be good.
+Dialogue: 0,0:11:57.57,0:11:58.89,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And that's absolutely true.
+Dialogue: 0,0:11:59.11,0:12:01.73,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The actions of dharam do make life good.
+Dialogue: 0,0:12:02.15,0:12:03.35,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Take that as certain.
+Dialogue: 0,0:12:03.55,0:12:04.75,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So they do work?
+Dialogue: 0,0:12:05.01,0:12:05.76,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}They do.
+Dialogue: 0,0:12:05.79,0:12:08.37,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Before this, I told you all of it\Nin the language of devotion.
+Dialogue: 0,0:12:08.89,0:12:11.93,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I put it that way because, well,\Nthe young generation may
+Dialogue: 0,0:12:11.93,0:12:13.43,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}not follow the language of devotion.
+Dialogue: 0,0:12:13.43,0:12:16.89,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But, I mean, if I back that\Nlanguage up with logic,
+Dialogue: 0,0:12:16.97,0:12:19.79,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}if I put the real principle\Nin front of you, the
+Dialogue: 0,0:12:19.79,0:12:22.53,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}true one, then who in the\Nworld could reject it?
+Dialogue: 0,0:12:22.71,0:12:26.51,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}In the language of devotion I\Nsaid, Do your devotion, and
+Dialogue: 0,0:12:26.51,0:12:27.67,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}everything comes to you.
+Dialogue: 0,0:12:28.29,0:12:29.59,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Everything comes from here.
+Dialogue: 0,0:12:30.13,0:12:31.89,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So the Lord gives, doesn't He?
+Dialogue: 0,0:12:32.05,0:12:33.31,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's what I was taught.
+Dialogue: 0,0:12:33.71,0:12:36.79,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If the Lord gives, then of\Ncourse we should come to
+Dialogue: 0,0:12:36.79,0:12:39.29,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}the temple. If He doesn't\Ngive, why come at all?
+Dialogue: 0,0:12:39.41,0:12:42.59,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And if the Lord gets angry\Nand sends us trouble, then
+Dialogue: 0,0:12:42.59,0:12:43.95,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I have to see Him like that teacher.
+Dialogue: 0,0:12:44.39,0:12:46.31,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Angry one day, pleased the next.
+Dialogue: 0,0:12:46.53,0:12:50.11,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Is the Lord also getting angry\Nwith me, and pleased with
+Dialogue: 0,0:12:50.11,0:12:52.51,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}me, and handing out my results that way?
+Dialogue: 0,0:12:52.89,0:12:54.75,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So should I stop doing the rituals?
+Dialogue: 0,0:12:55.11,0:12:56.11,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Don't drop anything.
+Dialogue: 0,0:12:56.53,0:12:57.65,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Just see this much.
+Dialogue: 0,0:12:58.45,0:13:00.53,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Something seems to be\Nchanging the result.
+Dialogue: 0,0:13:01.31,0:13:04.39,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But can the Lord be the one doing it?
+Dialogue: 0,0:13:04.49,0:13:08.91,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Think. A good monk, a decent\Nperson, what makes him good?
+Dialogue: 0,0:13:09.98,0:13:10.98,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He acts fairly.
+Dialogue: 0,0:13:11.53,0:13:13.93,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So the Lord can't be the\None distorting the result.
+Dialogue: 0,0:13:14.15,0:13:15.89,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So understand at least this much.
+Dialogue: 0,0:13:16.77,0:13:21.47,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Whatever disorder or upheaval\Nis happening in my life, the
+Dialogue: 0,0:13:21.47,0:13:23.21,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}responsibility isn't the Lord's.
+Dialogue: 0,0:13:23.31,0:13:25.75,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So I can't blame the Lord anymore.
+Dialogue: 0,0:13:26.01,0:13:28.69,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If the Lord started doing\Nthat, you know, the order of
+Dialogue: 0,0:13:28.69,0:13:29.93,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}the whole world would be corrupt.
+Dialogue: 0,0:13:30.77,0:13:34.65,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Just as corruption happens around\Nus, people who do truly good
+Dialogue: 0,0:13:34.65,0:13:37.47,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}work would fail. We did excellent work.
+Dialogue: 0,0:13:37.87,0:13:41.23,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But the other fellow had better\Nconnections, so his work got approved.
+Dialogue: 0,0:13:41.97,0:13:42.97,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And yours?
+Dialogue: 0,0:13:43.19,0:13:45.17,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Well, he paid a larger bribe.
+Dialogue: 0,0:13:45.21,0:13:46.35,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I've seen that happen.
+Dialogue: 0,0:13:46.57,0:13:48.65,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Say there's a tender,\Na government contract.
+Dialogue: 0,0:13:48.85,0:13:50.07,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You prepare perfect papers.
+Dialogue: 0,0:13:50.31,0:13:52.69,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You follow the process\Nexactly as it should be.
+Dialogue: 0,0:13:52.91,0:13:53.70,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And the other fellow?
+Dialogue: 0,0:13:53.73,0:13:57.13,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}His job was worth fifty thousand\Nrupees, and he made out
+Dialogue: 0,0:13:57.13,0:13:58.74,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}a bill for five hundred thousand.
+Dialogue: 0,0:13:58.74,0:13:59.81,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Ten times as much.
+Dialogue: 0,0:14:00.01,0:14:02.99,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So the better proposal\Nloses to the larger bribe.
+Dialogue: 0,0:14:03.15,0:14:05.91,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You explained everything\Nhonestly, every rupee.
+Dialogue: 0,0:14:05.99,0:14:07.75,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But the opposite happened.
+Dialogue: 0,0:14:07.97,0:14:11.03,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The man sitting at the top\Nhad been fed a bribe.
+Dialogue: 0,0:14:11.05,0:14:12.35,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So whose work got passed?
+Dialogue: 0,0:14:13.43,0:14:15.17,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The one who wasn't even doing the work.
+Dialogue: 0,0:14:15.37,0:14:16.57,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's how the world looks.
+Dialogue: 0,0:14:17.61,0:14:19.45,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And we think it's the same with the Lord.
+Dialogue: 0,0:14:20.75,0:14:24.21,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The more Prasad I offer, the\Nmore pleased He'll be, and
+Dialogue: 0,0:14:24.21,0:14:25.21,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He'll pass my tender.
+Dialogue: 0,0:14:25.35,0:14:29.77,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So we're imagining the same\Ncorruption above that we see below.
+Dialogue: 0,0:14:29.97,0:14:31.93,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Now think about the man\Npassing those tenders.
+Dialogue: 0,0:14:32.23,0:14:34.33,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He takes bribes and bends the result.
+Dialogue: 0,0:14:34.69,0:14:37.05,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Good people suffer, and crooks do well.
+Dialogue: 0,0:14:37.17,0:14:40.53,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}While he sits in a big office,\Nnobody dares point a
+Dialogue: 0,0:14:40.53,0:14:41.53,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}finger at him.
+Dialogue: 0,0:14:41.65,0:14:42.65,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}A big man, you see.
+Dialogue: 0,0:14:42.75,0:14:45.21,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Out of fear, nobody says a word.
+Dialogue: 0,0:14:45.35,0:14:48.79,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But when it all comes out,\Neven those big officers end
+Dialogue: 0,0:14:48.79,0:14:49.79,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}up behind bars.
+Dialogue: 0,0:14:50.55,0:14:52.25,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Why did you corrupt the process?
+Dialogue: 0,0:14:52.73,0:14:56.61,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And until they're exposed,\Npeople are afraid to speak.
+Dialogue: 0,0:14:56.85,0:14:59.31,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So, I understand one thing.
+Dialogue: 0,0:14:59.41,0:15:03.53,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Every unfair result in our lives,\Nwe've decided the Lord caused it.
+Dialogue: 0,0:15:03.57,0:15:06.09,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But we can't point a finger at Him.
+Dialogue: 0,0:15:06.21,0:15:08.29,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Why not? You can point at a person.
+Dialogue: 0,0:15:08.41,0:15:10.19,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But point a finger at the Lord?
+Dialogue: 0,0:15:10.53,0:15:11.36,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That would be big trouble.
+Dialogue: 0,0:15:11.39,0:15:13.65,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Because, you know, that's\Nhow the world believes it.
+Dialogue: 0,0:15:13.65,0:15:17.33,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The one who does everything\Nis the biggest officer, and his
+Dialogue: 0,0:15:17.33,0:15:18.33,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}name is God.
+Dialogue: 0,0:15:18.55,0:15:19.95,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Everyone else is under him.
+Dialogue: 0,0:15:20.01,0:15:21.99,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Point a finger at him,\Nand there'll be trouble.
+Dialogue: 0,0:15:22.17,0:15:24.03,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So let this crooked system keep running.
+Dialogue: 0,0:15:24.81,0:15:28.01,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}True? That's how a lot of\Npeople make peace with it.
+Dialogue: 0,0:15:28.11,0:15:31.01,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But think about it Gyaani, if\Nwe believe that, then we're
+Dialogue: 0,0:15:31.07,0:15:32.79,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}saying the Lord rigs the result.
+Dialogue: 0,0:15:33.01,0:15:36.43,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You work hard and get nowhere,\Nwhile the one sinning again
+Dialogue: 0,0:15:36.43,0:15:37.93,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}and again prospers.
+Dialogue: 0,0:15:38.41,0:15:40.83,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And we say the Lord must be doing it.
+Dialogue: 0,0:15:40.93,0:15:42.07,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And if we don't believe that,
+Dialogue: 0,0:15:43.15,0:15:45.21,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}then why do we do His devotion at all?
+Dialogue: 0,0:15:47.89,0:15:49.31,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If I'm honest. Exactly.
+Dialogue: 0,0:15:49.47,0:15:51.53,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We come to slip Him a little\Nbribe too, don't we?
+Dialogue: 0,0:15:51.71,0:15:53.47,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Lord, be pleased with me.
+Dialogue: 0,0:15:53.79,0:15:54.87,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Let my work get done.
+Dialogue: 0,0:15:55.77,0:15:58.89,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Whenever some crooked work needs\Ndoing, that's when we're sure to
+Dialogue: 0,0:15:58.89,0:16:01.95,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}show up. Look, I've done so\Nmuch, and he's done nothing
+Dialogue: 0,0:16:01.95,0:16:04.05,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}at all. My work had better get done.
+Dialogue: 0,0:16:04.31,0:16:05.83,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's why I came to do puja.
+Dialogue: 0,0:16:06.25,0:16:07.25,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}to do the The
+Dialogue: 0,0:16:08.53,0:16:09.75,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}the bathing of the Lord's image.
+Dialogue: 0,0:16:09.95,0:16:12.35,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The Lord will be happy,\Nand bend the result for me.
+Dialogue: 0,0:16:12.35,0:16:14.45,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And then we can't say\Na word against Him.
+Dialogue: 0,0:16:14.45,0:16:18.15,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Because He's big. Put that\Nway, it's not a flattering picture
+Dialogue: 0,0:16:18.15,0:16:20.63,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}of us. So who's big, after all?
+Dialogue: 0,0:16:20.75,0:16:23.65,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Can you point a finger at\Nsomeone acting unfairly, even if
+Dialogue: 0,0:16:23.65,0:16:25.21,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}he sits in a big chair with great power?
+Dialogue: 0,0:16:26.43,0:16:29.59,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And if nobody points, does\Nthat make him honest?
+Dialogue: 0,0:16:29.81,0:16:32.81,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And that's why, I mean, we\Nnever put a question mark
+Dialogue: 0,0:16:32.81,0:16:33.81,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}on the Lord.
+Dialogue: 0,0:16:33.97,0:16:35.95,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Lord, why did You do this to me?
+Dialogue: 0,0:16:36.41,0:16:37.71,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Did You alter the result?
+Dialogue: 0,0:16:39.17,0:16:40.57,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Who has ever asked Him that?
+Dialogue: 0,0:16:40.71,0:16:41.71,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Nobody asks.
+Dialogue: 0,0:16:42.11,0:16:43.71,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But we blame Him, don't we?
+Dialogue: 0,0:16:43.71,0:16:46.53,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}How many times in life\Nhave we blamed Him?
+Dialogue: 0,0:16:46.53,0:16:48.47,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Plenty. And if not Him,
+Dialogue: 0,0:16:49.53,0:16:51.31,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}then someone near Him.
+Dialogue: 0,0:16:51.93,0:16:55.65,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The Janendra Bhagwan, we can see,\Ndoesn't manipulate anyone's result.
+Dialogue: 0,0:16:55.87,0:16:57.85,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But surely someone will help.
+Dialogue: 0,0:16:57.97,0:17:00.87,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}An agent. A PA, a personal assistant.
+Dialogue: 0,0:17:01.35,0:17:02.35,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Or the Lord's PA.
+Dialogue: 0,0:17:03.25,0:17:06.01,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Why do people come\Nto us monks, after all?
+Dialogue: 0,0:17:06.03,0:17:07.67,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You're a little closer to the Lord.
+Dialogue: 0,0:17:08.11,0:17:09.21,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We're a bit far away.
+Dialogue: 0,0:17:09.55,0:17:11.99,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If we go through you,\Nour work will get done.
+Dialogue: 0,0:17:13.35,0:17:16.99,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So people treat monks\Nlike a shortcut to the Lord.
+Dialogue: 0,0:17:17.13,0:17:19.29,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Or we go to the priest\Nwho sits at the Lord's
+Dialogue: 0,0:17:19.29,0:17:20.75,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}feet, and butter him up a little.
+Dialogue: 0,0:17:21.17,0:17:24.31,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Flatter him. So our request\Nreaches the Lord faster, and all
+Dialogue: 0,0:17:24.31,0:17:25.24,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}our work gets done.
+Dialogue: 0,0:17:25.27,0:17:26.04,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Don't we do that?
+Dialogue: 0,0:17:26.07,0:17:28.33,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I'm only showing you the\Ntruth from our own minds.
+Dialogue: 0,0:17:28.75,0:17:30.43,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Because we're very\Nfrightened people, you see.
+Dialogue: 0,0:17:30.43,0:17:32.87,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We can't point a finger at an\Nofficer, even when something
+Dialogue: 0,0:17:32.87,0:17:33.70,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}wrong is going on.
+Dialogue: 0,0:17:33.73,0:17:34.91,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That part is true.
+Dialogue: 0,0:17:34.91,0:17:37.21,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We stay quiet. Okay so,
+Dialogue: 0,0:17:38.11,0:17:40.87,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I'm talking about pointing\Na finger at the Lord Himself.
+Dialogue: 0,0:17:41.83,0:17:45.35,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If something is going wrong\Nin our lives, is the Lord
+Dialogue: 0,0:17:45.35,0:17:47.55,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}causing it, or is the cause\Nsomewhere else?
+Dialogue: 0,0:17:47.91,0:17:50.97,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Look at whom we point at,\Nand whom we go to appease.
+Dialogue: 0,0:17:51.27,0:17:54.51,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And if the Lord won't take a bribe,\Nsurely someone else will.
+Dialogue: 0,0:17:55.55,0:17:59.67,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Through someone, from somewhere,\Nlet my request get through, let my
+Dialogue: 0,0:17:59.67,0:18:02.27,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}life go well. That's what\Nwe have to understand.
+Dialogue: 0,0:18:02.27,0:18:05.49,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If the Lord started doing\Nall this, the order of the
+Dialogue: 0,0:18:05.49,0:18:07.05,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}world would truly be corrupt.
+Dialogue: 0,0:18:07.57,0:18:10.81,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But the Lord doesn't\Narrange our results that way.
+Dialogue: 0,0:18:10.91,0:18:13.81,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If I do good and suffer,\Nand do wrong and enjoy,
+Dialogue: 0,0:18:14.07,0:18:16.39,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}then by rule that can't be the Lord.
+Dialogue: 0,0:18:17.59,0:18:20.09,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}A Lord who makes one face\Ncrooked and another beautiful?
+Dialogue: 0,0:18:20.95,0:18:22.89,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}One voice sweet and another harsh?
+Dialogue: 0,0:18:23.19,0:18:24.45,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Then what is the Lord?
+Dialogue: 0,0:18:24.67,0:18:25.81,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Did He make us?
+Dialogue: 0,0:18:26.13,0:18:26.84,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}No.
+Dialogue: 0,0:18:26.87,0:18:28.53,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's exactly what we\Nhave to understand.
+Dialogue: 0,0:18:28.79,0:18:31.69,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}In the Jain view, this whole\Nworld wasn't made by any God.
+Dialogue: 0,0:18:31.85,0:18:32.87,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}God doesn't run it.
+Dialogue: 0,0:18:33.09,0:18:35.57,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He isn't its doer, and it isn't His deed.
+Dialogue: 0,0:18:35.79,0:18:37.67,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The says something similar too.
+Dialogue: 0,0:18:38.23,0:18:42.59,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}tells Arjun that the Lord doesn't create\Nanyone's doership, anyone's deeds,
+Dialogue: 0,0:18:42.59,0:18:45.25,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}or the link between a deed and its fruit.
+Dialogue: 0,0:18:45.25,0:18:48.79,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The process unfolds\Naccording to its own nature.
+Dialogue: 0,0:18:48.95,0:18:51.49,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Actually, thinkers in other\Ntraditions have seen it too.
+Dialogue: 0,0:18:51.69,0:18:55.35,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Say that someone runs the world,\Nand a lot of questions come up.
+Dialogue: 0,0:18:55.97,0:18:58.79,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Put the running of everything\Nin one pair of hands, and
+Dialogue: 0,0:18:58.79,0:18:59.97,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}a lot of disorder follows.
+Dialogue: 0,0:19:00.19,0:19:01.61,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}What kind of questions?
+Dialogue: 0,0:19:02.11,0:19:04.47,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Well, people say God is all powerful.
+Dialogue: 0,0:19:04.47,0:19:06.87,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And kind, and full of compassion.
+Dialogue: 0,0:19:08.43,0:19:11.49,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Now, in this world, whom\Ndo we call compassionate?
+Dialogue: 0,0:19:11.87,0:19:14.87,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Someone who can't bear to\Nsee tears in anyone's eyes.
+Dialogue: 0,0:19:16.29,0:19:17.20,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}here are three things.
+Dialogue: 0,0:19:17.23,0:19:18.99,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He's all powerful. He knows everything.
+Dialogue: 0,0:19:18.99,0:19:20.89,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And He's full of compassion.
+Dialogue: 0,0:19:21.41,0:19:22.47,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Hold on to all three.
+Dialogue: 0,0:19:22.61,0:19:26.45,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If all three are true, then\Nsuffering seems impossible.
+Dialogue: 0,0:19:27.11,0:19:28.71,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Now sorrow comes into your life.
+Dialogue: 0,0:19:29.13,0:19:30.13,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Doesn't the Lord know?
+Dialogue: 0,0:19:30.47,0:19:34.39,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He knows. Then, knowing,\Nis He not compassionate?
+Dialogue: 0,0:19:35.17,0:19:36.79,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Say He's compassionate too.
+Dialogue: 0,0:19:36.87,0:19:41.55,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Then is He not all powerful,\Nthat He can't take your
+Dialogue: 0,0:19:41.55,0:19:44.77,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}sorrow away? If He's all three,\Nyou couldn't be unhappy.
+Dialogue: 0,0:19:45.19,0:19:46.19,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}A big question mark.
+Dialogue: 0,0:19:46.31,0:19:47.63,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So why is the world crying?
+Dialogue: 0,0:19:47.89,0:19:49.29,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Why is there so much sorrow?
+Dialogue: 0,0:19:49.47,0:19:50.99,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Why is everyone fighting everyone?
+Dialogue: 0,0:19:51.23,0:19:52.23,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Who will answer that?
+Dialogue: 0,0:19:52.87,0:19:55.29,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I've never heard it laid out that plainly.
+Dialogue: 0,0:19:55.43,0:19:56.57,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Then here's the answer.
+Dialogue: 0,0:19:56.89,0:20:00.31,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The Lord has infinite knowledge and\Ninfinite power within His own soul.
+Dialogue: 0,0:20:00.31,0:20:01.89,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And His compassion is pure.
+Dialogue: 0,0:20:02.23,0:20:04.35,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But that power isn't\Ncontrol over another soul.
+Dialogue: 0,0:20:04.63,0:20:07.73,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He is nobody else's doer, and\NHe doesn't run anyone's life.
+Dialogue: 0,0:20:07.93,0:20:08.97,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He sees what's happening.
+Dialogue: 0,0:20:10.17,0:20:12.37,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But He doesn't push\NHis work onto anyone.
+Dialogue: 0,0:20:12.59,0:20:14.79,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He doesn't say, Do as I say.
+Dialogue: 0,0:20:14.87,0:20:18.23,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Because whatever you've done,\Nthat's what will happen to you.
+Dialogue: 0,0:20:18.73,0:20:19.81,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The Lord is like a mirror.
+Dialogue: 0,0:20:19.93,0:20:22.33,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}A mirror. It shows me my face.
+Dialogue: 0,0:20:22.51,0:20:23.83,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It doesn't give me one.
+Dialogue: 0,0:20:24.19,0:20:29.29,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Exactly. The Paramatma, the supreme\Nsoul, the Jinendra Bhagwan isn't
+Dialogue: 0,0:20:29.29,0:20:31.37,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}saying, I'll arrange everything in your life.
+Dialogue: 0,0:20:31.51,0:20:33.53,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If He did, everything would go wrong.
+Dialogue: 0,0:20:33.67,0:20:35.63,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He only tells us how the world works.
+Dialogue: 0,0:20:35.73,0:20:38.47,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}When does soot get on your\Nface, and how do you
+Dialogue: 0,0:20:38.47,0:20:39.42,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}wash it off?
+Dialogue: 0,0:20:39.45,0:20:40.67,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's what He tells us.
+Dialogue: 0,0:20:40.83,0:20:45.33,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}His power is complete, His knowledge\Nis complete, and His compassion
+Dialogue: 0,0:20:45.33,0:20:48.33,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}reveals why the disorder\Nin our lives occurs.
+Dialogue: 0,0:20:48.55,0:20:51.79,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Then what does that infinite\Npower mean, if it isn't control
+Dialogue: 0,0:20:51.79,0:20:55.33,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}over others? His power is\Ncomplete within His own soul.
+Dialogue: 0,0:20:55.97,0:20:58.65,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And what we could never know,\NHis knowledge knows completely.
+Dialogue: 0,0:20:59.01,0:21:02.67,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Not a single particle in the world\Nlies outside His knowledge.
+Dialogue: 0,0:21:03.01,0:21:06.01,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That doesn't mean His soul is\Nspread throughout the universe.
+Dialogue: 0,0:21:06.51,0:21:08.85,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It means every particle is known to Him.
+Dialogue: 0,0:21:08.93,0:21:12.71,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So every part of reality is\Npresent in His knowledge.
+Dialogue: 0,0:21:12.91,0:21:13.91,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And His compassion?
+Dialogue: 0,0:21:15.17,0:21:18.33,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He knows everything and\Npossesses infinite power,
+Dialogue: 0,0:21:19.07,0:21:22.33,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}but He doesn't interfere\Nwith another soul's actions.
+Dialogue: 0,0:21:22.91,0:21:26.19,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He won't be swayed by a bribe\Nor distort anyone's result.
+Dialogue: 0,0:21:26.19,0:21:30.39,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}As someone's Karm is, so is its fruit.
+Dialogue: 0,0:21:31.19,0:21:34.39,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He knows that. And this was His\Ncompassion, the greatest compassion
+Dialogue: 0,0:21:34.39,0:21:35.39,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}of all.
+Dialogue: 0,0:21:35.43,0:21:38.15,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}To tell us, You did\Nthis, and this is its fruit.
+Dialogue: 0,0:21:38.29,0:21:40.95,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Now do the kind of work\Nwhose fruit is beautiful.
+Dialogue: 0,0:21:41.29,0:21:44.07,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's a kind of compassion\NI hadn't thought of.
+Dialogue: 0,0:21:44.23,0:21:47.89,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So when the Jinendra Bhagawan\Nspeaks, it's out of compassion.
+Dialogue: 0,0:21:48.09,0:21:50.17,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}A flow of compassion inside Him.
+Dialogue: 0,0:21:50.27,0:21:52.29,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I've seen the truth of how this world runs.
+Dialogue: 0,0:21:52.75,0:21:54.79,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Nobody runs it. I don't run it either.
+Dialogue: 0,0:21:54.79,0:21:55.89,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I didn't make it either.
+Dialogue: 0,0:21:55.89,0:21:57.47,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I only tell you how it runs.
+Dialogue: 0,0:21:57.47,0:22:00.51,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And just as you're coming\Nto know it now, I came
+Dialogue: 0,0:22:00.51,0:22:01.51,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}to know it too.
+Dialogue: 0,0:22:01.73,0:22:03.45,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The truth of the world can't be made.
+Dialogue: 0,0:22:03.57,0:22:05.63,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Whatever is true has always been.
+Dialogue: 0,0:22:05.89,0:22:09.31,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If truth itself started getting\Nmade, that would be the biggest
+Dialogue: 0,0:22:09.31,0:22:12.25,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}lie of all. How can making\Nsomething be a lie?
+Dialogue: 0,0:22:12.81,0:22:13.81,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Let me show you.
+Dialogue: 0,0:22:14.23,0:22:15.47,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You know the trick, no?
+Dialogue: 0,0:22:15.89,0:22:19.29,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Someone closes both fists\Nand asks, What's in my hand?
+Dialogue: 0,0:22:19.51,0:22:20.69,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}This one, or that one?
+Dialogue: 0,0:22:20.75,0:22:24.45,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Tell me. And when he wants\Nto fool you, where does
+Dialogue: 0,0:22:24.45,0:22:25.45,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}the hand go?
+Dialogue: 0,0:22:25.45,0:22:28.83,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Into the pocket. Once a philosopher\Nplayed a trick like that.
+Dialogue: 0,0:22:29.17,0:22:32.17,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He put his hand in his\Npocket, and in the pocket
+Dialogue: 0,0:22:32.75,0:22:35.71,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}was a sparrow. A little sparrow, alive.
+Dialogue: 0,0:22:36.03,0:22:39.87,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So the questioner can change\Nwhat happens to the bird after
+Dialogue: 0,0:22:39.87,0:22:41.03,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}he hears the answer.
+Dialogue: 0,0:22:41.45,0:22:43.09,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And he asked the one\Nin front of him, If you
+Dialogue: 0,0:22:43.09,0:22:44.39,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}know and see everything, tell me.
+Dialogue: 0,0:22:44.39,0:22:45.85,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Is this sparrow dead or alive?
+Dialogue: 0,0:22:46.01,0:22:46.92,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Now think.
+Dialogue: 0,0:22:46.95,0:22:49.17,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If he says dead, the man pulls it out alive.
+Dialogue: 0,0:22:49.39,0:22:50.16,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}See?
+Dialogue: 0,0:22:50.19,0:22:52.89,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You don't know. If he says\Nalive, the man crushes it
+Dialogue: 0,0:22:52.89,0:22:54.17,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}right there, and it's dead.
+Dialogue: 0,0:22:54.67,0:22:57.17,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Either way, he won't be called\Nthe one who knows everything.
+Dialogue: 0,0:22:57.39,0:22:59.27,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It's a trap with no way out.
+Dialogue: 0,0:22:59.47,0:23:00.95,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}For an ordinary man, yes.
+Dialogue: 0,0:23:01.57,0:23:05.73,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He's stuck. Say alive, and a life is lost.
+Dialogue: 0,0:23:05.93,0:23:08.69,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Say dead, and he's called a liar.
+Dialogue: 0,0:23:09.47,0:23:11.21,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But the Chenendra Bhagwan\Ndoesn't get trapped.
+Dialogue: 0,0:23:11.47,0:23:14.07,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He also knows the intention\Nbehind the question.
+Dialogue: 0,0:23:14.07,0:23:15.07,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And think.
+Dialogue: 0,0:23:16.19,0:23:19.55,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}To call a living bird\Ndead is to turn the truth
+Dialogue: 0,0:23:19.55,0:23:20.55,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}into a lie.
+Dialogue: 0,0:23:20.93,0:23:24.93,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}To call something real\Nthat isn't there is to turn a
+Dialogue: 0,0:23:24.93,0:23:25.93,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}lie into truth.
+Dialogue: 0,0:23:26.65,0:23:28.35,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}What bigger lie could there be?
+Dialogue: 0,0:23:28.63,0:23:30.51,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Either way, the truth gets bent.
+Dialogue: 0,0:23:30.83,0:23:34.17,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Now, suppose this world didn't exist.
+Dialogue: 0,0:23:34.39,0:23:37.85,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Nothing at all. And someone\Nmade it and set it down.
+Dialogue: 0,0:23:38.23,0:23:39.59,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}What wasn't there was untrue.
+Dialogue: 0,0:23:39.67,0:23:42.01,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Making it would be turning\Nthe untrue into true.
+Dialogue: 0,0:23:42.13,0:23:44.81,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So if the Lord did that,\Nthere'd be no bigger liar
+Dialogue: 0,0:23:44.81,0:23:47.97,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}than Him. If someone makes a\Nforged document pass as true,
+Dialogue: 0,0:23:48.69,0:23:49.69,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}who's the liar?
+Dialogue: 0,0:23:49.89,0:23:51.99,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I'm putting it in the simplest words I can.
+Dialogue: 0,0:23:52.17,0:23:55.69,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}This is why the Jnendra\NBhagwan isn't the maker or the
+Dialogue: 0,0:23:55.69,0:23:56.93,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}destroyer of this world,
+Dialogue: 0,0:23:57.81,0:23:59.17,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}or the one who runs it.
+Dialogue: 0,0:23:59.33,0:24:02.65,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So a God who made things\Nout of nothing would be
+Dialogue: 0,0:24:02.65,0:24:04.59,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}signing a forged document.
+Dialogue: 0,0:24:04.99,0:24:05.99,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's it.
+Dialogue: 0,0:24:06.17,0:24:09.51,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Now, hmm, let me show\Nyou the net of illusion.
+Dialogue: 0,0:24:10.21,0:24:11.63,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Say a magician comes along.
+Dialogue: 0,0:24:11.89,0:24:14.67,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He waves his hand, and right\Nhere he sets down the
+Dialogue: 0,0:24:14.67,0:24:18.95,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Taj Mahal. He takes you on the pilgrimage\Nof Shikharji, our holy mountain.
+Dialogue: 0,0:24:19.57,0:24:23.55,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He stands the Lal Mandir, the\NJain temple across from the
+Dialogue: 0,0:24:23.55,0:24:25.49,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Red Fort, right here in front of you.
+Dialogue: 0,0:24:25.53,0:24:27.85,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And we'd clap, and become his devotees.
+Dialogue: 0,0:24:28.13,0:24:29.23,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Why? Is he a magician?
+Dialogue: 0,0:24:29.75,0:24:30.75,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Is it an illusion?
+Dialogue: 0,0:24:31.89,0:24:33.53,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Is our Lord that kind of magician too?
+Dialogue: 0,0:24:34.11,0:24:36.87,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Nothing was there, and with one\Ntrick He brought a temple
+Dialogue: 0,0:24:36.87,0:24:37.62,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}and stood it up?
+Dialogue: 0,0:24:37.65,0:24:39.17,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I'd probably clap too.
+Dialogue: 0,0:24:39.35,0:24:40.45,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Think about it very carefully.
+Dialogue: 0,0:24:41.11,0:24:42.59,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Can we make the Lord into a magician?
+Dialogue: 0,0:24:42.77,0:24:43.77,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Who's a magician, anyway?
+Dialogue: 0,0:24:43.87,0:24:45.07,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Was that temple really there?
+Dialogue: 0,0:24:45.87,0:24:49.21,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If it wasn't, and he made\Nit appear, that's illusion.
+Dialogue: 0,0:24:50.37,0:24:52.87,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If it was there and he\Nonly showed it to you,
+Dialogue: 0,0:24:52.95,0:24:54.69,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}then it's no illusion at all.
+Dialogue: 0,0:24:54.85,0:24:57.95,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So showing what's\Nreally there isn't magic.
+Dialogue: 0,0:24:58.39,0:25:01.93,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's why the Jinendra Bhagwan\Ntells us, I have never made anything.
+Dialogue: 0,0:25:02.57,0:25:05.33,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}In being the Lord, there's\Nno room for making.
+Dialogue: 0,0:25:05.51,0:25:07.03,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The Lord's work is only this.
+Dialogue: 0,0:25:07.73,0:25:11.37,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Know the truth of the world,\Nand having known it, tell it.
+Dialogue: 0,0:25:11.53,0:25:13.69,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And He told it out of compassion.
+Dialogue: 0,0:25:13.93,0:25:17.57,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And even that compassion\Ncame only after He was free of
+Dialogue: 0,0:25:17.57,0:25:20.43,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}and It isn't our kind of\Ncompassion, you know.
+Dialogue: 0,0:25:20.45,0:25:23.27,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Like when we tell the teacher,\NThe poor boy was ill.
+Dialogue: 0,0:25:23.39,0:25:25.17,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Have a heart, pass him.
+Dialogue: 0,0:25:25.43,0:25:27.53,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The Lord's compassion wasn't that kind.
+Dialogue: 0,0:25:27.91,0:25:30.23,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So not the kind that bends the rules.
+Dialogue: 0,0:25:30.57,0:25:33.09,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}No. Inside Him there was this feeling.
+Dialogue: 0,0:25:33.59,0:25:35.11,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Why is this world crying?
+Dialogue: 0,0:25:35.27,0:25:36.27,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Why is it wailing?
+Dialogue: 0,0:25:36.93,0:25:38.73,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Couldn't it, too, come to see the truth?
+Dialogue: 0,0:25:39.05,0:25:40.39,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}His mind was that pure.
+Dialogue: 0,0:25:40.57,0:25:42.93,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And when the fruit of that\Npurity came to Him as
+Dialogue: 0,0:25:42.93,0:25:46.55,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}complete knowledge, His words came\Nout as teaching for the good of all.
+Dialogue: 0,0:25:46.97,0:25:48.71,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So the whole world could be helped.
+Dialogue: 0,0:25:48.89,0:25:49.95,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Our time is nearly up.
+Dialogue: 0,0:25:50.99,0:25:54.19,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Though if we stay near the\NLord a little longer, maybe
+Dialogue: 0,0:25:54.19,0:25:55.61,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He'll be a little more pleased with us.
+Dialogue: 0,0:25:55.85,0:25:57.13,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Was that a test?
+Dialogue: 0,0:25:57.41,0:25:58.34,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Hmm.
+Dialogue: 0,0:25:58.37,0:25:59.39,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}A small one.
+Dialogue: 0,0:26:00.11,0:26:02.55,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Because now you can\Nsee what the Lord is.
+Dialogue: 0,0:26:03.43,0:26:06.73,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}All this variety, everything\Nthat happens to me, none of it
+Dialogue: 0,0:26:06.73,0:26:07.68,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}is the Lord's making.
+Dialogue: 0,0:26:07.71,0:26:09.57,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}How it all works, we'll take up again.
+Dialogue: 0,0:26:09.99,0:26:11.19,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But this much is clear.
+Dialogue: 0,0:26:11.81,0:26:13.29,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Someone who manipulates results
+Dialogue: 0,0:26:14.31,0:26:15.31,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}can't be a good person.
+Dialogue: 0,0:26:15.47,0:26:17.19,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So the Lord doesn't manipulate results.
+Dialogue: 0,0:26:17.19,0:26:19.29,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Now, I haven't said the Lord doesn't exist.
+Dialogue: 0,0:26:19.55,0:26:20.77,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I've said the Lord exists.
+Dialogue: 0,0:26:21.81,0:26:24.73,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But He doesn't interfere with your\Nlife or arrange its outcomes.
+Dialogue: 0,0:26:24.95,0:26:25.99,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He's like a mirror.
+Dialogue: 0,0:26:26.15,0:26:28.67,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The mirror again. A mirror only shows.
+Dialogue: 0,0:26:28.91,0:26:29.97,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It tells you what's there.
+Dialogue: 0,0:26:30.49,0:26:33.87,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It makes nothing. And whatever\Nis reflected in it doesn't touch it.
+Dialogue: 0,0:26:33.99,0:26:35.17,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Think of the pandemic years.
+Dialogue: 0,0:26:35.61,0:26:37.19,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Shouldn't the Lord have\Nmelted a little then?
+Dialogue: 0,0:26:38.07,0:26:39.07,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Felt pity?
+Dialogue: 0,0:26:39.57,0:26:42.19,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Such an all powerful Lord,\Nand He didn't come down to
+Dialogue: 0,0:26:42.19,0:26:45.97,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}save mankind? People did\Nask that, in those years.
+Dialogue: 0,0:26:45.97,0:26:47.21,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So understand this.
+Dialogue: 0,0:26:47.99,0:26:49.99,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The Lord isn't emotionally shaken.
+Dialogue: 0,0:26:50.67,0:26:54.51,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Emotional agitation belongs to\Nthose still caught in and like us.
+Dialogue: 0,0:26:54.61,0:26:57.07,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The Lord doesn't control\Nanyone's actions or results.
+Dialogue: 0,0:26:57.75,0:27:02.33,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Whatever happens unfolds through\Nits own causes and Karam And He
+Dialogue: 0,0:27:02.33,0:27:04.93,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}knows it completely. The one\Nwho knows the whole of it,
+Dialogue: 0,0:27:04.99,0:27:08.47,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}that's the Lord. So, don't\Nlose your faith in the Lord,
+Dialogue: 0,0:27:08.55,0:27:09.57,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}thinking He's doing nothing.
+Dialogue: 0,0:27:10.07,0:27:12.87,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Who the Lord really is, we'll\Nunderstand step by step.
+Dialogue: 0,0:27:13.03,0:27:14.87,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But a mirror can't feel anything.
+Dialogue: 0,0:27:15.55,0:27:16.55,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Is that the point?
+Dialogue: 0,0:27:16.69,0:27:19.71,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's the point. If fire\Nshows up in a mirror, does
+Dialogue: 0,0:27:19.71,0:27:20.71,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}the mirror burn?
+Dialogue: 0,0:27:20.73,0:27:23.39,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}No. If a piece of ice shows up in it, does
+Dialogue: 0,0:27:23.39,0:27:24.34,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}it go cold?
+Dialogue: 0,0:27:24.37,0:27:25.12,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}No.
+Dialogue: 0,0:27:25.15,0:27:29.69,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Just like that yaani however strange\Nthe world gets, however much
+Dialogue: 0,0:27:29.69,0:27:33.53,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}joy and sorrow comes and goes,\Nnothing stirs inside the Lord.
+Dialogue: 0,0:27:33.65,0:27:35.61,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He isn't swayed by anything.
+Dialogue: 0,0:27:36.35,0:27:40.07,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Fire comes into His knowledge,\Nice comes into His knowledge, and
+Dialogue: 0,0:27:40.07,0:27:41.07,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He stays the same.
+Dialogue: 0,0:27:41.11,0:27:45.05,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And us? If I just say the\Nwords sour tamarind, half
+Dialogue: 0,0:27:45.05,0:27:47.05,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}the room will feel their teeth go sour.
+Dialogue: 0,0:27:47.77,0:27:51.91,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Hmm. The face starts to twist,\Nand the mouth fills with
+Dialogue: 0,0:27:51.91,0:27:54.01,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}that sour taste. It's happening.
+Dialogue: 0,0:27:54.01,0:27:55.97,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I can taste it.
+Dialogue: 0,0:27:55.97,0:27:56.97,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You see,
+Dialogue: 0,0:27:57.49,0:27:58.93,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}that's and at work.
+Dialogue: 0,0:27:59.81,0:28:03.03,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Someone only says a word\Nfrom outside, and we're affected.
+Dialogue: 0,0:28:03.33,0:28:07.65,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Nothing like that happens in the\Nknowledge of the Jinendra Bhagwan.
+Dialogue: 0,0:28:08.13,0:28:13.19,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Like a mirror, His knowledge reflects\Nwithout being disturbed or changing
+Dialogue: 0,0:28:13.19,0:28:16.17,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}what it knows. But one\Nthing He'll certainly do.
+Dialogue: 0,0:28:17.21,0:28:20.41,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If there's soot on your face, He'll show it.
+Dialogue: 0,0:28:21.99,0:28:23.91,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Look, there's soot on your face.
+Dialogue: 0,0:28:24.07,0:28:25.51,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So He reveals the stain.
+Dialogue: 0,0:28:26.05,0:28:27.23,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He doesn't create it.
+Dialogue: 0,0:28:27.33,0:28:28.28,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And then what do we do?
+Dialogue: 0,0:28:28.31,0:28:29.53,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We do Aarti to the mirror,
+Dialogue: 0,0:28:30.31,0:28:31.49,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}waving the lamp in worship.
+Dialogue: 0,0:28:32.23,0:28:33.67,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We offer the mirror fine food.
+Dialogue: 0,0:28:33.93,0:28:34.99,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We touch the mirror's feet.
+Dialogue: 0,0:28:36.63,0:28:37.93,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Please, take the soot off.
+Dialogue: 0,0:28:39.07,0:28:40.39,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Please, take the soot off.
+Dialogue: 0,0:28:40.49,0:28:42.31,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The mirror isn't going to do it.
+Dialogue: 0,0:28:42.57,0:28:43.91,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Will the mirror take off the soot?
+Dialogue: 0,0:28:44.13,0:28:44.90,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}No.
+Dialogue: 0,0:28:44.93,0:28:46.23,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Then how will it come off?
+Dialogue: 0,0:28:46.51,0:28:47.59,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It's the same with the Lord.
+Dialogue: 0,0:28:47.85,0:28:49.91,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Every day we do devotion, we do puja.
+Dialogue: 0,0:28:50.21,0:28:51.57,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}May our karma be destroyed.
+Dialogue: 0,0:28:51.81,0:28:53.37,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}May our karma be destroyed.
+Dialogue: 0,0:28:53.77,0:28:56.23,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Will devotion to the Lord\Ndestroy our karma?
+Dialogue: 0,0:28:56.67,0:28:58.25,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And if it does, how?
+Dialogue: 0,0:28:58.41,0:29:00.93,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Will the Lord do it, or will I do it myself?
+Dialogue: 0,0:29:01.45,0:29:04.71,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I have a feeling the answer\Nis going to be me.
+Dialogue: 0,0:29:04.87,0:29:05.99,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Hold on to that question.
+Dialogue: 0,0:29:06.47,0:29:10.17,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Because whatever soot there is\Nin my life, I put it there myself.
+Dialogue: 0,0:29:10.53,0:29:11.97,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}In Hindi we say mo kala karna.
+Dialogue: 0,0:29:12.71,0:29:13.93,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}To blacken your own face.
+Dialogue: 0,0:29:14.37,0:29:15.77,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It means to disgrace yourself.
+Dialogue: 0,0:29:16.01,0:29:17.75,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I blacken my own face,\Nand then I say the Lord
+Dialogue: 0,0:29:17.75,0:29:22.35,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}did it. And those who\Nthink, My face is clean, I've
+Dialogue: 0,0:29:22.35,0:29:23.35,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}done nothing wrong,
+Dialogue: 0,0:29:24.05,0:29:25.51,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}shouldn't feel too proud.
+Dialogue: 0,0:29:26.45,0:29:30.15,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If they're doing dark deeds\Nnow, it won't take long for
+Dialogue: 0,0:29:30.15,0:29:30.98,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}the soot to show.
+Dialogue: 0,0:29:31.01,0:29:33.17,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So nobody gets to feel smug.
+Dialogue: 0,0:29:33.25,0:29:34.83,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I see monkeys every day.
+Dialogue: 0,0:29:35.29,0:29:36.33,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Some have black faces.
+Dialogue: 0,0:29:36.57,0:29:37.57,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Some have red ones.
+Dialogue: 0,0:29:37.73,0:29:40.91,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Did the Lord dislike the black\Nfaced ones and smear soot
+Dialogue: 0,0:29:40.91,0:29:43.61,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}on them? And the red\Nfaced ones, what did He do
+Dialogue: 0,0:29:43.61,0:29:45.47,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}with those? The Lord isn't like that.
+Dialogue: 0,0:29:45.79,0:29:49.19,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Why soot gets into your\Nlife, how it gets on, how
+Dialogue: 0,0:29:49.19,0:29:51.73,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}it comes off, the one who\Nshows you all of that
+Dialogue: 0,0:29:51.73,0:29:54.77,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}is the mirror. But the mirror\Ndoesn't put it on, and
+Dialogue: 0,0:29:54.77,0:29:55.77,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}it doesn't take it off.
+Dialogue: 0,0:29:56.39,0:29:59.23,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's what the Jinendra\NBhagawan is like.
+Dialogue: 0,0:29:59.77,0:30:01.71,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's how we should\Nunderstand the Lord.
+Dialogue: 0,0:30:01.85,0:30:04.35,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Then what were all those rituals for?
+Dialogue: 0,0:30:04.67,0:30:05.67,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's the question.
+Dialogue: 0,0:30:06.11,0:30:09.67,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}All the puja and worship and\Ndevotion we've been doing, what
+Dialogue: 0,0:30:09.67,0:30:11.45,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}principles were hiding behind it?
+Dialogue: 0,0:30:11.65,0:30:15.11,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Karnanayoga tells us. How\Nthe whole of life and the world
+Dialogue: 0,0:30:15.11,0:30:16.77,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}runs, how it's carried along.
+Dialogue: 0,0:30:17.13,0:30:21.61,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Remember, um, I said I'd tell your\Nfuture, like reading a horoscope.
+Dialogue: 0,0:30:21.61,0:30:24.41,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So why isn't your work getting done?
+Dialogue: 0,0:30:24.41,0:30:26.25,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Why do things keep getting stuck?
+Dialogue: 0,0:30:26.25,0:30:27.71,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Did the Lord do it?
+Dialogue: 0,0:30:28.03,0:30:31.91,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Then who did? I've told you,\Nthere's no one sitting above
+Dialogue: 0,0:30:31.91,0:30:33.31,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}us and rigging the result.
+Dialogue: 0,0:30:33.65,0:30:37.27,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The cause is right here, in the\Nkarmas we ourselves perform.
+Dialogue: 0,0:30:37.73,0:30:39.73,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So there's no need to blame the Lord.
+Dialogue: 0,0:30:39.95,0:30:42.13,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But you're not saying the Lord isn't there.
+Dialogue: 0,0:30:42.35,0:30:43.95,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}No. The Lord exists.
+Dialogue: 0,0:30:44.23,0:30:45.39,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Be sure of that.
+Dialogue: 0,0:30:45.53,0:30:47.55,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And what the Lord\Ndoes, I'll show you truly.
+Dialogue: 0,0:30:47.55,0:30:49.73,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Why your life is the way\Nit is, why the world
+Dialogue: 0,0:30:49.73,0:30:51.83,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}is the way it is, since\Nwhen, and how it runs.
+Dialogue: 0,0:30:51.83,0:30:54.57,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If anyone told us that, it was the Lord.
+Dialogue: 0,0:30:54.57,0:30:56.23,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's why I have faith in Him.
+Dialogue: 0,0:30:56.49,0:31:00.95,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So faith rests on His truthful\Nknowledge, not on receiving favours.
+Dialogue: 0,0:31:01.07,0:31:02.69,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I have faith in the Lord's truth.
+Dialogue: 0,0:31:02.89,0:31:06.47,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He told the true thing\Nexactly as it is, and mixed
+Dialogue: 0,0:31:06.47,0:31:08.85,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}nothing into it. That's\Nthe Jinendra Bhagwan.
+Dialogue: 0,0:31:09.63,0:31:13.01,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's what the Arhanta Bhagwan\Nare like, the ones who won
+Dialogue: 0,0:31:13.01,0:31:14.23,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}over every inner enemy.
+Dialogue: 0,0:31:15.11,0:31:18.95,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}They told everything just as\Nit was, and made up nothing
+Dialogue: 0,0:31:18.95,0:31:22.11,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}of their own. So the Lord\Nisn't the one writing the story.
+Dialogue: 0,0:31:22.39,0:31:25.15,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He's the one who tells it exactly as it is.
+Dialogue: 0,0:31:25.45,0:31:26.45,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Yes.
+Dialogue: 0,0:31:26.53,0:31:27.71,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Is it making sense?
+Dialogue: 0,0:31:28.41,0:31:31.65,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Then tell me, who wrote the\Nhoroscope of your present?
+Dialogue: 0,0:31:32.13,0:31:33.63,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The planets and the stars?
+Dialogue: 0,0:31:34.09,0:31:36.43,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Or maybe some holy man\Nis sitting there as the PA,
+Dialogue: 0,0:31:36.59,0:31:39.11,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}carrying your bribe up to the\Nplanets and stars to keep
+Dialogue: 0,0:31:39.11,0:31:42.11,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}them happy. Because, I mean, we\Nbelieve in the planets, don't we?
+Dialogue: 0,0:31:42.83,0:31:45.73,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Horoscopes are drawn from the\Nplanets, and we go to show them.
+Dialogue: 0,0:31:45.85,0:31:48.59,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Tell us, will our son pass or not?
+Dialogue: 0,0:31:49.11,0:31:50.45,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Why is he always ill?
+Dialogue: 0,0:31:50.63,0:31:53.37,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And then we tell the learned\Nman, Please carry our request
+Dialogue: 0,0:31:53.37,0:31:55.43,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}to that planet. You get along well with it.
+Dialogue: 0,0:31:55.71,0:31:56.87,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Here's your Dakshina, your fee.
+Dialogue: 0,0:31:57.09,0:31:59.23,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Just seat that planet nicely in our chart.
+Dialogue: 0,0:31:59.41,0:32:04.03,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So the learned man becomes a\Nmiddleman between us and the planets.
+Dialogue: 0,0:32:04.53,0:32:06.97,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But why have your planets\Ngone bad in the first place?
+Dialogue: 0,0:32:07.35,0:32:09.55,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And do you have the\Npower to fix a planet?
+Dialogue: 0,0:32:09.81,0:32:11.39,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I don't think I do.
+Dialogue: 0,0:32:11.57,0:32:14.13,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That, right there, is the theory of Karam.
+Dialogue: 0,0:32:14.57,0:32:18.87,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The subtlest principle of the\NJinshasana, the Jain teaching.
+Dialogue: 0,0:32:18.87,0:32:22.09,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And its answer is what you'll find here.
+Dialogue: 0,0:32:22.25,0:32:24.13,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So, did it make sense?
+Dialogue: 0,0:32:25.19,0:32:27.39,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Then from now on, stop blaming.
+Dialogue: 0,0:32:27.65,0:32:30.81,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}A headache comes, and we say,\NWho knows what the Lord wants.
+Dialogue: 0,0:32:30.93,0:32:32.43,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He always does this to us.
+Dialogue: 0,0:32:32.59,0:32:34.45,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He doesn't impose these results on you.
+Dialogue: 0,0:32:34.97,0:32:37.37,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Why turn the Lord into\Nsomeone full of and
+Dialogue: 0,0:32:38.29,0:32:40.75,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The Lord isn't the one\Nassigning those results.
+Dialogue: 0,0:32:40.95,0:32:44.57,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The doer, the deed, who\Nreally does it, how the world
+Dialogue: 0,0:32:44.57,0:32:47.99,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}is carried along, all of that we'll\Nunderstand again and again,
+Dialogue: 0,0:32:47.99,0:32:51.47,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}step by step. Let me say it back.
+Dialogue: 0,0:32:51.47,0:32:56.71,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I do the work, and then I\Nwrite the Lord's name on it.
+Dialogue: 0,0:32:57.47,0:33:00.47,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Good or bad, it goes out in His name.
+Dialogue: 0,0:33:00.91,0:33:04.69,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's forgery, and the\NLord himself forbids it.
+Dialogue: 0,0:33:04.79,0:33:08.15,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If the Lord handed out results\Nlike a teacher with favourites,
+Dialogue: 0,0:33:08.23,0:33:09.63,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He'd be running a scam.
+Dialogue: 0,0:33:10.67,0:33:14.69,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And if He were the doer, all\Npowerful, all knowing and
+Dialogue: 0,0:33:14.69,0:33:18.47,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}full of compassion, the sorrow\Nin the world would make no sense.
+Dialogue: 0,0:33:18.69,0:33:21.31,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So the Lord doesn't make\Nthe world, and He doesn't
+Dialogue: 0,0:33:21.31,0:33:22.69,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}run it. He's a mirror.
+Dialogue: 0,0:33:23.17,0:33:25.27,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He shows me the soot on my face.
+Dialogue: 0,0:33:25.49,0:33:27.63,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But I'm the one who put it there.
+Dialogue: 0,0:33:27.81,0:33:32.19,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's it exactly. And how\Nthe soot really comes off, we'll
+Dialogue: 0,0:33:32.19,0:33:33.97,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}see next time. Thank you, Muniraj.
+Dialogue: 0,0:33:34.19,0:33:37.01,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I understand why the mirror matters now.
+Dialogue: 0,0:33:37.33,0:33:39.13,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Bhagwan Mahavir Swami ki Jai.
+Dialogue: 0,0:33:40.03,0:33:43.55,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Acharya Sri Vishuddha\NSagarji Maharaj ki Jai.
+Dialogue: 0,0:33:43.77,0:33:47.81,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Let's continue the conversation in\Nepisode 5 of Inner Science, where
+Dialogue: 0,0:33:47.81,0:33:51.65,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}we ask who the real doer\Nis, how karma shapes each
+Dialogue: 0,0:33:51.65,0:33:54.51,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}result, and what actually\Nwipes the soot away.
+Dialogue: 0,0:33:54.95,0:33:58.83,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If the Lord doesn't run my\Nlife, and the planets don't
+Dialogue: 0,0:33:58.83,0:34:00.85,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}either, then who is the doer?
+Dialogue: 0,0:34:00.91,0:34:02.85,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}How is the world carried along?
+Dialogue: 0,0:34:03.25,0:34:06.39,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And if no amount of worship\Nmakes the mirror wipe the
+Dialogue: 0,0:34:06.39,0:34:08.19,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}soot away, then what does?

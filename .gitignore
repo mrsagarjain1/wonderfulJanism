@@ -5,6 +5,11 @@
 *.flac
 *.ogg
 *.mp4
+*.mkv
+
+# Slide decks and generated images (exported slides, video assets, base frames) stay on the local disk
+*.pptx
+*.png
 
 # Old logs, test clips, retakes and one-off scripts
 5-archive/
