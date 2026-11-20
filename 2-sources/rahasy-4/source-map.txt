@@ -1,0 +1,40 @@
+SOURCE MAP: rahasy-4
+The talk: "भविष्य फल एवं उपाय भाग - 04: मुझे आखिर इस संसार में किसने भेजा" (Future results and remedies, part 4: who finally sent me
+into this world?), by Muni Shri Samatva Sagar Ji, 43 min 33 s (audio\rahasy-4-original.mp3, copied from the exact Downloads path the user gave
+on 20 Nov 2026). Part 3 is not in the project; the user deliberately chose Part 4 for episode 5.
+Use transcript\rahasy-4-full-timed.txt ([m:ss] at the start of each line) or rahasy-4-full.srt. They were made in pieces of about 10 s by
+4-tools\ingest\transcribe_pieces.py (12 min of GPU); transcript\rahasy-4-check.txt lists the uncertain pieces.
+No sound in the file: 0:00-0:08 and 24:25-24:34. The second gap separates the question "who made a human human, a bird a bird?" from the
+Muni's return to the scriptural language; no words were invented for it.
+
+The whole relevant talk is ONE episode: 3-episodes\ep05-who-sent-me-into-this-world. It has two hosts, Lina and Harry. Muniraj names neither.
+The numbers in brackets are the section numbers in that episode's notes.txt.
+
+  0:00-2:48    Silence, opening chant and invocation ................................ not used (the user's standing choice; ASR garbled)
+  2:48-5:56    The questions; blame or petition God; astrology; not a puppet ........ ep05 (2-3)
+  5:56-10:24   God beyond attachment and aversion; compassion; not a part of God .... ep05 (4-6)
+ 10:24-12:53   The Lord's help is knowing and telling; father/business; independence;
+               five wrongs not caused by God ........................................ ep05 (7-9)
+ 12:53-15:24   Responsibility; independence; the Lord's knowledge does not cause
+               the soul's changes; God and His knowledge are not separate ........... ep05 (10-11)
+ 15:26-18:49   Liberation and bondage; free citizens; standing, sitting, smiling,
+               crying and sit-ups under another's command ........................... ep05 (12-14)
+ 18:56-21:50   The wedding garland; bowing; who brought someone to the temple or into
+               human birth; the unseen binding power; repeated birth and death ....... ep05 (15-17)
+ 21:50-24:19   Poor/rich birth; four गति; your own horoscope; the home with no return . ep05 (18-20)
+ 24:19-24:34   No sound in the file .................................................. lost
+ 24:34-26:21   Scriptural language; तत्त्वार्थ सूत्र; why the Muni explains it simply . ep05 (21)
+ 26:23-27:48   Who made the bird/world; sun as a thrown ball, moon on a rope; the
+               soul's own action and an unseen factor ............................... ep05 (22)
+ 27:48-29:51   God would suffer if He controlled the world; mother and fighting
+               children; wars; no wish; God knows and tells ......................... ep05 (23)
+ 30:02-31:47   Time is up; संसार चक्र has no first or last point; how old is the soul . ep05 (24)
+ 31:55-35:31   Sugar, sugarcane, soil/water/light; no factory without raw material;
+               clothing and cotton; six eternal substances ......................... ep05 (25-27)
+ 35:39-38:47   One conscious and five non-conscious; परमाणु; H2O; nothing created or
+               destroyed; the number of souls ....................................... ep05 (28-30)
+ 38:47-40:06   Four गति; nobody sent the soul; independence of all six substances .... ep05 (31-32)
+ 40:06-41:31   Where are we: मध्यलोक, जम्बूद्वीप, भरत क्षेत्र, India, Madhya Pradesh,
+               Sagar, the temple, the body .......................................... ep05 (33)
+ 41:31-43:31   "To be continued"; web series; the thin तत्त्वार्थ सूत्र; horoscope,
+               future and freedom; sign-off ......................................... ep05 (34-36)

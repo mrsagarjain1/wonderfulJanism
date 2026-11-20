@@ -4,7 +4,7 @@
 Usage:  py -3.12 check_script.py <episode>      (e.g. ep01, or a folder path)
 Levels: FAIL = fix before rendering, WARN = look at it, NOTE = information only.
 A copy of the report goes to 4-tools/_logs/check_script.log
-The host label is read from the script (the first speaker who is not Muniraj): Harry in ep01 and ep02, Lina in ep03 and ep04.
+The approved host labels (Harry and Lina) are read from the script, so one-host and two-host episodes both work.
 """
 import re
 import sys
@@ -18,20 +18,23 @@ GY = "ज्ञानी"
 GUEST = "Muniraj"
 ep = find_episode(sys.argv[1] if len(sys.argv) > 1 else None)
 text = read_script(ep)
-# the host is the other speaker: the first label that is not the guest (Harry in ep01 and ep02, Lina in ep03 and ep04)
-HOST = next((m.group(1) for m in map(LABEL.match, text.splitlines()) if m and m.group(1) != GUEST), "Harry")
-BASE = {
-    HOST: ["natural conversational tone", "natural pace", "understated"],
-    GUEST: ["melodious", "soulful", "expressive voice", "natural pace"],
-}
-MAX_MOODS = {HOST: 2, GUEST: 3}
+# Recognize the approved hosts in first-seen order; any other label remains an error rather than silently becoming a host.
+KNOWN_HOSTS = {"Harry", "Lina"}
+script_labels = [m.group(1) for m in map(LABEL.match, text.splitlines()) if m]
+HOSTS = list(dict.fromkeys(label for label in script_labels if label in KNOWN_HOSTS)) or ["Harry"]
+SPEAKERS = set(HOSTS) | {GUEST}
+BASE = {GUEST: ["melodious", "soulful", "expressive voice", "natural pace"]}
+MAX_MOODS = {GUEST: 3}
 STRONG = {
-    HOST: {"excited", "amazed", "stunned", "moved", "sighing", "soft", "awed", "mischievous", "laughing",
-           "gasping", "delighted", "thrilled", "shocked", "dramatic", "shouting", "whispering"},
     GUEST: {"laughing", "delighted", "sarcastic", "mocking", "angry", "annoyed", "shouting", "excited"},
 }
+for host in HOSTS:
+    BASE[host] = ["natural conversational tone", "natural pace", "understated"]
+    MAX_MOODS[host] = 2
+    STRONG[host] = {"excited", "amazed", "stunned", "moved", "sighing", "soft", "awed", "mischievous", "laughing",
+                    "gasping", "delighted", "thrilled", "shocked", "dramatic", "shouting", "whispering"}
 BANNED = [
-    (r"\bchild\b", "the word 'child' (say Harry or ज्ञानी)"),
+    (r"\bchild\b", "the word 'child' (use a permitted address such as ज्ञानी)"),
     (r"\btoday\b", "'today' (scripts must work on any day)"),
     (r"\bha[ -]?ha\b", "a loud 'Ha ha' laugh (use a soft 'Heh.')"),
     (r"\bhee", "a 'Hee' laugh"),
@@ -77,7 +80,7 @@ for n, l in nonempty:
     m = LABEL.match(l)
     if not m:
         fail(n, "line is not 'Name: text'", l)
-    elif m.group(1) not in (HOST, GUEST):
+    elif m.group(1) not in SPEAKERS:
         fail(n, f"unknown speaker '{m.group(1)}'", l)
     else:
         speech.append((n, m.group(1), l))
@@ -120,8 +123,8 @@ for n, lab, l in speech:
     body = spoken(l)
     if "(" in body or ")" in body:
         warn(n, "parentheses inside the spoken text", l)
-    if lab == HOST and "!" in body:
-        warn(n, f"exclamation mark in a {HOST} line (the host stays understated)", l)
+    if lab in HOSTS and "!" in body:
+        warn(n, f"exclamation mark in a {lab} line (the host stays understated)", l)
     if len(l) >= 800:
         fail(n, f"line is {len(l)} characters (limit 800)", l)
     for pat, what in BANNED:
@@ -139,10 +142,11 @@ for n, lab, l in speech:
             after = body[j:].strip()
             if not (prev == " " and nxt == " " and after and after[0].isalpha()):
                 fail(n, "ज्ञानी must sit inside the sentence: a word after it, no punctuation next to it", l)
-        for mm in re.finditer(r"\b" + re.escape(HOST) + r"\b", body):
-            i, j = mm.start(), mm.end()
-            if "," in body[max(0, i - 2):i] or body[j:j + 1] == ",":
-                fail(n, f"comma next to '{HOST}' (the name must flow without a break)", l)
+        for host in HOSTS:
+            for mm in re.finditer(r"\b" + re.escape(host) + r"\b", body):
+                i, j = mm.start(), mm.end()
+                if "," in body[max(0, i - 2):i] or body[j:j + 1] == ",":
+                    fail(n, f"comma next to '{host}' (the name must flow without a break)", l)
 
 for n, l in no_dir:
     info.append(f"line {n} has no direction (fine only when deliberate): {l[:60]}")
@@ -168,9 +172,12 @@ for k, (n, lab, length) in enumerate(runs):
 def words_of(lab):
     return [len(spoken(l).split()) for _, lb, l in speech if lb == lab]
 
-wh, wg = words_of(HOST), words_of(GUEST)
-if wh:
-    info.append(f"{HOST}: {len(wh)} lines | {sum(wh)} words | avg {sum(wh) / len(wh):.1f} | longest {max(wh)}")
+host_words = {host: words_of(host) for host in HOSTS}
+wh = [w for words in host_words.values() for w in words]
+wg = words_of(GUEST)
+for host, words in host_words.items():
+    if words:
+        info.append(f"{host}: {len(words)} lines | {sum(words)} words | avg {sum(words) / len(words):.1f} | longest {max(words)}")
 if wg:
     avg_g = sum(wg) / len(wg)
     info.append(f"{GUEST}: {len(wg)} lines | {sum(wg)} words | avg {avg_g:.1f} | longest {max(wg)}")
@@ -180,8 +187,8 @@ if wg:
         w = len(spoken(l).split())
         if lb == GUEST and w > 48:
             warn(n, f"{w} words in one {GUEST} line (target at most about 47): split it", l)
-        if lb == HOST and w > 45:
-            warn(n, f"{w} words in one {HOST} line (his lines stay short): split it", l)
+        if lb in HOSTS and w > 45:
+            warn(n, f"{w} words in one {lb} line (host lines stay short): split it", l)
     g_text = [spoken(l) for _, lb, l in speech if lb == GUEST]
     filler_lines = sum(1 for t in g_text if FILLER.search(t))
     ratio = filler_lines / len(g_text)
@@ -196,8 +203,13 @@ if wg:
         warn(0, f"{formal} formal forms against {contr} contractions: the speech will sound stiff")
 
 g_count = sum(l.count(GY) for _, lb, l in speech if lb == GUEST)
-h_count = sum(len(re.findall(r"\b" + re.escape(HOST) + r"\b", spoken(l))) for _, lb, l in speech if lb == GUEST)
-info.append(f"{GUEST} addresses the host: {HOST} {h_count} times, {GY} {g_count} times")
+host_counts = {
+    host: sum(len(re.findall(r"\b" + re.escape(host) + r"\b", spoken(l)))
+              for _, lb, l in speech if lb == GUEST)
+    for host in HOSTS
+}
+addresses = ", ".join(f"{host} {count} times" for host, count in host_counts.items())
+info.append(f"{GUEST} addresses the hosts: {addresses}, {GY} {g_count} times")
 
 total_words = sum(wh) + sum(wg)
 pauses = sum(float(x) for x in re.findall(r"\[pause\s*([0-9.]+)s", text))

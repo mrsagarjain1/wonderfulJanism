@@ -1,0 +1,122 @@
+=== DO NOT IMPORT — reference / sources only ===
+Notes for episode 5, "Who Sent Me Into This World?": the whole relevant part of rahasy-4 in the talk's own order. For auditing.
+Do not feed this file to VoiceStudio.
+Rules: 1-guide\style-guide.txt. People and facts: 1-guide\people-and-facts.txt. Source map: 2-sources\rahasy-4\source-map.txt.
+Source: 2-sources\rahasy-4\transcript\rahasy-4-full-timed.txt (timecodes are [m:ss]). The talk is Part 4 of "Future results and remedies";
+Part 3 is not in the project, and the user deliberately chose Part 4 for episode 5. The transcript is Whisper's Hindi, with many spelling errors.
+Hosts: Lina and Harry. Lina carries continuity and reflective questions; Harry asks the beginner and practical questions. They rarely speak to one
+another. Muniraj never says either host's name or singles either one out. The title comes from the Hindi recording's title and the talk itself.
+
+FILES
+- script.txt .......... the script (4,195 words, about 27.1 minutes by the measured 2.58 words-per-second rate). There is no duration target.
+                        It covers every usable section of the talk; no outside material was added to make it longer.
+- audio\ .............. empty until the user renders it in VoiceStudio.
+
+WHERE EACH SECTION COMES FROM (script order = talk order)
+ 1. Welcome; Lina introduces Harry; episode 4's mirror; the title question ....... the hosts' words. Episode 4's tease asked who the real
+                                                                                   doer is and what removes the soot; this talk first asks
+                                                                                   who sent the soul into the world.
+ 2. The questions that disturb the mind: future, present, happiness, sorrow;
+    blame God or go to Him for happiness .......................................... 2:48-4:04
+ 3. Horoscope, planets, "who made me?"; astrologers; why work fails; the Lord
+    does not operate the world; no puppet strings ................................. 4:04-5:56
+ 4. God beyond राग and द्वेष; equality; the mother and four children;
+    all-knowing, infinitely powerful and compassionate but not controlling ........ 5:56-9:11
+ 5. Not a part of God: otherwise anger, pride, deceit, greed, hatred and jealousy
+    become God's faults ........................................................... 9:11-9:55
+ 6. A relationship of faith, not finger/body; complete power and knowledge,
+    compassion without attachment ................................................. 9:55-10:35
+ 7. परम उपकार: the Lord knows reality and tells why life is this way; father and
+    son learning business; schools; how परमात्मा is attained ...................... 10:35-11:44
+ 8. Independence of every substance; no puppet; अरिहंत/केवली not my doer .......... 11:44-12:22
+ 9. A God who makes me commit the five wrongs is unacceptable; who is responsible  12:22-13:15
+10. Free citizens; dependence is painful; not bound even by the Lord's knowledge .. 13:15-14:29
+11. केवलज्ञान does not cause my परिणमन; otherwise independence is destroyed;
+    the Lord and His knowledge are not two; He has no wish favouring devotees ..... 14:29-15:24
+12. Freedom, liberation and first accepting bondage ............................... 15:26-16:18
+13. A listener stands, sits, raises a hand; is told to smile, cry and do sit-ups;
+    commands become painful ....................................................... 16:18-18:49 (listener names removed)
+14. Independence against bondage: an independent soul remains bound by its own
+    कर्म (the bridge explains the talk's contrast) ................................ 15:26-18:49
+15. People bring home their own bondage, put a garland on someone else and bind
+    themselves; bowing to one another against bowing before God ................... 18:56-20:00
+16. Who sent someone to the temple; Hyderabad to Sagar; who sent someone into this
+    human पर्याय ................................................................... 20:00-21:12
+17. The unseen binding power that causes repeated birth and death ................. 21:12-21:50 (ASR uncertain at 21:14; see below)
+18. Poor family, wealthy family, difficult home; who is responsible; people came
+    themselves ..................................................................... 21:50-22:42
+19. The four गति; this human home not chosen by God; "you made your horoscope" .... 22:42-23:09
+20. Where to go back; a home with no return; the pure soul as परमात्मा; who made a
+    human or bird .................................................................. 23:09-24:19
+    [24:19-24:34 has no sound in the file]
+21. The आगम's language; limited understanding; people have read the तत्त्वार्थ
+    सूत्र repeatedly; the Muni puts its mysteries into ordinary language .......... 24:34-26:21
+22. Who made the bird and world; sun thrown like a ball; Earth circles the sun;
+    moon spun on a rope; own action plus an unseen factor .......................... 26:23-27:48
+23. God would suffer if He controlled: a mother tells fighting children to stop;
+    wars; if He wished and wars continued, no one would suffer more; no such wish;
+    the परमात्मा tells us He does not control ...................................... 27:48-29:51
+24. Time already over; who sent me; where the world came from; no substance made
+    from nothing; संसार चक्र with no first or last point; age of body versus soul .. 30:02-31:47
+25. Sugar's date and the factory; sugar from sugarcane; no factory where no raw
+    material goes in and sugar comes out ........................................... 31:55-33:28
+26. Sugarcane transforms soil, water and light; if the world was made, what raw
+    material? ...................................................................... 33:28-34:18
+27. Six eternal raw materials; cloth and cotton; new form, not new substance ....... 34:18-35:31
+28. One conscious kind and five non-conscious kinds ............................... 35:39-36:01 (the standard names and one-line meanings
+                                                                                   are supplied; see "explanations")
+29. Scientific atom and Jain परमाणु; H2O, remove one hydrogen and get zero ........ 36:01-37:54
+30. No परमाणु made or destroyed; explosion disperses; no new soul; the number of
+    souls remains .................................................................. 37:54-38:57
+31. The four गति and "who sent?"; God not a puppeteer ............................. 38:57-39:46
+32. Independence of जीव and every पुद्गल परमाणु; the other four substances ....... 39:46-40:06
+33. Where are we: मध्यलोक, जम्बूद्वीप, भरत क्षेत्र, India, Madhya Pradesh, Sagar,
+    the temple courtyard, the body; is the mind here? .............................. 40:06-41:31
+34. "To be continued"; the web-series comparison ................................. 41:31-42:06
+35. One thin तत्त्वार्थ सूत्र; all the mysteries, questions, horoscope, future,
+    next गति; this is my own story ................................................. 42:06-43:15
+36. Freedom and the state like परमात्मा; sign-off; episode 6 tease ................ 43:15-43:31 and the hosts' summary. The tease follows
+                                                                                   the talk's promised unseen process and six substances.
+
+LEFT OUT ON PURPOSE
+- 0:00-2:48: 8 seconds with no sound, then the opening chant and invocation (the user's standing choice; ASR is garbled).
+- 24:19-24:34: 14-second gap between transcript blocks, including 8 seconds of digital silence. No words were invented.
+- 2:32-2:48: two garbled fragments after the invocation.
+- Listener names: संजीव (16:18, 17:26, 18:27) and the listener from Hyderabad (the place remains, the person's name does not).
+- Every day-specific "today", "the last three days" and "tomorrow". The logical recaps remain.
+- 10:13-10:24: Whisper repeats "परमात्मा करुणामान है" several times with a compression ratio of 5.18. The idea appears once.
+
+STANDARD EXPLANATIONS ADDED FOR EASY ENGLISH
+These explain terms the talk names; they do not add a new teaching.
+- The five wrongs at 12:41: violence, falsehood, stealing, uncontrolled desire and possession.
+- Four गति: hellish, तिर्यंच (animal, plant and other non-human forms), human and देव.
+- Six eternal द्रव्य: जीव; पुद्गल; धर्म द्रव्य (medium of movement, not virtue); अधर्म द्रव्य (medium of rest, not sin); आकाश; काल.
+- A scientific atom and Jain परमाणु are not the same; the latter is the indivisible unit meant by the talk.
+- अरिहंत/केवली is rendered as an omniscient embodied Lord; they are not presented as separate categories.
+
+THINGS TO CHECK BY EAR
+- 11:00 "परमवकार": read as परम उपकार, the highest help.
+- 13:15 "स्वतंत सत्र": read as स्वतंत्र सत्ता, independent existence.
+- 16:36-16:47: the difference between स्वतंत्र and स्वाधीन is garbled; the script states the clear argument, an independent soul may still be
+  bound by its own कर्म.
+- 21:12-21:41: the "unseen power" line has high no-speech probability at 21:14, but the following words clearly say it repeatedly gives birth
+  and death. The script calls it a binding power and does not give it a new technical name.
+- 24:34-24:44: high no-speech probability; read as "speaking in scriptural/आगम language".
+- 26:35-26:43: the audience corrects the Muni's playful sun example: the Earth circles the sun.
+- 27:33-27:48: "स्वयं के द्वारा भी है और कोई अदृष्ट भी है": the script says the soul's own action and an unseen factor, to be explained later.
+- 35:10-35:31: "six things" are eternal and only change; the list becomes clear at 35:39 and 39:56.
+- 40:06: Whisper writes धर्म twice; read as the standard four remaining substances, धर्म, अधर्म, आकाश, काल.
+- 40:46-41:06: a Sanskrit location formula is garbled; the clear locations मध्यलोक, जम्बूद्वीप, भरत क्षेत्र, Madhya Pradesh, Sagar and the body
+  are kept. आर्यखण्ड and the temple name are left out rather than guessed.
+
+LAUGHS
+Five written sounds, all "Hmm.": the commanded sit-ups, the empty sugar factory, the chemistry zero, the question "Where am I?", and one
+playful correction about not being omniscient. Everywhere else Muniraj's smile is in the direction only.
+
+VERSION LOG
+ 20 Nov 2026  source copied to 2-sources\rahasy-4 and transcribed in 701 seconds (3.7x real time), 408 blocks and 27,272 characters.
+              First draft written in four parts (4-tools\_logs\ep05_part1-4.txt) with Lina and Harry as co-hosts.
+ round 2      54 edits: Sagar to सागर, two terms corrected, spoken fillers spread across Muniraj's lines (4% to 42%), no new laughs.
+ round 3      six dense Muniraj turns split; average fell from 25.9 to 24.8 words per turn.
+ round 4      relationship with the Lord stated without an uncertain Sanskrit label; अरिहंत/केवली no longer sound like separate categories;
+              परम उपकार restored; two flowing uses of ज्ञानी added. Final check: 0 FAIL, 0 WARN. Not rendered.

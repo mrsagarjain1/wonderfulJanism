@@ -5,17 +5,17 @@ Every new script must read and sound like it. 4-tools\script\check_script.py tes
 1. FILE LAYOUT
 - Plain .txt, UTF-8. First line "# Title", then a blank line, then one speaker turn per line:
       Name: (direction) spoken text
-- Two speakers only. Labels: Harry (host) and Muniraj (the guest, voiced in the first person).
-  The labels must match the voice names in VoiceStudio. If a label is ever renamed, change it everywhere.
+- Speaker labels must match the voice names in VoiceStudio. Episodes may use one host or two: Harry, Lina, or both; Muniraj is always
+  the guest, voiced in the first person. If a label is renamed, change it throughout that episode.
 - "[pause 0.4s]" goes at the very end of a line, once. No other bracket tags: VoxCPM2 reads them aloud.
 - Every line starts with a (direction). Deliberate exception in the demo: Harry's line "ज्ञानी? Wise one? ..." has none.
 - No brackets or parentheses inside the spoken text. Lines stay under 800 characters.
 - Sources, timecodes and decisions go in notes.txt (DO NOT IMPORT), never in script.txt.
 
 2. DIRECTIONS (the mood of each line; VoiceStudio's Style box drops free text, so the mood lives in the script)
-- Harry:    (natural conversational tone, natural pace, understated, <mood>, <mood>)
+- Harry or Lina:  (natural conversational tone, natural pace, understated, <mood>, <mood>)
             At most two mild moods: curious, thoughtful, interested, amused, light, warm, sincere, rueful.
-            No exclamation marks in his lines.
+            No exclamation marks in their lines.
             Never: relaxed, excited, amazed, stunned, moved, sighing, soft, awed, mischievous, laughing, gasping.
 - Muniraj:  (melodious, soulful, expressive voice, natural pace, <mood>)
             Up to three moods, all inside a monk's calm: warm, gentle, tender, grave, humble, smiling, pleased, amused, quiet.
@@ -26,28 +26,31 @@ Every new script must read and sound like it. 4-tools\script\check_script.py tes
 3. VOICE
 - Muniraj must sound like a person talking, never like dictation:
   contractions (it's, don't, you're), short chatty beats (about 20 words, never above about 47),
-  questions to Harry, and small spoken fillers (um, uh, hmm, you know, I mean, you see, well, ah) on about a third of his lines.
+  questions to the host or listeners, and small spoken fillers (um, uh, hmm, you know, I mean, you see, well, ah) on about a third of his lines.
   No fillers on one-line punchlines, verses, mantras, the grave passages, or the goodbye.
-- Laughs are plain text: a soft "Heh." or "Heh heh." Never "Ha ha!" (too loud).
+- Laughs are plain text. In Lina episodes, most smiles stay in the direction and only a few audible beats use "Hmm." Episodes 1 and 2
+  retain their accepted soft "Heh." / "Heh heh.". Never "Ha ha!" (too loud) and never "hehe" (it sounded awful on Muniraj in VoxCPM2).
 - No anger and no sarcasm from Muniraj. No opening bow line.
-- Harry knows nothing about Jainism and says so. He jokes only about himself, never about the teaching or the Muni.
-  He reacts in short lines ("Okay.", "Ouch.", "That one lands."). He never explains doctrine: Muniraj does, and corrects his guesses.
-- Never "child". Muniraj calls the host Harry or ज्ञानी, with no comma on either side. ज्ञानी always sits inside its
-  sentence with words after it ("the right ज्ञानी for the job"); it never ends a sentence. Use both names, mixed.
+- The host or hosts know almost nothing about Jainism. They are curious and lightly playful about their own ignorance, never about the
+  teaching or the Muni. They react in short lines and never explain doctrine: Muniraj does, and corrects their guesses. With two hosts,
+  Lina carries continuity and reflection while Harry asks beginner and practical questions; keep host-to-host banter brief.
+- Never "child". In Lina episodes, Muniraj names neither host and uses generic language (people, we, anyone) or ज्ञानी. In older
+  Harry-only scripts he may say Harry or ज्ञानी. No comma touches Harry or ज्ञानी. ज्ञानी always sits inside its sentence with words after it,
+  for example "the right ज्ञानी for the job"; it never ends a sentence. In Harry-only scripts, mix Harry and ज्ञानी.
 - Day-neutral: no "today", no festival dates, no "the last day".
 
 4. WORDS
 - Plain, easy English. Short sentences. Modern pictures (phone, screen time, a lawyer's files, an empty bottle).
 - Every Hindi or Sanskrit word is written in Devanagari, even everyday ones (जलेबी, धर्म), names (रावण, राम, मुनिराज) and
   the Muni's full name. First use gets a short English gloss: "कषायें. Our passions."
-- Harry says almost no Hindi: only the ज्ञानी echo, मुनिराज, रावण, राम, the guest's full Devanagari name, BITS पिलानी,
-  क्षमावाणी पर्व and मिच्छामि दुक्कडम्.
+- Hosts say almost no Hindi. They may echo a term that Muniraj has already explained, or use one in a recap or title question; they never
+  introduce doctrine themselves.
 - "Jain" and "Jainism" stay in Latin letters. Speaker labels stay in Latin letters.
 - The tradition's own forms, no English plurals: Tirthankar (not Tirthankaras), kashayein, brahmachari (same singular and plural).
 - Facts about the Muni come only from people-and-facts.txt.
 
 5. ACCURACY (the user audits every claim)
-- Every claim traces to the talk (an SRT timecode in 2-sources\rahasy-1\transcript\) or to a checked source. Log it in notes.txt.
+- Every claim traces to its talk (an SRT timecode in the matching 2-sources\rahasy-*\transcript\ folder) or to a checked source. Log it in notes.txt.
 - Condense faithfully. Do not invent doctrine or add outside material. Restore garbled Sanskrit/Prakrit to the standard form.
 - If the talk is unclear or the transcript is garbled, leave the point out or ask the user. Do not guess.
 
@@ -57,7 +60,7 @@ Every new script must read and sound like it. 4-tools\script\check_script.py tes
   is only for estimating the finished audio length.
 - Episode 1 opens: "Welcome to Inner Science, a new series where the mystery reveals itself. This is episode one." Then the guest intro.
   Later episodes open with a short "welcome back" (two or three lines).
-- Every episode ends with Harry saying "Let's continue the conversation in episode N of Inner Science, where we talk about <topic>",
+- Every episode ends with a host saying "Let's continue the conversation in episode N of Inner Science, where we talk about <topic>",
   then a short summary of that topic.
 
 7. BEFORE CALLING A SCRIPT FINAL

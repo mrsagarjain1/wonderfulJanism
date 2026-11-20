@@ -1,11 +1,13 @@
 PEOPLE AND FACTS (internal, not for import)
 
-HOST: Harry
-  An ordinary curious listener who knows almost nothing about Jainism. Understated, lightly funny about his own ignorance.
-  Says almost no Hindi (see style-guide.txt). Every term, story and doctrinal fact comes from Muniraj.
+HOSTS
+  Harry: An ordinary curious listener who knows almost nothing about Jainism. Understated, lightly funny about his own ignorance.
+  Lina: Carries continuity and asks reflective questions. Understated and curious. From episode 3 on; episode 5 uses Lina and Harry together.
+  Both say almost no Hindi (see style-guide.txt). Every term, story and doctrinal fact comes from Muniraj; a host may only repeat or summarize
+  what he has already explained.
 
 GUEST: Muniraj = Muni Shri Samatva Sagar Ji Maharaj (मुनि श्री समत्व सागर जी महाराज), a Digambar muni, voiced in the first person.
-  Harry calls him मुनिराज.
+  The hosts call him मुनिराज. In Lina episodes, Muniraj names neither host; he uses generic language or ज्ञानी.
 
 WHAT THE SCRIPTS MAY SAY ABOUT HIM
   Approved by the user on 8-9 Nov 2026. Source of the career facts: a social-media post the user pasted (author unknown,

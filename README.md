@@ -35,11 +35,12 @@ flowchart LR
 | **4. Checks** | The style check runs. Hindi still in Latin letters is listed, because it must be Devanagari. | `4-tools/script/` |
 | **5. Voice** | `script.txt` is imported into VoiceStudio and rendered. The mp3 goes in the episode's `audio/` folder. | `3-episodes/<episode>/audio/` |
 
-## 🎭 The two voices
+## 🎭 The voices
 
 | Voice | Who | Direction that opens each line |
 | :-- | :-- | :-- |
-| **Harry** | The host. Knows nothing about Jainism and asks the plain questions. | `(natural conversational tone, natural pace, understated, <mood>)` |
+| **Harry** | A host and practical beginner who asks the plain questions. | `(natural conversational tone, natural pace, understated, <mood>)` |
+| **Lina** | A host who carries continuity and asks reflective questions. | `(natural conversational tone, natural pace, understated, <mood>)` |
 | **Muniraj** | The guest, Muni Shri Samatva Sagar Ji, voiced in the first person. | `(melodious, soulful, expressive voice, natural pace, <mood>)` |
 
 ## 📚 Episodes
@@ -50,8 +51,9 @@ flowchart LR
 | 02 | [Purity in Real Life](3-episodes/ep02-purity-in-real-life/) | about 16 min | ✅ Script written |
 | 03 | [Who Decides Your Future?](3-episodes/ep03-who-decides-your-future/) | about 30 min | ✅ Script written |
 | 04 | [Who Runs Your Life?](3-episodes/ep04-who-runs-your-life/) | about 40 min | ✅ Script written |
+| 05 | [Who Sent Me Into This World?](3-episodes/ep05-who-sent-me-into-this-world/) | about 27 min | ✅ Script written |
 
-Episodes 1 and 2 come from one talk, `rahasy-1` (Uttam Brahmacharya, by Muni Shri Samatva Sagar Ji). Episode 3 is the whole of `rahasy-2` (Future results and remedies, part 1, by the same Muni) in one long script, and episode 4 is the whole of `rahasy-3` (part 2). Lengths are estimates at 2.58 words per second. There is no fixed duration or word target: each script uses as much of its source as needed to make the conversation complete, clear and natural.
+Episodes 1 and 2 come from one talk, `rahasy-1` (Uttam Brahmacharya, by Muni Shri Samatva Sagar Ji). Episode 3 is the whole of `rahasy-2` (Future results and remedies, part 1) in one long script, episode 4 is the whole of `rahasy-3` (part 2), and episode 5 uses `rahasy-4` (part 4, intentionally skipping part 3). All are talks by the same Muni. Lengths are estimates at 2.58 words per second. There is no fixed duration or word target: each script uses as much of its source as needed to make the conversation complete, clear and natural.
 
 ## 📝 Script format
 
@@ -66,7 +68,7 @@ Muniraj: (melodious, soulful, expressive voice, natural pace, quiet, unhurried) 
 - The `(direction)` carries the mood of the line, because VoiceStudio's Style box drops free text.
 - `[pause 0.4s]` is the only bracket tag. It goes once, at the end of a line. Any other tag would be read aloud.
 - Hindi and Sanskrit words are written in Devanagari, with a short English gloss at first use. "Jain", "Jainism" and the speaker labels stay in Latin letters.
-- The labels `Harry` and `Muniraj` must match the voice names in VoiceStudio.
+- The active labels (`Harry`, `Lina`, `Muniraj`) must match the voice names in VoiceStudio.
 - Every claim traces to the talk and is logged in `notes.txt`. Nothing is invented or brought in from outside.
 - Notes never go into `script.txt`, because VoiceStudio would read them aloud. `notes.txt` is never imported.
 - There is one live copy of each script: `3-episodes/<episode>/script.txt`.
