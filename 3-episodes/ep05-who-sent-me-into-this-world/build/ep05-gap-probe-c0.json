@@ -1,0 +1,59 @@
+[
+ {
+  "a": 764.85,
+  "b": 767.15,
+  "segments": [
+   {
+    "start": 764.85,
+    "end": 766.79,
+    "text": "Is that what the scriptures actually say?",
+    "avg_logprob": -0.122,
+    "no_speech_prob": 0.842,
+    "words": [
+     {
+      "start": 764.85,
+      "end": 765.21,
+      "word": "Is",
+      "p": 0.7
+     },
+     {
+      "start": 765.21,
+      "end": 765.45,
+      "word": "that",
+      "p": 1.0
+     },
+     {
+      "start": 765.45,
+      "end": 765.61,
+      "word": "what",
+      "p": 1.0
+     },
+     {
+      "start": 765.61,
+      "end": 765.75,
+      "word": "the",
+      "p": 1.0
+     },
+     {
+      "start": 765.75,
+      "end": 766.01,
+      "word": "scriptures",
+      "p": 0.86
+     },
+     {
+      "start": 766.01,
+      "end": 766.41,
+      "word": "actually",
+      "p": 1.0
+     },
+     {
+      "start": 766.41,
+      "end": 766.79,
+      "word": "say?",
+      "p": 1.0
+     }
+    ]
+   }
+  ]
+ }
+]

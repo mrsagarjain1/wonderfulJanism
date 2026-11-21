@@ -1,0 +1,41 @@
+[
+ {
+  "a": 764.85,
+  "b": 767.15,
+  "segments": [
+   {
+    "start": 764.25,
+    "end": 764.89,
+    "text": "must be some maker.",
+    "avg_logprob": -0.358,
+    "no_speech_prob": 0.424,
+    "words": [
+     {
+      "start": 764.25,
+      "end": 764.35,
+      "word": "must",
+      "p": 0.37
+     },
+     {
+      "start": 764.35,
+      "end": 764.47,
+      "word": "be",
+      "p": 1.0
+     },
+     {
+      "start": 764.47,
+      "end": 764.61,
+      "word": "some",
+      "p": 1.0
+     },
+     {
+      "start": 764.61,
+      "end": 764.89,
+      "word": "maker.",
+      "p": 0.96
+     }
+    ]
+   }
+  ]
+ }
+]

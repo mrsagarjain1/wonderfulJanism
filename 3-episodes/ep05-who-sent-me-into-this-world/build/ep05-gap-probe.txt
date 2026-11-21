@@ -1,0 +1,69 @@
+=== 495.50-499.30  (clip 494.50-500.30, rms 0.0950, auto language en p=0.93)
+  forced English:
+    [ 494.50- 495.74] lp=-0.258 nsp=0.14 | Bound by its own karam.
+       Bound(494.50-494.66,p0.62)  by(494.66-494.82,p1.0)  its(494.82-494.98,p0.95)  own(494.98-495.24,p1.0)  karam.(495.24-495.74,p0.68)
+    [ 495.80- 498.62] lp=-0.258 nsp=0.14 | Independent yet bound by what it has done itself.
+       Independent(495.80-496.28,p0.94)  yet(496.28-496.82,p0.64)  bound(496.82-497.26,p0.99)  by(497.26-497.66,p1.0)  what(497.66-497.90,p1.0)  it(497.90-498.04,p1.0)  has(498.04-498.14,p1.0)  done(498.14-498.36,p1.0)  itself.(498.36-498.62,p0.99)
+    [ 498.96- 499.66] lp=-0.258 nsp=0.14 | That's the not.
+       That's(498.96-499.40,p0.99)  the(499.40-499.44,p0.97)  not.(499.44-499.66,p0.33)
+  auto language:
+    [ 494.50- 495.74] lp=-0.258 | Bound by its own karam.
+    [ 495.80- 498.62] lp=-0.258 | Independent yet bound by what it has done itself.
+    [ 498.96- 499.66] lp=-0.258 | That's the not.
+=== 668.30-670.30  (clip 667.30-671.30, rms 0.1067, auto language en p=0.97)
+  forced English:
+    [ 667.30- 671.14] lp=-0.299 nsp=0.23 | another person lasting comfort if not the lord then who chose all the
+       another(667.30-667.44,p0.55)  person(667.44-667.76,p1.0)  lasting(667.76-668.06,p0.88)  comfort(668.06-668.42,p1.0)  if(668.42-669.02,p0.08)  not(669.02-669.28,p1.0)  the(669.28-669.44,p1.0)  lord(669.44-669.74,p0.74)  then(669.74-670.22,p0.94)  who(670.22-670.40,p1.0)  chose(670.40-670.72,p1.0)  all(670.72-671.00,p1.0)  the(671.00-671.14,p0.55)
+  auto language:
+    [ 667.30- 671.14] lp=-0.299 | another person lasting comfort if not the lord then who chose all the
+=== 753.40-756.80  (clip 752.40-757.80, rms 0.1326, auto language en p=0.97)
+  forced English:
+    [ 752.40- 757.78] lp=-0.141 nsp=0.12 | has to become its own. That's the principle opening the mystery of this world. Who is responsible for
+       has(752.40-752.60,p0.63)  to(752.60-752.78,p0.99)  become(752.78-753.02,p1.0)  its(753.02-753.28,p0.98)  own.(753.28-753.58,p1.0)  That's(753.74-754.04,p0.97)  the(754.04-754.12,p1.0)  principle(754.12-754.52,p0.97)  opening(754.52-754.96,p0.99)  the(754.96-755.22,p1.0)  mystery(755.22-755.52,p1.0)  of(755.52-755.74,p1.0)  this(755.74-755.92,p1.0)  world.(755.92-756.22,p0.78)  Who(756.38-756.90,p0.99)  is(756.90-757.00,p0.99)  responsible(757.00-757.48,p1.0)  for(757.48-757.78,p0.79)
+  auto language:
+    [ 752.40- 757.78] lp=-0.141 | has to become its own. That's the principle opening the mystery of this world. Who is responsible for
+=== 764.70-767.30  (clip 763.70-768.30, rms 0.0903, auto language en p=0.97)
+  forced English:
+    [ 763.70- 764.88] lp=-0.275 nsp=0.09 | there must be some maker.
+       there(763.70-764.10,p0.44)  must(764.10-764.28,p1.0)  be(764.28-764.48,p1.0)  some(764.48-764.62,p1.0)  maker.(764.62-764.88,p0.98)
+  auto language:
+    [ 763.70- 764.88] lp=-0.275 | there must be some maker.
+=== 884.20-887.30  (clip 883.20-888.30, rms 0.1159, auto language en p=0.91)
+  forced English:
+    [ 884.02- 886.68] lp=-0.447 nsp=0.32 | How could directing the world make God suffer?
+       How(884.02-884.52,p0.2)  could(884.52-884.84,p0.95)  directing(884.84-885.26,p0.99)  the(885.26-885.46,p0.99)  world(885.46-885.78,p1.0)  make(885.78-886.04,p0.97)  God(886.04-886.32,p0.87)  suffer?(886.32-886.68,p1.0)
+    [ 886.90- 888.00] lp=-0.447 nsp=0.32 | Well, think of a mother.
+       Well,(886.90-887.28,p0.61)  think(887.32-887.48,p0.99)  of(887.48-887.66,p1.0)  a(887.66-887.76,p0.99)  mother.(887.76-888.00,p0.97)
+  auto language:
+    [ 884.02- 886.68] lp=-0.447 | How could directing the world make God suffer?
+    [ 886.90- 888.00] lp=-0.447 | Well, think of a mother.
+=== 1248.10-1254.10  (clip 1247.10-1255.10, rms 0.0967, auto language en p=0.89)
+  forced English:
+    [1247.10-1248.28] lp=-0.387 nsp=0.21 | And what state they take.
+       And(1247.10-1247.18,p0.28)  what(1247.18-1247.32,p0.98)  state(1247.32-1247.70,p0.99)  they(1247.70-1247.96,p0.98)  take.(1247.96-1248.28,p1.0)
+    [1248.48-1252.12] lp=-0.387 nsp=0.21 | Human, animal, heavenly or hellish.
+       Human,(1248.48-1248.80,p0.77)  animal,(1249.00-1249.80,p0.9)  heavenly(1250.08-1250.92,p0.99)  or(1250.92-1251.60,p0.91)  hellish.(1251.60-1252.12,p1.0)
+    [1252.28-1253.10] lp=-0.387 nsp=0.21 | The four gati.
+       The(1252.28-1252.46,p0.99)  four(1252.46-1252.72,p0.82)  gati.(1252.72-1253.10,p0.74)
+    [1253.64-1254.66] lp=-0.387 nsp=0.21 | Well, one.
+       Well,(1253.64-1254.18,p1.0)  one.(1254.32-1254.66,p0.68)
+  auto language:
+    [1247.10-1248.28] lp=-0.387 | And what state they take.
+    [1248.48-1252.12] lp=-0.387 | Human, animal, heavenly or hellish.
+    [1252.28-1253.10] lp=-0.387 | The four gati.
+    [1253.64-1254.66] lp=-0.387 | Well, one.
+=== 1486.30-1493.70  (clip 1485.30-1494.70, rms 0.1066, auto language en p=0.97)
+  forced English:
+    [1485.30-1486.54] lp=-0.276 nsp=0.17 | Bound by its own karma.
+       Bound(1485.30-1485.58,p0.61)  by(1485.58-1485.76,p0.99)  its(1485.76-1485.94,p0.97)  own(1485.94-1486.16,p0.99)  karma.(1486.16-1486.54,p0.31)
+    [1486.74-1489.52] lp=-0.276 nsp=0.17 | If no one sends us into the foregutty,
+       If(1486.74-1487.26,p0.92)  no(1487.26-1487.50,p1.0)  one(1487.50-1487.76,p0.99)  sends(1487.76-1488.06,p1.0)  us(1488.06-1488.36,p1.0)  into(1488.36-1488.66,p0.99)  the(1488.66-1488.88,p1.0)  foregutty,(1488.88-1489.52,p0.8)
+    [1489.60-1493.90] lp=-0.276 nsp=0.17 | what is the unseen process that carries us from one state to another?
+       what(1489.60-1490.12,p0.97)  is(1490.12-1490.30,p1.0)  the(1490.30-1490.44,p1.0)  unseen(1490.44-1490.88,p1.0)  process(1490.88-1491.48,p1.0)  that(1491.48-1491.88,p1.0)  carries(1491.88-1492.24,p1.0)  us(1492.24-1492.50,p1.0)  from(1492.50-1492.70,p1.0)  one(1492.70-1493.00,p1.0)  state(1493.00-1493.28,p1.0)  to(1493.28-1493.58,p1.0)  another?(1493.58-1493.90,p1.0)
+    [1494.12-1494.42] lp=-0.276 nsp=0.17 | And
+       And(1494.12-1494.42,p0.67)
+  auto language:
+    [1485.30-1486.54] lp=-0.276 | Bound by its own karma.
+    [1486.74-1489.52] lp=-0.276 | If no one sends us into the foregutty,
+    [1489.60-1493.90] lp=-0.276 | what is the unseen process that carries us from one state to another?
+    [1494.12-1494.42] lp=-0.276 | And

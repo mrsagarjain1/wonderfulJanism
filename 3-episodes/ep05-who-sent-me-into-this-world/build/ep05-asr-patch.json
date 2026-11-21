@@ -1,0 +1,412 @@
+{
+ "remove": [
+  [
+   1493.4,
+   1493.6
+  ],
+  [
+   846.8,
+   846.9
+  ],
+  [
+   896.3,
+   896.34
+  ],
+  [
+   897.15,
+   897.21
+  ]
+ ],
+ "add": [
+  {
+   "start": 391.08,
+   "end": 391.34,
+   "word": "But,"
+  },
+  {
+   "start": 391.94,
+   "end": 392.3,
+   "word": "um,"
+  },
+  {
+   "start": 495.8,
+   "end": 496.28,
+   "word": "Independent"
+  },
+  {
+   "start": 496.28,
+   "end": 496.82,
+   "word": "yet"
+  },
+  {
+   "start": 496.82,
+   "end": 497.26,
+   "word": "bound"
+  },
+  {
+   "start": 497.26,
+   "end": 497.66,
+   "word": "by"
+  },
+  {
+   "start": 497.66,
+   "end": 497.9,
+   "word": "what"
+  },
+  {
+   "start": 497.9,
+   "end": 498.04,
+   "word": "it"
+  },
+  {
+   "start": 498.04,
+   "end": 498.14,
+   "word": "has"
+  },
+  {
+   "start": 498.14,
+   "end": 498.36,
+   "word": "done"
+  },
+  {
+   "start": 498.36,
+   "end": 498.62,
+   "word": "itself."
+  },
+  {
+   "start": 612.84,
+   "end": 613.04,
+   "word": "The"
+  },
+  {
+   "start": 613.04,
+   "end": 613.36,
+   "word": "person"
+  },
+  {
+   "start": 613.36,
+   "end": 613.68,
+   "word": "did."
+  },
+  {
+   "start": 668.42,
+   "end": 669.02,
+   "word": "if"
+  },
+  {
+   "start": 669.02,
+   "end": 669.28,
+   "word": "not"
+  },
+  {
+   "start": 669.28,
+   "end": 669.44,
+   "word": "the"
+  },
+  {
+   "start": 669.44,
+   "end": 669.74,
+   "word": "lord"
+  },
+  {
+   "start": 753.74,
+   "end": 754.04,
+   "word": "That's"
+  },
+  {
+   "start": 754.04,
+   "end": 754.12,
+   "word": "the"
+  },
+  {
+   "start": 754.12,
+   "end": 754.52,
+   "word": "principle"
+  },
+  {
+   "start": 754.52,
+   "end": 754.96,
+   "word": "opening"
+  },
+  {
+   "start": 754.96,
+   "end": 755.22,
+   "word": "the"
+  },
+  {
+   "start": 755.22,
+   "end": 755.52,
+   "word": "mystery"
+  },
+  {
+   "start": 755.52,
+   "end": 755.74,
+   "word": "of"
+  },
+  {
+   "start": 755.74,
+   "end": 755.92,
+   "word": "this"
+  },
+  {
+   "start": 755.92,
+   "end": 756.22,
+   "word": "world."
+  },
+  {
+   "start": 765.09,
+   "end": 765.25,
+   "word": "Is"
+  },
+  {
+   "start": 765.25,
+   "end": 765.45,
+   "word": "that"
+  },
+  {
+   "start": 765.45,
+   "end": 765.61,
+   "word": "what"
+  },
+  {
+   "start": 765.61,
+   "end": 765.75,
+   "word": "the"
+  },
+  {
+   "start": 765.75,
+   "end": 766.03,
+   "word": "scriptures"
+  },
+  {
+   "start": 766.03,
+   "end": 766.39,
+   "word": "actually"
+  },
+  {
+   "start": 766.39,
+   "end": 766.83,
+   "word": "say?"
+  },
+  {
+   "start": 845.24,
+   "end": 845.68,
+   "word": "Hmm."
+  },
+  {
+   "start": 846.02,
+   "end": 846.44,
+   "word": "See,"
+  },
+  {
+   "start": 884.02,
+   "end": 884.52,
+   "word": "How"
+  },
+  {
+   "start": 884.52,
+   "end": 884.84,
+   "word": "could"
+  },
+  {
+   "start": 884.84,
+   "end": 885.26,
+   "word": "directing"
+  },
+  {
+   "start": 885.26,
+   "end": 885.46,
+   "word": "the"
+  },
+  {
+   "start": 885.46,
+   "end": 885.78,
+   "word": "world"
+  },
+  {
+   "start": 885.78,
+   "end": 886.04,
+   "word": "make"
+  },
+  {
+   "start": 886.04,
+   "end": 886.32,
+   "word": "God"
+  },
+  {
+   "start": 886.32,
+   "end": 886.68,
+   "word": "suffer?"
+  },
+  {
+   "start": 896.48,
+   "end": 896.6,
+   "word": "Of"
+  },
+  {
+   "start": 896.62,
+   "end": 897.14,
+   "word": "course."
+  },
+  {
+   "start": 897.24,
+   "end": 897.44,
+   "word": "Then"
+  },
+  {
+   "start": 897.44,
+   "end": 897.62,
+   "word": "look"
+  },
+  {
+   "start": 1248.48,
+   "end": 1248.8,
+   "word": "Human,"
+  },
+  {
+   "start": 1249.0,
+   "end": 1249.8,
+   "word": "animal,"
+  },
+  {
+   "start": 1250.08,
+   "end": 1250.92,
+   "word": "heavenly"
+  },
+  {
+   "start": 1250.92,
+   "end": 1251.6,
+   "word": "or"
+  },
+  {
+   "start": 1251.6,
+   "end": 1252.12,
+   "word": "hellish."
+  },
+  {
+   "start": 1252.28,
+   "end": 1252.46,
+   "word": "The"
+  },
+  {
+   "start": 1252.46,
+   "end": 1252.72,
+   "word": "four"
+  },
+  {
+   "start": 1252.72,
+   "end": 1253.1,
+   "word": "gati."
+  },
+  {
+   "start": 1486.74,
+   "end": 1487.26,
+   "word": "If"
+  },
+  {
+   "start": 1487.26,
+   "end": 1487.5,
+   "word": "no"
+  },
+  {
+   "start": 1487.5,
+   "end": 1487.76,
+   "word": "one"
+  },
+  {
+   "start": 1487.76,
+   "end": 1488.06,
+   "word": "sends"
+  },
+  {
+   "start": 1488.06,
+   "end": 1488.36,
+   "word": "us"
+  },
+  {
+   "start": 1488.36,
+   "end": 1488.66,
+   "word": "into"
+  },
+  {
+   "start": 1488.66,
+   "end": 1488.88,
+   "word": "the"
+  },
+  {
+   "start": 1488.88,
+   "end": 1489.52,
+   "word": "foregutty,"
+  },
+  {
+   "start": 1489.6,
+   "end": 1490.12,
+   "word": "what"
+  },
+  {
+   "start": 1490.12,
+   "end": 1490.3,
+   "word": "is"
+  },
+  {
+   "start": 1490.3,
+   "end": 1490.44,
+   "word": "the"
+  },
+  {
+   "start": 1490.44,
+   "end": 1490.88,
+   "word": "unseen"
+  },
+  {
+   "start": 1490.88,
+   "end": 1491.48,
+   "word": "process"
+  },
+  {
+   "start": 1491.48,
+   "end": 1491.88,
+   "word": "that"
+  },
+  {
+   "start": 1491.88,
+   "end": 1492.24,
+   "word": "carries"
+  },
+  {
+   "start": 1492.24,
+   "end": 1492.5,
+   "word": "us"
+  },
+  {
+   "start": 1492.5,
+   "end": 1492.7,
+   "word": "from"
+  },
+  {
+   "start": 1492.7,
+   "end": 1493.0,
+   "word": "one"
+  },
+  {
+   "start": 1493.0,
+   "end": 1493.28,
+   "word": "state"
+  },
+  {
+   "start": 1493.28,
+   "end": 1493.58,
+   "word": "to"
+  },
+  {
+   "start": 1493.58,
+   "end": 1493.9,
+   "word": "another?"
+  },
+  {
+   "start": 1494.12,
+   "end": 1494.42,
+   "word": "And"
+  }
+ ]
+}

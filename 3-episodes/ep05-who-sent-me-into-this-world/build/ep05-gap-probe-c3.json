@@ -1,0 +1,191 @@
+[
+ {
+  "a": 764.85,
+  "b": 767.15,
+  "segments": [
+   {
+    "start": 761.85,
+    "end": 764.91,
+    "text": "But surely people think there must be some maker.",
+    "avg_logprob": -0.198,
+    "no_speech_prob": 0.117,
+    "words": [
+     {
+      "start": 761.85,
+      "end": 762.07,
+      "word": "But",
+      "p": 0.42
+     },
+     {
+      "start": 762.07,
+      "end": 762.81,
+      "word": "surely",
+      "p": 0.8
+     },
+     {
+      "start": 762.81,
+      "end": 763.17,
+      "word": "people",
+      "p": 0.95
+     },
+     {
+      "start": 763.17,
+      "end": 763.55,
+      "word": "think",
+      "p": 1.0
+     },
+     {
+      "start": 763.55,
+      "end": 764.11,
+      "word": "there",
+      "p": 0.89
+     },
+     {
+      "start": 764.11,
+      "end": 764.29,
+      "word": "must",
+      "p": 1.0
+     },
+     {
+      "start": 764.29,
+      "end": 764.47,
+      "word": "be",
+      "p": 1.0
+     },
+     {
+      "start": 764.47,
+      "end": 764.63,
+      "word": "some",
+      "p": 1.0
+     },
+     {
+      "start": 764.63,
+      "end": 764.91,
+      "word": "maker.",
+      "p": 0.96
+     }
+    ]
+   },
+   {
+    "start": 765.09,
+    "end": 766.83,
+    "text": "Is that what the scriptures actually say?",
+    "avg_logprob": -0.198,
+    "no_speech_prob": 0.117,
+    "words": [
+     {
+      "start": 765.09,
+      "end": 765.25,
+      "word": "Is",
+      "p": 0.9
+     },
+     {
+      "start": 765.25,
+      "end": 765.45,
+      "word": "that",
+      "p": 1.0
+     },
+     {
+      "start": 765.45,
+      "end": 765.61,
+      "word": "what",
+      "p": 1.0
+     },
+     {
+      "start": 765.61,
+      "end": 765.75,
+      "word": "the",
+      "p": 1.0
+     },
+     {
+      "start": 765.75,
+      "end": 766.03,
+      "word": "scriptures",
+      "p": 0.95
+     },
+     {
+      "start": 766.03,
+      "end": 766.39,
+      "word": "actually",
+      "p": 1.0
+     },
+     {
+      "start": 766.39,
+      "end": 766.83,
+      "word": "say?",
+      "p": 1.0
+     }
+    ]
+   },
+   {
+    "start": 767.29,
+    "end": 770.03,
+    "text": "Or are we making the language easier around an old?",
+    "avg_logprob": -0.198,
+    "no_speech_prob": 0.117,
+    "words": [
+     {
+      "start": 767.29,
+      "end": 767.69,
+      "word": "Or",
+      "p": 0.99
+     },
+     {
+      "start": 767.69,
+      "end": 767.83,
+      "word": "are",
+      "p": 1.0
+     },
+     {
+      "start": 767.83,
+      "end": 768.01,
+      "word": "we",
+      "p": 1.0
+     },
+     {
+      "start": 768.01,
+      "end": 768.27,
+      "word": "making",
+      "p": 1.0
+     },
+     {
+      "start": 768.27,
+      "end": 768.41,
+      "word": "the",
+      "p": 1.0
+     },
+     {
+      "start": 768.41,
+      "end": 768.75,
+      "word": "language",
+      "p": 1.0
+     },
+     {
+      "start": 768.75,
+      "end": 769.29,
+      "word": "easier",
+      "p": 1.0
+     },
+     {
+      "start": 769.29,
+      "end": 769.69,
+      "word": "around",
+      "p": 0.99
+     },
+     {
+      "start": 769.69,
+      "end": 769.85,
+      "word": "an",
+      "p": 0.98
+     },
+     {
+      "start": 769.85,
+      "end": 770.03,
+      "word": "old?",
+      "p": 0.91
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,6 @@
+=== 764.85-767.15  (clip 764.85-767.15, rms 0.0607, auto language en p=0.93)
+  forced English:
+    [ 764.85- 766.79] lp=-0.122 nsp=0.84 | Is that what the scriptures actually say?
+       Is(764.85-765.21,p0.7)  that(765.21-765.45,p1.0)  what(765.45-765.61,p1.0)  the(765.61-765.75,p1.0)  scriptures(765.75-766.01,p0.86)  actually(766.01-766.41,p1.0)  say?(766.41-766.79,p1.0)
+  auto language:
+    [ 764.85- 766.79] lp=-0.122 | Is that what the scriptures actually say?

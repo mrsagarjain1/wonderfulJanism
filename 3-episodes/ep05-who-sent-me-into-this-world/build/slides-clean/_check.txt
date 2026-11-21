@@ -1,0 +1,14 @@
+slide-01.png: paper right edge x=1831, bottom edge y=1046
+slide-02.png: paper right edge x=1899, bottom edge y=1061
+slide-03.png: paper right edge x=1899, bottom edge y=1061
+slide-04.png: paper right edge x=1899, bottom edge y=1061
+slide-05.png: paper right edge x=1899, bottom edge y=1061
+slide-06.png: paper right edge x=1899, bottom edge y=1061
+slide-07.png: paper right edge x=1899, bottom edge y=1061
+slide-08.png: paper right edge x=1899, bottom edge y=1061
+slide-09.png: paper right edge x=1899, bottom edge y=1062
+slide-10.png: paper right edge x=1899, bottom edge y=1062
+slide-11.png: paper right edge x=1899, bottom edge y=1062
+slide-12.png: paper right edge x=1899, bottom edge y=1062
+slide-13.png: paper right edge x=1892, bottom edge y=1054
+slide-14.png: paper right edge x=1899, bottom edge y=1062

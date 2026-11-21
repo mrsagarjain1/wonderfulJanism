@@ -1,0 +1,12 @@
+=== 764.85-767.15  (clip 761.85-770.15, rms 0.0989, auto language en p=0.98)
+  forced English:
+    [ 761.85- 764.91] lp=-0.198 nsp=0.12 | But surely people think there must be some maker.
+       But(761.85-762.07,p0.42)  surely(762.07-762.81,p0.8)  people(762.81-763.17,p0.95)  think(763.17-763.55,p1.0)  there(763.55-764.11,p0.89)  must(764.11-764.29,p1.0)  be(764.29-764.47,p1.0)  some(764.47-764.63,p1.0)  maker.(764.63-764.91,p0.96)
+    [ 765.09- 766.83] lp=-0.198 nsp=0.12 | Is that what the scriptures actually say?
+       Is(765.09-765.25,p0.9)  that(765.25-765.45,p1.0)  what(765.45-765.61,p1.0)  the(765.61-765.75,p1.0)  scriptures(765.75-766.03,p0.95)  actually(766.03-766.39,p1.0)  say?(766.39-766.83,p1.0)
+    [ 767.29- 770.03] lp=-0.198 nsp=0.12 | Or are we making the language easier around an old?
+       Or(767.29-767.69,p0.99)  are(767.69-767.83,p1.0)  we(767.83-768.01,p1.0)  making(768.01-768.27,p1.0)  the(768.27-768.41,p1.0)  language(768.41-768.75,p1.0)  easier(768.75-769.29,p1.0)  around(769.29-769.69,p0.99)  an(769.69-769.85,p0.98)  old?(769.85-770.03,p0.91)
+  auto language:
+    [ 761.85- 764.91] lp=-0.198 | But surely people think there must be some maker.
+    [ 765.09- 766.83] lp=-0.198 | Is that what the scriptures actually say?
+    [ 767.29- 770.03] lp=-0.198 | Or are we making the language easier around an old?

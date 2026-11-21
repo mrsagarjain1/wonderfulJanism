@@ -1,0 +1,6 @@
+=== 764.85-767.15  (clip 764.25-767.75, rms 0.0814, auto language en p=0.95)
+  forced English:
+    [ 764.25- 764.89] lp=-0.358 nsp=0.42 | must be some maker.
+       must(764.25-764.35,p0.37)  be(764.35-764.47,p1.0)  some(764.47-764.61,p1.0)  maker.(764.61-764.89,p0.96)
+  auto language:
+    [ 764.25- 764.89] lp=-0.358 | must be some maker.
