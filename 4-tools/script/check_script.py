@@ -4,7 +4,7 @@
 Usage:  py -3.12 check_script.py <episode>      (e.g. ep01, or a folder path)
 Levels: FAIL = fix before rendering, WARN = look at it, NOTE = information only.
 A copy of the report goes to 4-tools/_logs/check_script.log
-The approved host labels (Harry and Lina) are read from the script, so one-host and two-host episodes both work.
+The approved host labels (Harry, Lina and Adam) are read from the script, so one-host and two-host episodes both work.
 """
 import re
 import sys
@@ -19,7 +19,7 @@ GUEST = "Muniraj"
 ep = find_episode(sys.argv[1] if len(sys.argv) > 1 else None)
 text = read_script(ep)
 # Recognize the approved hosts in first-seen order; any other label remains an error rather than silently becoming a host.
-KNOWN_HOSTS = {"Harry", "Lina"}
+KNOWN_HOSTS = {"Harry", "Lina", "Adam"}
 script_labels = [m.group(1) for m in map(LABEL.match, text.splitlines()) if m]
 HOSTS = list(dict.fromkeys(label for label in script_labels if label in KNOWN_HOSTS)) or ["Harry"]
 SPEAKERS = set(HOSTS) | {GUEST}

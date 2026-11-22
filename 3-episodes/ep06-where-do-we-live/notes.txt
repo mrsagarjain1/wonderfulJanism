@@ -1,0 +1,102 @@
+=== DO NOT IMPORT — reference / sources only ===
+Notes for episode 6, "Where Do We Live, and Who Made It?": the whole relevant part of rahasy-5 in the talk's own order. For auditing.
+Do not feed this file to VoiceStudio.
+Rules: 1-guide\style-guide.txt. People and facts: 1-guide\people-and-facts.txt. Source map: 2-sources\rahasy-5\source-map.txt.
+Source: 2-sources\rahasy-5\transcript\rahasy-5-full-timed.txt (timecodes are [m:ss]). The talk is Part 5 of the webseries and continues
+directly from Part 4 (episode 5). The transcript is Whisper's Hindi, with many spelling errors.
+Host: Adam (new; solo). Muniraj never says the host's name or singles the host out. The title is a placeholder from the talk's Hindi title
+"हम कहां रहते हैं और इसे किसने बनाया"; say which title you used.
+
+FILES
+- script.txt .......... the script. One host, Adam, and Muniraj in first person. Follows the whole talk in its own order; nothing added from
+                        outside the talk EXCEPT the real-world science examples the user asked for (listed under SCIENCE ADDED below), which are
+                        all spoken by Adam, never by Muniraj. Final check_script.py: 0 FAIL, 0 WARN. Not rendered.
+- audio\ .............. empty until the user renders it in VoiceStudio.
+
+WHERE EACH SECTION COMES FROM (script order = talk order)
+ 1. Welcome; one-line recap of episode 5; the journey so far; no unseen hand; not a puppet; sugar from sugarcane; six substances ... the host's
+    opening plus 1:57-5:42. This recaps Part 4, so it is trimmed to a few lines; episode 5 already told it in full.
+ 2. The matchstick: you cannot destroy a thing, it turns to light, ash, smoke; nothing is destroyed, only changed ........ 5:42-8:19;
+    the one-line उत्पादव्ययध्रौव्ययुक्तं सत् (11:44-12:03) is placed here, with the matchstick, for flow.
+ 3. Death: the body stays in front of you; the जीव transferred (one town to the next), it did not die; even the ash, smoke and warmth remain  8:19-11:44
+ 4. Science cannot create a thing, nor truly transform one; the single strand of a peacock feather; all is परमाणु, built from food .... 12:03-13:06
+ 5. The milk "factory": no factory makes milk; the cow is the machine; grass in, milk out; which machine ever made milk by itself ...... 13:06-16:08
+ 6. The unseen factor: a calf never gives milk, a dead cow never gives milk, though the machine is there; the जीव is the living power .... 16:08-19:36
+ 7. The जीव too was never newly made; it only changes, across नरक, स्वर्ग, देव and पशु ................................................... 19:36-20:15
+ 8. The six द्रव्य named — जीव, पुद्गल, धर्म, अधर्म, आकाश, काल; the focus is आकाश .......................................................... 20:15-20:43
+ 9. What आकाश is: not the blue, black or red sky (those are rays/light); you cannot grab it; the boy chasing the horizon ................. 20:43-24:29
+10. How big is आकाश: endless; even scientists call space infinite; आकाशस्यावगाहः; the child's outstretched arms ("this big") .............. 24:29-28:51
+11. आकाश is not mere empty space: place the garland where nothing exists — you cannot; its one task is to give place ..................... 28:51-30:57
+12. So we live in आकाश; if everything expands, why don't we scatter; something holds us in one small region ............................. 31:23-33:18
+13. The वातवलय — घनवात, घनोदधिवात, तनुवात — and the तीन लोक map hold the whole world steady within आकाश .................................... 33:18-35:53
+14. धर्म द्रव्य (the medium of motion) and अधर्म द्रव्य (the medium of rest); friction; the old scientific "ether"; not virtue and sin ... 35:53-37:14
+15. Bridge: this is not reading your कुंडली; your time is nearly up ...................................................................... 37:14-37:44
+16. Where you really live: why you travel to a तीर्थ क्षेत्र, to hills and rivers; the pull toward what is natural and pure; the filth ..... 37:44-40:04
+17. The गर्भ (womb) was a place worse than a drain; the जीव struggled to be free; we have forgotten ..................................... 40:04-41:35
+18. The Muni's own path: bondage is suffering, freedom is joy; learned from his own life's experience (his first-person words) ........... 41:35-43:11
+19. Responsibility: you came to the temple by your own भाव; where you go rests on your भाव; even the Lord cannot override it .............. 43:11-44:14
+20. Tease: how is my गति decided; where do I go; who takes me; who keeps the account (लेखा जोखा) — this is episode 7 .................... 44:14-44:52 and 46:31-47:18
+21. The web series; the thin तत्त्वार्थ सूत्र holds every answer; understand what you can ................................................ 44:52-46:31
+22. What we learned today; the question carried forward; sign-off बोलिए महावीर भगवान की जय .............................................. 46:31-47:18 and 47:18
+
+SCIENCE ADDED (Adam only; NOT in the talk; added at the user's explicit request this session)
+Each is anchored to an example the Muni himself uses, named by its real principle, and spoken by the host so Muniraj's words stay faithful.
+ a. Conservation of mass and energy — after the matchstick. Backs "nothing is destroyed, only transformed". Accurate.
+ b. Atoms are rearranged, not conjured; the feather is built by the bird from its food — at the peacock feather. Backs "science only
+    rearranges; made from food". Accurate.
+ c. Lactation is a living process; the very same organs in a dead animal make nothing — at the milk example. Backs the "unseen living
+    factor". IMPORTANT: Adam names only "life / a living process", NOT a soul; the जीव identification is left to Muniraj. Science does not
+    prove an immaterial soul, and the script does not claim it does.
+ d. Rayleigh scattering: the sky looks blue because air scatters the sun's blue light — at "the blue is only rays". Accurate.
+ e. Spacetime is physical, not mere emptiness (general relativity) — at "आकाश is a real substance, not empty space". Flagged as a LOOSE
+    resonance, not an identity; आकाश द्रव्य and spacetime are not claimed to be the same thing.
+ f. Gravity binds whatever is close, so nothing drifts off, at "why don't we scatter". Backs the Muni's "something holds us". An earlier
+    draft also asserted cosmic expansion (which the Muni doubts); that clause was removed so the host never contradicts him.
+ g. Newton's first law / inertia: a moving body keeps moving unless resisted; friction lets things stop — at the Muni's own friction example.
+    Backs धर्म/अधर्म द्रव्य (motion/rest). Accurate.
+
+THE HOST NEVER DISAGREES (the user's explicit rule, this session: "adam should not disagree on any topic")
+- Adam's science only supports the teaching or stays neutral; he never contradicts, qualifies or corrects Muniraj anywhere. All 34 Adam lines
+  were scanned; the two that once diverged were revised (see VERSION LOG).
+- The expanding universe / Big Bang differs in reality from the Muni's view, but Adam does NOT raise it. At "why don't we scatter" he says only
+  that whatever is close is bound together so nothing drifts off (gravity), which supports the Muni's "something holds us".
+- The वातवलय (three air-rings) and the तीन लोक map stand in Muniraj's voice as the tradition's own picture. Adam does NOT compare them to modern
+  cosmology; he just echoes that the world sits in one region, held steady.
+- The Muni's mocking riff on "scientists" (white hair, English, a coat, a viral video, a fake university signature, 24:29-30:57 area) is LEFT
+  OUT: it ridicules science, which clashes with the persona (no sarcasm) and with backing the teaching with science.
+- The जीव (soul) is never claimed to be scientifically proven; the milk example names only living metabolism.
+
+LEFT OUT ON PURPOSE
+- 0:00-1:57: the Navkar chant and invocation honouring Acharya Kundkund, Umaswami (the तत्त्वार्थ सूत्र author), Samantabhadra, Virag Sagar
+  and Vishuddh Sagar, and the Jinvani (the user's standing choice; ASR garbled). Includes 1:48-1:57 of digital silence.
+- Listener names and direct address (खाला जी, पंडित जी, संतोष पंडित जी, राजीव जी, काला जी): generalised to "you" / "someone".
+- Crowd-management banter: "how many have used a match", "are you asleep / wake up", the "PhD students versus a first-class class" aside
+  (kept only the light "they're a little sharper here"), and the repeated "is it making sense? something is landing" (kept once).
+- Day-specific words: कल (yesterday/tomorrow) -> "last time" / "next"; "10-5 हो गए" (the clock time) -> "your time's nearly up". "today" is
+  avoided entirely (check_script.py bans it).
+- Heavy repetition throughout (the horizon lines, the "where do you live" ladder, "no edge, no middle, no end"): distilled, told once.
+
+SANSKRIT RESTORED (ASR garbled; restored to standard तत्त्वार्थ सूत्र forms — PLEASE VERIFY against the book)
+- उत्पादव्ययध्रौव्ययुक्तं सत् (तत्त्वार्थ सूत्र 5.30): transcript had "उत्पाद वे ध्रौब विव्तम सत्" at 11:44. Well-known sutra.
+- आकाशस्यावगाहः (तत्त्वार्थ सूत्र 5.18): transcript had "आका सत्स्याप गाहा / आका, सस्य, अवगाहा" at 25:06-25:36. Restored.
+- The Muni also recited a longer garbled line (25:44-25:54) echoing गुणपर्यायवद् द्रव्यम् (5.38) and the six dravyas. Not quoted verbatim;
+  only the six-dravya names are used, which are standard.
+- धर्म/अधर्म as the media of motion and rest = तत्त्वार्थ सूत्र 5.17 गतिस्थित्युपग्रहौ धर्माधर्मयोरुपकारः (stated in plain words, not quoted).
+
+THINGS TO CHECK BY EAR
+- 36:52 "इथर": read as "ether", the old scientific medium for motion; the Muni uses it as a past idea, and the script keeps it as such.
+- 40:19 "वेहरागी / वीतरागी": rendered as "the renunciant path / renunciation". The Muni's personal motive (bondage is suffering) is in the
+  talk; NO biographical claim about him was added (see memory muni-samatva-sagar-verified-facts and 1-guide\people-and-facts.txt).
+- 33:18-35:53: the वातवलय names (घनवात, घनोदधिवात, तनुवात) are clear enough in the ASR and match the standard three; verify spelling if shown.
+
+LAUGHS
+Two written "Hmm.": the "no edge" realization and the horoscope admission. Nowhere else; "smiling" stays in the direction mood only.
+
+VERSION LOG
+ this session  source copied to 2-sources\rahasy-5 and transcribed in pieces (about 16 min of GPU, 401 blocks, 31,495 characters, 47:19).
+               First draft written with a new solo host, Adam (check_script.py updated: KNOWN_HOSTS now includes Adam). The Part-4 recap at the
+               top was trimmed because episode 5 covered it. Real-world science added in Adam's voice at the user's request (see SCIENCE ADDED).
+               Muniraj tightened to about 23 words per line with fillers on a third of lines. Final check: 0 FAIL, 0 WARN. Not rendered.
+ revision      the user's rule: Adam must not disagree on any topic. Two host lines were diverging (one asserted cosmic expansion, which the
+               Muni doubts; one said the वातवलय cosmology and physics "part ways"). Both revised to support or stay neutral, and Muniraj's reply
+               that said "hold them side by side" was adjusted to match. Re-check: 0 FAIL, 0 WARN.

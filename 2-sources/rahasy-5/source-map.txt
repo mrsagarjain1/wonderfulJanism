@@ -1,0 +1,54 @@
+SOURCE MAP: rahasy-5
+The talk: "हम कहां रहते हैं और इसे किसने बनाया — रहस्यमयी Webseries Part-5" (Where do we live, and who made it), by Muni Shri Samatva
+Sagar Ji, 47 min 19 s (audio\rahasy-5-original.mp3, copied from the exact Downloads path the user gave this session; the source file name
+carries the date 12 09 25). This is Part 5 of the webseries and continues directly from Part 4 (ep05), which ended on "where are we / to be
+continued".
+Use transcript\rahasy-5-full-timed.txt ([m:ss] at the start of each line) or rahasy-5-full.srt. Made in pieces of about 10 s by
+4-tools\ingest\transcribe_pieces.py (about 16 min of GPU, 401 blocks, 31,495 characters); transcript\rahasy-5-check.txt lists uncertain pieces.
+No sound in the file: 1:48-1:57 (9 s).
+
+The whole talk is ONE episode: 3-episodes\ep06-where-do-we-live. It has one host, Adam (new for this episode; check_script.py was updated to
+accept the label). Muniraj names no one. The numbers in brackets are the section numbers in that episode's notes.txt.
+
+  0:00-1:57    Navkar chant and invocation (Kundkund, Umaswami, Samantabhadra, Virag
+               Sagar, Vishuddh Sagar, Jinvani) ...................................... not used (standing choice; ASR garbled; 1:48-1:57 silent)
+  1:57-5:42    Recap of Part 4: the journey; no unseen hand; not a puppet; every
+               substance independent; sugar from sugarcane; six substances ......... ep06 (1, trimmed — ep05 covered it)
+  5:42-8:19    The matchstick: you cannot destroy a thing; it turns to light, ash,
+               smoke; the परमाणु only changes ....................................... ep06 (2)
+  8:19-11:44   Death: the body stays, the जीव transfers (one town to the next), it
+               did not die; even ash, smoke and warmth remain ...................... ep06 (3)
+ 11:44-12:03   उत्पादव्ययध्रौव्ययुक्तं सत्: a thing rises, passes and endures ........ ep06 (2, placed with the matchstick for flow)
+ 12:03-13:06   Science cannot create or truly transform; the peacock-feather strand;
+               all is परमाणु, built from food ....................................... ep06 (4)
+ 13:06-16:08   The milk "factory": no factory makes milk; the cow is the machine;
+               grass in, milk out; which machine ever made milk itself .............. ep06 (5)
+ 16:08-19:36   The unseen factor: a calf or a dead cow never gives milk though the
+               machine is there; the जीव is the living power ....................... ep06 (6)
+ 19:36-20:15   The जीव too was never newly made; it changes across नरक, स्वर्ग, देव,
+               पशु ................................................................... ep06 (7)
+ 20:15-20:43   The six द्रव्य named; today's focus is आकाश .......................... ep06 (8)
+ 20:43-24:29   What आकाश is: not the blue/black/red sky (those are rays); you cannot
+               grab it; the boy chasing the horizon ................................. ep06 (9)
+ 24:29-28:51   How big is आकाश: endless; even scientists say space is infinite;
+               आकाशस्यावगाहः; the child's outstretched arms ......................... ep06 (10)
+ 28:51-30:57   आकाश is not mere empty space: place the garland where nothing exists;
+               its one task is to give place ........................................ ep06 (11)
+ 31:23-33:18   So we live in आकाश; if all expands, why don't we scatter; something
+               holds us in one small region ......................................... ep06 (12)
+ 33:18-35:53   The वातवलय (घनवात, घनोदधिवात, तनुवात) and the तीन लोक map hold the
+               world steady within आकाश ............................................. ep06 (13)
+ 35:53-37:14   धर्म द्रव्य (motion) and अधर्म द्रव्य (rest); friction; the old
+               scientific "ether"; not virtue and sin .............................. ep06 (14)
+ 37:14-37:44   Bridge: this is not your कुंडली; your time is nearly up .............. ep06 (15)
+ 37:44-40:04   Where you really live: why you travel to a तीर्थ क्षेत्र and to nature;
+               where you live has some filth ........................................ ep06 (16)
+ 40:04-41:35   The गर्भ (womb) was worse than a drain; the जीव struggled to be free .. ep06 (17)
+ 41:35-43:11   The Muni's own path: bondage is suffering, freedom is joy; learned
+               from his own life .................................................... ep06 (18)
+ 43:11-44:14   Responsibility: you came to the temple by your own भाव; where you go
+               rests on your भाव; even the Lord cannot override it .................. ep06 (19)
+ 44:14-44:52   Tease: how is my गति decided; who takes me; who keeps the account ..... ep06 (20)
+ 44:52-46:31   The web series; the thin तत्त्वार्थ सूत्र; understand what you can ..... ep06 (21)
+ 46:31-47:18   What we learned today; the question carried forward .................. ep06 (20, 22)
+ 47:18         बोलिए महावीर भगवान की जय ............................................. ep06 (22)
