@@ -1,0 +1,10 @@
+slide-01.png: text, donor 182 px left (dy=-6), ring mismatch 453
+slide-02.png: pill, band: mirror dx=1 dy=0 cost 424; corner: mirror dx=2 dy=0 cost 330
+slide-03.png: pill, band: mirror dx=1 dy=0 cost 440; corner: mirror dx=2 dy=0 cost 373
+slide-04.png: pill, band: shift s=171 dy=0 cost 1526; corner: mirror dx=0 dy=0 cost 894
+slide-05.png: pill, band: shift s=171 dy=0 cost 1627; corner: mirror dx=0 dy=0 cost 965
+slide-06.png: pill, band: shift s=171 dy=0 cost 1721; corner: mirror dx=0 dy=0 cost 1012
+slide-07.png: pill, band: shift s=172 dy=0 cost 1824; corner: mirror dx=0 dy=0 cost 1092
+slide-08.png: pill, band: shift s=172 dy=0 cost 1952; corner: mirror dx=0 dy=0 cost 1143
+slide-09.png: pill, band: shift s=172 dy=0 cost 1904; corner: mirror dx=0 dy=0 cost 1073
+slide-10.png: pill, band: shift s=387 dy=0 cost 1967; corner: mirror dx=0 dy=0 cost 977

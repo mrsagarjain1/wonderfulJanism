@@ -1,0 +1,6 @@
+=== 506.30-509.30  (clip 506.10-509.50, rms 0.1071, auto language en p=0.97)
+  forced English:
+    [ 506.10- 509.30] lp=-0.386 nsp=0.32 | that part even physics backs up whatever's
+       that(506.10-506.36,p0.2)  part(506.36-506.56,p1.0)  even(506.56-506.86,p0.99)  physics(506.86-507.34,p0.98)  backs(507.34-507.70,p1.0)  up(507.70-508.02,p1.0)  whatever's(508.02-509.30,p0.75)
+  auto language:
+    [ 506.10- 509.30] lp=-0.386 | that part even physics backs up whatever's

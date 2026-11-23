@@ -1,0 +1,42 @@
+=== 192.80-196.30  (clip 191.30-197.80, rms 0.1075, auto language en p=0.99)
+  forced English:
+    [ 191.30- 197.00] lp=-0.266 nsp=0.05 | vanished actually vanished. So grief is partly a mistake about what was lost. In a way, yes.
+       vanished(191.30-191.48,p0.18)  actually(191.48-192.30,p0.6)  vanished.(192.30-192.84,p1.0)  So(193.02-193.36,p0.73)  grief(193.36-193.78,p0.85)  is(193.78-194.04,p1.0)  partly(194.04-194.40,p1.0)  a(194.40-194.58,p1.0)  mistake(194.58-194.86,p1.0)  about(194.86-195.22,p1.0)  what(195.22-195.42,p1.0)  was(195.42-195.58,p1.0)  lost.(195.58-195.88,p1.0)  In(196.14-196.40,p0.96)  a(196.40-196.52,p1.0)  way,(196.52-196.66,p1.0)  yes.(196.74-197.00,p0.99)
+  auto language:
+    [ 191.30- 197.00] lp=-0.266 | vanished actually vanished. So grief is partly a mistake about what was lost. In a way, yes.
+=== 505.90-508.90  (clip 504.40-510.40, rms 0.1183, auto language en p=0.90)
+  forced English:
+    [ 504.40- 505.94] lp=-0.562 nsp=0.09 | of the endless Akash.
+       of(504.40-504.50,p0.43)  the(504.50-504.56,p0.99)  endless(504.56-504.88,p0.88)  Akash.(504.88-505.94,p0.77)
+  auto language:
+    [ 504.40- 505.94] lp=-0.562 | of the endless Akash.
+=== 718.20-721.00  (clip 716.70-722.50, rms 0.1396, auto language en p=0.95)
+  forced English:
+    [ 716.70- 722.36] lp=-0.232 nsp=0.39 | to never live bound again learned from your own experience not from a book from my
+       to(716.70-717.10,p0.74)  never(717.10-717.36,p1.0)  live(717.36-717.64,p0.98)  bound(717.64-717.90,p0.99)  again(717.90-718.18,p1.0)  learned(718.18-718.80,p0.1)  from(718.80-719.10,p1.0)  your(719.10-719.32,p1.0)  own(719.32-719.60,p1.0)  experience(719.60-720.04,p1.0)  not(720.04-721.16,p0.97)  from(721.16-721.46,p1.0)  a(721.46-721.58,p1.0)  book(721.58-721.82,p1.0)  from(721.82-722.22,p0.97)  my(722.22-722.36,p0.96)
+  auto language:
+    [ 716.70- 722.36] lp=-0.232 | to never live bound again learned from your own experience not from a book from my
+=== 783.70-785.70  (clip 782.20-787.20, rms 0.1228, auto language en p=0.99)
+  forced English:
+    [ 782.20- 787.12] lp=-0.222 nsp=0.04 | here we'll open that next that's the one i'd most want answered we're walking through all of it
+       here(782.20-782.38,p0.19)  we'll(782.38-783.06,p0.76)  open(783.06-783.24,p1.0)  that(783.24-783.40,p1.0)  next(783.40-783.70,p0.99)  that's(783.70-784.16,p0.93)  the(784.16-784.26,p1.0)  one(784.26-784.44,p1.0)  i'd(784.44-784.64,p0.94)  most(784.64-784.82,p1.0)  want(784.82-785.06,p1.0)  answered(785.06-785.40,p0.99)  we're(785.40-786.18,p0.97)  walking(786.18-786.42,p1.0)  through(786.42-786.72,p1.0)  all(786.72-786.92,p1.0)  of(786.92-787.06,p1.0)  it(787.06-787.12,p0.98)
+  auto language:
+    [ 782.20- 787.12] lp=-0.222 | here we'll open that next that's the one i'd most want answered we're walking through all of it
+=== 838.20-844.80  (clip 836.70-846.30, rms 0.1626, auto language en p=0.95)
+  forced English:
+    [ 836.70- 840.22] lp=-0.229 nsp=0.15 | and how is the road ahead decided let me say it back before we close
+       and(836.70-836.96,p0.72)  how(836.96-837.10,p0.97)  is(837.10-837.26,p0.96)  the(837.26-837.38,p0.99)  road(837.38-837.62,p0.97)  ahead(837.62-837.82,p0.98)  decided(837.82-838.24,p0.98)  let(838.24-838.64,p0.1)  me(838.64-838.84,p1.0)  say(838.84-839.04,p1.0)  it(839.04-839.16,p1.0)  back(839.16-839.36,p1.0)  before(839.36-839.72,p1.0)  we(839.72-839.92,p1.0)  close(839.92-840.22,p1.0)
+    [ 840.86- 846.02] lp=-0.229 nsp=0.15 | nothing is ever destroyed it only changes form the one who leaves at death
+       nothing(840.84-841.10,p0.95)  is(841.10-841.38,p1.0)  ever(841.38-841.66,p1.0)  destroyed(841.66-842.24,p1.0)  it(842.24-842.72,p0.99)  only(842.72-842.98,p1.0)  changes(842.98-843.50,p1.0)  form(843.50-843.96,p1.0)  the(843.96-844.86,p0.98)  one(844.86-845.02,p1.0)  who(845.02-845.22,p1.0)  leaves(845.22-845.54,p0.99)  at(845.54-845.74,p0.91)  death(845.74-846.02,p1.0)
+  auto language:
+    [ 836.70- 840.22] lp=-0.229 | and how is the road ahead decided let me say it back before we close
+    [ 840.86- 846.02] lp=-0.229 | nothing is ever destroyed it only changes form the one who leaves at death
+=== 880.50-885.10  (clip 879.00-886.60, rms 0.1194, auto language en p=0.51)
+  forced English:
+    [ 879.00- 880.68] lp=-0.449 nsp=0.08 | And what can change where you're headed?
+       And(879.00-879.34,p0.33)  what(879.34-879.46,p0.97)  can(879.46-879.64,p0.99)  change(879.64-880.12,p1.0)  where(880.12-880.30,p0.97)  you're(880.30-880.46,p0.82)  headed?(880.46-880.68,p1.0)
+    [ 880.98- 883.36] lp=-0.449 nsp=0.08 | Boliye, Mahavir Bhagwan ki Jai.
+       Boliye,(880.98-881.34,p0.58)  Mahavir(881.36-882.58,p0.79)  Bhagwan(882.58-882.92,p0.77)  ki(882.92-883.08,p0.7)  Jai.(883.08-883.36,p0.81)
+  auto language:
+    [ 879.00- 880.68] lp=-0.449 | And what can change where you're headed?
+    [ 880.98- 883.36] lp=-0.449 | Boliye, Mahavir Bhagwan ki Jai.

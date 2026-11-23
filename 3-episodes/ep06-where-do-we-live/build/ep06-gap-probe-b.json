@@ -1,0 +1,59 @@
+[
+ {
+  "a": 506.3,
+  "b": 509.3,
+  "segments": [
+   {
+    "start": 506.1,
+    "end": 509.3,
+    "text": "that part even physics backs up whatever's",
+    "avg_logprob": -0.386,
+    "no_speech_prob": 0.321,
+    "words": [
+     {
+      "start": 506.1,
+      "end": 506.36,
+      "word": "that",
+      "p": 0.2
+     },
+     {
+      "start": 506.36,
+      "end": 506.56,
+      "word": "part",
+      "p": 1.0
+     },
+     {
+      "start": 506.56,
+      "end": 506.86,
+      "word": "even",
+      "p": 0.99
+     },
+     {
+      "start": 506.86,
+      "end": 507.34,
+      "word": "physics",
+      "p": 0.98
+     },
+     {
+      "start": 507.34,
+      "end": 507.7,
+      "word": "backs",
+      "p": 1.0
+     },
+     {
+      "start": 507.7,
+      "end": 508.02,
+      "word": "up",
+      "p": 1.0
+     },
+     {
+      "start": 508.02,
+      "end": 509.3,
+      "word": "whatever's",
+      "p": 0.75
+     }
+    ]
+   }
+  ]
+ }
+]

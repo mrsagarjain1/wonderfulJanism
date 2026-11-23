@@ -1,0 +1,362 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Arial,64,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:04.61,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Welcome back to Inner Science, the\Nseries where the mystery reveals itself.
+Dialogue: 0,0:00:04.64,0:00:06.43,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}This is episode six.
+Dialogue: 0,0:00:06.46,0:00:09.48,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I'm Adam. Last time\Nended on a cliffhanger.
+Dialogue: 0,0:00:10.16,0:00:13.36,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We'd learned no one sent us\Ninto this world, that nothing
+Dialogue: 0,0:00:13.36,0:00:17.26,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}is ever made from nothing,\Nand that everything rests on six
+Dialogue: 0,0:00:17.26,0:00:18.96,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}eternal substances.
+Dialogue: 0,0:00:19.04,0:00:20.96,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And one question was left hanging.
+Dialogue: 0,0:00:21.22,0:00:23.40,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Where, exactly, do we live?
+Dialogue: 0,0:00:24.12,0:00:25.68,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You said that's where we'd pick up.
+Dialogue: 0,0:00:25.98,0:00:26.98,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Yes.
+Dialogue: 0,0:00:27.94,0:00:29.74,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You know, for a few days\Nnow we've been on a journey.
+Dialogue: 0,0:00:29.74,0:00:32.70,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And it isn't someone else's,\Nit's the journey of our
+Dialogue: 0,0:00:32.70,0:00:35.18,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}own life. We began with\Nsimple things, you know.
+Dialogue: 0,0:00:35.62,0:00:36.72,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}What's happening in my present.
+Dialogue: 0,0:00:36.72,0:00:39.10,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}What effort shapes my future.
+Dialogue: 0,0:00:39.66,0:00:41.08,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And why I got what I got.
+Dialogue: 0,0:00:41.08,0:00:42.40,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And then the big one.
+Dialogue: 0,0:00:42.40,0:00:45.64,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Is there some unseen\Nhand that sent me here.
+Dialogue: 0,0:00:46.52,0:00:49.33,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We looked, and well,\Nthere's no such hand.
+Dialogue: 0,0:00:49.36,0:00:50.42,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We're not puppets.
+Dialogue: 0,0:00:50.86,0:00:53.75,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Every substance here is\Nindependent, particle by particle.
+Dialogue: 0,0:00:53.78,0:00:55.75,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And nothing is ever made from nothing.
+Dialogue: 0,0:00:55.78,0:00:56.78,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Right.
+Dialogue: 0,0:00:56.80,0:00:58.27,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We took sugar from sugarcane.
+Dialogue: 0,0:00:58.30,0:01:00.14,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The cane was already there.
+Dialogue: 0,0:01:00.62,0:01:02.12,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We only changed its form.
+Dialogue: 0,0:01:02.50,0:01:06.20,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Exactly. Not one paramanu\Nwas ever newly made.
+Dialogue: 0,0:01:07.00,0:01:12.00,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Six substances, all old, all\Neternal, only changing form.
+Dialogue: 0,0:01:12.24,0:01:14.40,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So let me take that a step further.
+Dialogue: 0,0:01:15.24,0:01:16.34,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Tell me something simple.
+Dialogue: 0,0:01:16.66,0:01:17.86,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Have you ever lit a match.
+Dialogue: 0,0:01:18.08,0:01:22.12,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I have. Struck it, it flared, and it was gone.
+Dialogue: 0,0:01:22.12,0:01:23.82,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Gone. You destroyed it.
+Dialogue: 0,0:01:23.82,0:01:25.38,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Such strength, you know.
+Dialogue: 0,0:01:25.38,0:01:26.48,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}My
+Dialogue: 0,0:01:26.86,0:01:28.75,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Bhagwan can't destroy one matchstick.
+Dialogue: 0,0:01:28.78,0:01:30.34,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And you destroyed it.
+Dialogue: 0,0:01:30.48,0:01:35.04,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The paramatma, you see, can't\Nmake a substance cease to be.
+Dialogue: 0,0:01:36.06,0:01:39.87,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}A thing that exists always\Nwas, and always will be.
+Dialogue: 0,0:01:39.90,0:01:42.88,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So think honestly gyani and tell me.
+Dialogue: 0,0:01:43.34,0:01:45.30,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}When the match burned,\Nwas it destroyed.
+Dialogue: 0,0:01:45.30,0:01:48.74,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}No. It became light, ash, smoke.
+Dialogue: 0,0:01:48.74,0:01:51.18,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It wasn't destroyed, it changed.
+Dialogue: 0,0:01:51.88,0:01:53.12,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We only thought it gone.
+Dialogue: 0,0:01:54.00,0:01:55.50,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Nothing here is destroyed.
+Dialogue: 0,0:01:56.20,0:01:58.43,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It drops one form and takes another.
+Dialogue: 0,0:01:58.46,0:02:00.66,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's the law of conservation,
+Dialogue: 0,0:02:00.92,0:02:02.44,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}almost word for word.
+Dialogue: 0,0:02:03.00,0:02:04.91,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Mass and energy don't vanish.
+Dialogue: 0,0:02:04.94,0:02:09.32,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The match became heat, light, ash, gas.
+Dialogue: 0,0:02:09.70,0:02:11.57,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Weigh it all and nothing's missing.
+Dialogue: 0,0:02:11.60,0:02:12.60,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Yes.
+Dialogue: 0,0:02:13.16,0:02:14.95,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The scriptures say it in one breath.
+Dialogue: 0,0:02:14.98,0:02:18.06,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Utpada Vyaya Dhrauvya Yuktam Sat.
+Dialogue: 0,0:02:19.00,0:02:22.20,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}A thing rises, passes, and yet endures.
+Dialogue: 0,0:02:22.32,0:02:24.14,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Now carry that into your own life.
+Dialogue: 0,0:02:24.56,0:02:26.04,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Someone you love dies, you know.
+Dialogue: 0,0:02:26.46,0:02:28.79,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And the body you loved\Nlies right there before you.
+Dialogue: 0,0:02:28.82,0:02:30.46,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So tell me, who left.
+Dialogue: 0,0:02:30.90,0:02:34.00,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The body you held so dear\Nhasn't gone anywhere.
+Dialogue: 0,0:02:34.42,0:02:35.89,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Then who are you weeping for.
+Dialogue: 0,0:02:35.92,0:02:37.87,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's a hard one to sit with.
+Dialogue: 0,0:02:37.90,0:02:40.40,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The one who left, was he destroyed.
+Dialogue: 0,0:02:40.78,0:02:43.40,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}No. He only went elsewhere.
+Dialogue: 0,0:02:44.06,0:02:46.58,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If your boy moves to the\Nnext town, do you weep.
+Dialogue: 0,0:02:46.60,0:02:49.64,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You say, I know, he's\Njust in the next town.
+Dialogue: 0,0:02:50.32,0:02:51.32,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}No tears.
+Dialogue: 0,0:02:52.00,0:02:54.60,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The Jiv, the living one, didn't die.
+Dialogue: 0,0:02:55.10,0:02:58.88,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It only moved. The body you were\Nattached to stays right there.
+Dialogue: 0,0:02:59.68,0:03:02.42,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Something else was\Ndoing all the living in it.
+Dialogue: 0,0:03:03.12,0:03:04.17,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That is what moved on.
+Dialogue: 0,0:03:04.20,0:03:07.20,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And even the body you\Nburn, um, isn't destroyed.
+Dialogue: 0,0:03:07.50,0:03:10.52,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The ash, the smoke,\Nthe warmth, it all stays.
+Dialogue: 0,0:03:10.94,0:03:13.02,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Nothing that vanished actually vanished.
+Dialogue: 0,0:03:13.22,0:03:16.16,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So grief is partly a mistake\Nabout what was lost.
+Dialogue: 0,0:03:16.34,0:03:17.40,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}In a way, yes.
+Dialogue: 0,0:03:18.04,0:03:20.79,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Now science has made\Nso many new things.
+Dialogue: 0,0:03:20.82,0:03:23.32,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But some it still can't make.
+Dialogue: 0,0:03:24.24,0:03:25.32,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It can't truly transform.
+Dialogue: 0,0:03:25.32,0:03:27.04,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Take a peacock feather.
+Dialogue: 0,0:03:27.04,0:03:29.82,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}There's, um, one fine strand in it.
+Dialogue: 0,0:03:29.82,0:03:32.50,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Ask science to make that strand.
+Dialogue: 0,0:03:32.88,0:03:35.19,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It can't. It only rearranges what's here.
+Dialogue: 0,0:03:35.22,0:03:39.28,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Fair. We can rearrange atoms, we\Ncan't conjure them from nothing.
+Dialogue: 0,0:03:39.84,0:03:42.72,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Even that feather, the bird\Nbuilt it from what it ate.
+Dialogue: 0,0:03:43.02,0:03:44.65,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Same atoms, new form.
+Dialogue: 0,0:03:44.68,0:03:45.68,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Just so.
+Dialogue: 0,0:03:45.98,0:03:51.48,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That strand too is paramanu, built\Nfrom the food the creature eats.
+Dialogue: 0,0:03:52.52,0:03:55.75,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Now, um, a better one.
+Dialogue: 0,0:03:55.78,0:03:58.28,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You drink milk, don't you.
+Dialogue: 0,0:03:58.28,0:03:59.86,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Every day.
+Dialogue: 0,0:04:00.14,0:04:01.26,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So where's the milk factory.
+Dialogue: 0,0:04:01.26,0:04:03.76,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}There's none, anywhere. Then\Nwhere does milk come from.
+Dialogue: 0,0:04:03.76,0:04:05.08,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}A machine, the scientist says.
+Dialogue: 0,0:04:05.08,0:04:07.58,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And that machine, you know, is the cow.
+Dialogue: 0,0:04:07.68,0:04:10.26,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Stand the cow anywhere\Nand the factory starts.
+Dialogue: 0,0:04:10.62,0:04:12.12,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Grass in, milk out.
+Dialogue: 0,0:04:12.64,0:04:15.05,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Which machine of the scientists\Never made milk itself.
+Dialogue: 0,0:04:15.08,0:04:16.08,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}None.
+Dialogue: 0,0:04:16.30,0:04:17.19,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Always a living being.
+Dialogue: 0,0:04:17.22,0:04:21.67,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So, build a machine, grass in, milk out.
+Dialogue: 0,0:04:21.70,0:04:24.19,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Yes, that machine exists.
+Dialogue: 0,0:04:24.22,0:04:25.70,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It's the cow's body.
+Dialogue: 0,0:04:26.70,0:04:27.76,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But here's the catch.
+Dialogue: 0,0:04:28.34,0:04:29.60,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Gyani listen closely.
+Dialogue: 0,0:04:30.26,0:04:33.60,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}A calf eats the same grass,\Nthe same machine inside it.
+Dialogue: 0,0:04:33.72,0:04:35.15,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And yet a calf never gives milk.
+Dialogue: 0,0:04:35.18,0:04:37.23,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}A dead cow never gives milk.
+Dialogue: 0,0:04:37.26,0:04:38.66,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The machine's right there.
+Dialogue: 0,0:04:39.00,0:04:40.96,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So who turned the grass into milk.
+Dialogue: 0,0:04:41.12,0:04:44.00,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}A biologist would agree the\Nparts alone aren't enough.
+Dialogue: 0,0:04:44.60,0:04:46.61,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Milk is a living process.
+Dialogue: 0,0:04:46.64,0:04:50.44,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The very same organs in a\Ndead animal make nothing.
+Dialogue: 0,0:04:51.12,0:04:52.93,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The difference is the life in it.
+Dialogue: 0,0:04:52.96,0:04:54.68,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's exactly where I'm going.
+Dialogue: 0,0:04:55.36,0:04:56.72,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Someone else is present.
+Dialogue: 0,0:04:57.72,0:05:00.70,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Put grass in the dead\Ncow and no milk comes.
+Dialogue: 0,0:05:01.64,0:05:03.38,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The one who ran the machine has left.
+Dialogue: 0,0:05:03.58,0:05:04.92,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That power is the Jiv.
+Dialogue: 0,0:05:05.38,0:05:08.08,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}By its presence alone\Nthe grass becomes milk.
+Dialogue: 0,0:05:08.64,0:05:10.90,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}This is the substance we kept missing.
+Dialogue: 0,0:05:11.50,0:05:12.41,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The living one.
+Dialogue: 0,0:05:12.44,0:05:16.53,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And that living one, you're saying,\Nis as uncreated as the matter.
+Dialogue: 0,0:05:16.56,0:05:18.97,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Just so. The Jiv was\Nnever newly made either.
+Dialogue: 0,0:05:19.00,0:05:23.33,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It only changes. It has passed through\Nhell, the heavens, animal birth.
+Dialogue: 0,0:05:23.36,0:05:25.24,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We haven't seen those realms, true.
+Dialogue: 0,0:05:25.24,0:05:26.80,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But hold the thread.
+Dialogue: 0,0:05:27.30,0:05:28.46,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Matter changes and endures.
+Dialogue: 0,0:05:28.46,0:05:30.42,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The Jiv changes and endures.
+Dialogue: 0,0:05:30.42,0:05:32.38,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Nothing new, nothing destroyed.
+Dialogue: 0,0:05:32.52,0:05:34.92,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Okay. So that's two of the six.
+Dialogue: 0,0:05:35.38,0:05:36.31,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}What are the rest?
+Dialogue: 0,0:05:36.34,0:05:39.92,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So let me, um, name all\Nsix, the oldest things, that
+Dialogue: 0,0:05:39.92,0:05:40.98,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}no one ever made.
+Dialogue: 0,0:05:41.36,0:05:44.41,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Jiv. Pudgal. Dharm. Adharm.
+Dialogue: 0,0:05:44.44,0:05:47.49,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Akash. and Kaal. Now let me ask you.
+Dialogue: 0,0:05:47.52,0:05:49.73,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Have you ever actually seen Akash.
+Dialogue: 0,0:05:49.76,0:05:52.08,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Space itself.
+Dialogue: 0,0:05:52.18,0:05:54.65,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I'd point up and say, the sky.
+Dialogue: 0,0:05:54.68,0:05:55.85,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The blue.
+Dialogue: 0,0:05:55.88,0:05:57.75,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That blue, you know, is not Akash.
+Dialogue: 0,0:05:57.78,0:06:01.16,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The blue by day, the black\Nat night, the red at dusk.
+Dialogue: 0,0:06:01.34,0:06:02.90,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's light, only rays.
+Dialogue: 0,0:06:03.00,0:06:05.90,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Akash isn't blue or red or yellow.
+Dialogue: 0,0:06:06.18,0:06:08.02,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Those are colours of light playing.
+Dialogue: 0,0:06:08.62,0:06:10.92,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You looked and said, I've seen the sky.
+Dialogue: 0,0:06:11.30,0:06:12.66,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But where is Akash.
+Dialogue: 0,0:06:12.82,0:06:15.06,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And science agrees on the colour.
+Dialogue: 0,0:06:15.88,0:06:19.28,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The sky's blue because air\Nscatters the sun's blue light more
+Dialogue: 0,0:06:19.28,0:06:20.28,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}than the rest.
+Dialogue: 0,0:06:20.76,0:06:22.56,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The blue isn't a thing up there.
+Dialogue: 0,0:06:22.60,0:06:23.92,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It's scattered sunlight.
+Dialogue: 0,0:06:23.98,0:06:26.60,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Beautiful. So that's not Akash.
+Dialogue: 0,0:06:27.42,0:06:28.42,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Then what is.
+Dialogue: 0,0:06:29.12,0:06:31.62,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}A boy runs to catch the horizon.
+Dialogue: 0,0:06:32.24,0:06:34.30,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It seems to dip just ahead,
+Dialogue: 0,0:06:34.64,0:06:36.42,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}run and you'll hold it.
+Dialogue: 0,0:06:36.52,0:06:38.00,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He runs and runs.
+Dialogue: 0,0:06:38.70,0:06:40.32,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But it was already in his hand.
+Dialogue: 0,0:06:41.00,0:06:42.54,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Where he stood was Akash.
+Dialogue: 0,0:06:43.36,0:06:44.54,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Where he ran was Akash.
+Dialogue: 0,0:06:44.54,0:06:46.14,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You can't grab it.
+Dialogue: 0,0:06:46.14,0:06:47.52,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So it's not up there.
+Dialogue: 0,0:06:47.52,0:06:49.52,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It's the room we're already in.
+Dialogue: 0,0:06:49.52,0:06:51.62,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Exactly. So how big is Akash.
+Dialogue: 0,0:06:51.90,0:06:54.04,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Ask the scientists, they're\Na little sharper here.
+Dialogue: 0,0:06:54.24,0:06:55.46,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}They'll say, endless.
+Dialogue: 0,0:06:55.82,0:06:56.82,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Countless galaxies.
+Dialogue: 0,0:06:56.84,0:06:58.85,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}No edge anywhere. No edge.
+Dialogue: 0,0:06:58.88,0:06:59.88,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Hmm.
+Dialogue: 0,0:07:00.12,0:07:01.34,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's just what Akash is.
+Dialogue: 0,0:07:01.72,0:07:05.50,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}They've searched space for years and\Nnever found Akash, because Akash
+Dialogue: 0,0:07:05.50,0:07:06.83,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}is simply where there's nothing.
+Dialogue: 0,0:07:06.86,0:07:10.06,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}In that small book we\Nrevere, it's said in a breath.
+Dialogue: 0,0:07:10.58,0:07:11.98,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Akashasyavagahah.
+Dialogue: 0,0:07:12.48,0:07:15.96,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The whole work of Akash\Nis to give room, a place
+Dialogue: 0,0:07:15.96,0:07:17.13,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}for everything to be.
+Dialogue: 0,0:07:17.16,0:07:18.44,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So is Akash
+Dialogue: 0,0:07:19.10,0:07:20.40,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}just empty space,
+Dialogue: 0,0:07:21.04,0:07:22.49,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}then? A nothing?
+Dialogue: 0,0:07:22.52,0:07:25.70,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If you call it merely empty space, you\Nknow, you're not thinking carefully.
+Dialogue: 0,0:07:25.92,0:07:27.18,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Here, take this garland.
+Dialogue: 0,0:07:27.82,0:07:29.15,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Place it somewhere there's nothing at all.
+Dialogue: 0,0:07:29.18,0:07:32.28,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Go on, leave it where no\Nthing exists, no place exists.
+Dialogue: 0,0:07:32.60,0:07:33.60,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You can't.
+Dialogue: 0,0:07:33.68,0:07:35.80,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Wherever you go,\Nsomething's already there.
+Dialogue: 0,0:07:36.22,0:07:37.42,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And that room is Akash.
+Dialogue: 0,0:07:37.54,0:07:40.38,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So Akash is a real\Nsubstance we can't see.
+Dialogue: 0,0:07:41.58,0:07:42.58,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It is.
+Dialogue: 0,0:07:42.92,0:07:43.92,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And how large.
+Dialogue: 0,0:07:44.86,0:07:48.22,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Endless, no edge, no middle, no end.
+Dialogue: 0,0:07:48.86,0:07:50.48,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Its task is to give place.
+Dialogue: 0,0:07:50.64,0:07:53.06,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That lands oddly close\Nto modern physics.
+Dialogue: 0,0:07:53.72,0:07:56.06,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We stopped treating\Nspace as plain emptiness.
+Dialogue: 0,0:07:56.76,0:07:59.12,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Spacetime itself bends\Nand carries the universe.
+Dialogue: 0,0:07:59.12,0:08:01.87,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It's a real thing, not a nothing.
+Dialogue: 0,0:08:01.90,0:08:03.04,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Now here's a puzzle.
+Dialogue: 0,0:08:03.38,0:08:07.16,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If, as the scientists say, this whole\Nuniverse is spreading, expanding
+Dialogue: 0,0:08:07.16,0:08:09.68,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}outward, then, um, tell me this.
+Dialogue: 0,0:08:09.80,0:08:12.24,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Why isn't this garland\Ndrifting from my hand.
+Dialogue: 0,0:08:12.74,0:08:16.36,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If everything scattered by nature,\Nyou and I, sitting here, would
+Dialogue: 0,0:08:16.36,0:08:17.80,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}fly apart in a moment.
+Dialogue: 0,0:08:17.92,0:08:20.64,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So what is it that won't let me scatter.
+Dialogue: 0,0:08:21.02,0:08:26.07,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That holds this whole world in one\Nsmall region of the endless Akash.
+Dialogue: 0,0:08:26.10,0:08:28.14,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That part even physics backs up.
+Dialogue: 0,0:08:28.90,0:08:31.02,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Whatever's close is bound together,
+Dialogue: 0,0:08:31.60,0:08:35.70,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}galaxies, the sun, us,\Nso nothing drifts off.
+Dialogue: 0,0:08:36.38,0:08:39.29,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Something holds us right\Nhere, just as you say.
+Dialogue: 0,0:08:39.32,0:08:40.32,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Yes.
+Dialogue: 0,0:08:40.62,0:08:45.76,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Something holds. In that endless\NAkash, everything we see sits
+Dialogue: 0,0:08:45.76,0:08:47.41,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}in one limited region.
+Dialogue: 0,0:08:47.44,0:08:50.44,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Not scattered across all of it.
+Dialogue: 0,0:08:50.44,0:08:52.76,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And we must ask why.
+Dialogue: 0,0:08:52.76,0:08:54.80,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The scriptures put it this way.
+Dialogue: 0,0:08:55.48,0:08:57.82,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}In the middle of Akash are layers,
+Dialogue: 0,0:08:58.38,0:09:04.01,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}vatavalaya, rings of dense air,\Nholding the whole world steady.
+Dialogue: 0,0:09:04.04,0:09:06.04,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You've seen the map\Nof the teen lok, you know,
+Dialogue: 0,0:09:06.04,0:09:07.08,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}the three worlds.
+Dialogue: 0,0:09:07.36,0:09:08.88,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}No one holds it up by hand.
+Dialogue: 0,0:09:09.74,0:09:13.76,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}These rings, ghanavata, ghanodadhivata\Nand tanuvata, carry the whole universe
+Dialogue: 0,0:09:13.76,0:09:14.77,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}within Akash.
+Dialogue: 0,0:09:14.80,0:09:19.32,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So the whole universe sits\Nin one region, held steady, not
+Dialogue: 0,0:09:19.32,0:09:21.54,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}drifting loose in all that endless space.
+Dialogue: 0,0:09:21.54,0:09:24.54,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Exactly. And the point is simple.
+Dialogue: 0,0:09:24.54,0:09:26.94,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Something gives place,
+Dialogue: 0,0:09:27.44,0:09:30.74,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}and something holds. No one's\Nhand is turning the wheel.
+Dialogue: 0,0:09:30.74,0:09:32.06,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Now two more of the six.
+Dialogue: 0,0:09:32.06,0:09:35.14,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}There's something by which things\Nmove, and something by which they rest.
+Dialogue: 0,0:09:35.14,0:09:37.20,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}In science, you know, that's friction.
+Dialogue: 0,0:09:37.28,0:09:39.88,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Without friction, throw a\Nthing and it never stops.
+Dialogue: 0,0:09:40.28,0:09:41.89,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}To brake, you need resistance.
+Dialogue: 0,0:09:41.92,0:09:45.08,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's why you cut grooves\Ninto a tyre, to grip and slow.
+Dialogue: 0,0:09:45.18,0:09:46.80,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's Newton's first law.
+Dialogue: 0,0:09:47.44,0:09:51.18,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}A moving body keeps moving\Nunless something resists it.
+Dialogue: 0,0:09:51.66,0:09:54.14,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Friction is what lets\Nthings slow and settle.
+Dialogue: 0,0:09:54.60,0:09:56.41,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You've just described inertia.
+Dialogue: 0,0:09:56.44,0:09:57.44,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Just so.
+Dialogue: 0,0:09:57.90,0:10:00.58,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}To move at all, a thing needs a medium.
+Dialogue: 0,0:10:01.12,0:10:02.83,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Science once called it ether.
+Dialogue: 0,0:10:02.86,0:10:05.14,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We call it Dharm Dravya,
+Dialogue: 0,0:10:05.78,0:10:07.24,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}what lets the Jiv move.
+Dialogue: 0,0:10:07.38,0:10:11.40,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And its partner, Adharm Dravya,\Nby which the Jiv and matter rest.
+Dialogue: 0,0:10:11.96,0:10:13.51,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Not virtue and sin, you know.
+Dialogue: 0,0:10:13.54,0:10:16.12,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Just the quiet conditions\Nfor motion and stillness.
+Dialogue: 0,0:10:16.28,0:10:19.68,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I'll admit I came for my horoscope,\Nand we're mapping the cosmos.
+Dialogue: 0,0:10:19.68,0:10:22.10,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Hmm. You're right, you know.
+Dialogue: 0,0:10:23.10,0:10:24.56,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}This isn't reading your kundali.
+Dialogue: 0,0:10:25.70,0:10:27.00,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You came for your own future.
+Dialogue: 0,0:10:27.00,0:10:31.32,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And, well, your time's nearly up.
+Dialogue: 0,0:10:31.36,0:10:32.23,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So let me bring it home.
+Dialogue: 0,0:10:32.26,0:10:33.96,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I promised I'd only show\Nyou where you live.
+Dialogue: 0,0:10:34.66,0:10:35.72,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Now you'll really see it.
+Dialogue: 0,0:10:36.14,0:10:37.14,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You go travelling, don't you.
+Dialogue: 0,0:10:37.16,0:10:37.85,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I do.
+Dialogue: 0,0:10:37.88,0:10:40.10,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Why do you go to a tirth kshetra.
+Dialogue: 0,0:10:40.68,0:10:44.00,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Why to the hills, the\Nrivers, the quiet places.
+Dialogue: 0,0:10:44.48,0:10:47.95,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Because what's natural,\Nwhat's pure, pleases you.
+Dialogue: 0,0:10:47.98,0:10:50.56,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You have rivers and hills near home too.
+Dialogue: 0,0:10:51.02,0:10:53.12,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But you travel far for clean places.
+Dialogue: 0,0:10:53.60,0:10:56.40,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Because, you see, where\Nyou live has some filth.
+Dialogue: 0,0:10:56.40,0:10:58.12,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So you don't enjoy it.
+Dialogue: 0,0:10:58.26,0:11:01.30,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So the pull toward clean,\Nnatural places is a hint about
+Dialogue: 0,0:11:01.30,0:11:02.93,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}where we live the rest of the time.
+Dialogue: 0,0:11:02.96,0:11:03.91,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Exactly.
+Dialogue: 0,0:11:03.94,0:11:05.28,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}First find out where you live.
+Dialogue: 0,0:11:05.28,0:11:06.78,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}No one likes filth.
+Dialogue: 0,0:11:06.78,0:11:08.66,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Would you choose to live in a drain.
+Dialogue: 0,0:11:10.00,0:11:10.87,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You wouldn't last a moment.
+Dialogue: 0,0:11:10.90,0:11:12.48,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But we forget.
+Dialogue: 0,0:11:12.70,0:11:15.52,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Every Jiv, when it came into\Nthe garbha, the womb, was
+Dialogue: 0,0:11:15.52,0:11:17.78,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}held in a place worse than a drain,
+Dialogue: 0,0:11:18.22,0:11:20.07,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}bound so tight it couldn't stir.
+Dialogue: 0,0:11:20.10,0:11:21.92,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Inside, there was that same struggle.
+Dialogue: 0,0:11:22.84,0:11:24.96,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Let me out, quickly, let me be free.
+Dialogue: 0,0:11:26.24,0:11:27.44,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You don't remember it now.
+Dialogue: 0,0:11:29.14,0:11:31.12,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But the living one felt it.
+Dialogue: 0,0:11:31.18,0:11:33.02,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}None of us carry that memory.
+Dialogue: 0,0:11:33.08,0:11:36.66,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}No. And had the Jiv known\Nwhere it was, and could
+Dialogue: 0,0:11:36.66,0:11:39.36,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}make the effort, it would\Nnever have stayed.
+Dialogue: 0,0:11:39.96,0:11:42.98,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That cry to be free, that's the thread.
+Dialogue: 0,0:11:43.12,0:11:45.16,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}People ask me, you know,\Nwhy did you choose this path.
+Dialogue: 0,0:11:45.16,0:11:49.40,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Why renunciation. Throw anyone into\Na drain and they scramble straight out.
+Dialogue: 0,0:11:49.40,0:11:51.66,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I learned one thing from my own life.
+Dialogue: 0,0:11:52.48,0:11:55.10,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}In bondage there's\Nsuffering, in freedom joy.
+Dialogue: 0,0:11:55.60,0:11:58.15,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So I had to free myself,\Nto never live bound again.
+Dialogue: 0,0:11:58.18,0:12:00.64,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Learned from your own experience,
+Dialogue: 0,0:12:00.98,0:12:01.93,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}not from a book.
+Dialogue: 0,0:12:01.96,0:12:03.42,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}From my own, yes.
+Dialogue: 0,0:12:04.28,0:12:07.50,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Mukti is sweet gyani\Nand being tied is painful.
+Dialogue: 0,0:12:07.92,0:12:09.96,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I learned it, and I chose the road out.
+Dialogue: 0,0:12:10.08,0:12:12.06,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So why did I tell you all this.
+Dialogue: 0,0:12:12.48,0:12:15.38,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Last time we asked whose\Nfault it is you were sent here.
+Dialogue: 0,0:12:15.38,0:12:16.99,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And no one forced you.
+Dialogue: 0,0:12:17.02,0:12:18.98,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You came to the temple yourself.
+Dialogue: 0,0:12:19.50,0:12:20.97,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}By your own bhav, your intention.
+Dialogue: 0,0:12:21.00,0:12:22.06,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}No one dragged you.
+Dialogue: 0,0:12:22.66,0:12:25.13,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Likewise, I've shown you the\Nwhole world, its places to go.
+Dialogue: 0,0:12:25.16,0:12:27.29,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And where we go isn't handed to us.
+Dialogue: 0,0:12:27.32,0:12:28.88,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It rests on your bhav.
+Dialogue: 0,0:12:29.12,0:12:31.72,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If the wish to fall is in you, and you do
+Dialogue: 0,0:12:31.72,0:12:34.86,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}the deeds, even the Lord\Ncan't hold you back.
+Dialogue: 0,0:12:35.04,0:12:37.82,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So the destination was never\Nassigned from outside.
+Dialogue: 0,0:12:38.08,0:12:39.85,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It follows what you carry within.
+Dialogue: 0,0:12:39.88,0:12:42.11,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Now the next question opens on its own.
+Dialogue: 0,0:12:42.14,0:12:43.14,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Which is?
+Dialogue: 0,0:12:43.78,0:12:46.20,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}How is my gati decided.
+Dialogue: 0,0:12:46.60,0:12:47.60,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Where do I go next,
+Dialogue: 0,0:12:48.10,0:12:49.10,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}who takes me there.
+Dialogue: 0,0:12:49.56,0:12:52.48,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Who, um, hands out the\Naddress, go here, go there.
+Dialogue: 0,0:12:52.92,0:12:53.63,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Who keeps the account.
+Dialogue: 0,0:12:53.66,0:12:58.58,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Hold that question. No one made\Nthis world, yet it stands arranged.
+Dialogue: 0,0:12:59.00,0:13:00.12,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}No one made me.
+Dialogue: 0,0:13:00.54,0:13:02.60,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So who sent me, why am I here.
+Dialogue: 0,0:13:02.98,0:13:03.67,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We'll open that next.
+Dialogue: 0,0:13:03.70,0:13:05.68,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's the one I'd most want answered.
+Dialogue: 0,0:13:05.74,0:13:09.30,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We're walking through all of it, you\Nknow, through this chain of talks.
+Dialogue: 0,0:13:09.76,0:13:10.86,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}A web series, you'd call it.
+Dialogue: 0,0:13:10.86,0:13:14.32,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Link after link. And people say,\NMaharaj, we don't follow all of it.
+Dialogue: 0,0:13:14.90,0:13:19.30,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's alright. If even this much\Nlands, the work has already
+Dialogue: 0,0:13:19.30,0:13:22.18,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}begun in you. Bit by bit\Nyou'll see how this universe
+Dialogue: 0,0:13:22.18,0:13:24.56,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}is built, and how your future is decided.
+Dialogue: 0,0:13:24.86,0:13:26.50,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And where do I speak all this from.
+Dialogue: 0,0:13:27.58,0:13:29.00,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}One small, thin book.
+Dialogue: 0,0:13:29.00,0:13:30.10,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Which book is it?
+Dialogue: 0,0:13:30.10,0:13:32.50,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Don't mistake this for an ordinary talk.
+Dialogue: 0,0:13:32.50,0:13:37.56,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I'm only unfolding that great little\Ntext you revere, the Tattvartha Sutra.
+Dialogue: 0,0:13:38.98,0:13:40.50,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Every one of these answers is in it.
+Dialogue: 0,0:13:40.66,0:13:41.74,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Our time's up, you know.
+Dialogue: 0,0:13:41.86,0:13:43.56,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So keep just this much.
+Dialogue: 0,0:13:43.94,0:13:47.52,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We saw where we live, why\Nthe universe doesn't fly apart,
+Dialogue: 0,0:13:47.76,0:13:49.72,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}and that Akash gives place to everything.
+Dialogue: 0,0:13:49.72,0:13:52.36,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And we'll turn it over again and again.
+Dialogue: 0,0:13:52.78,0:13:54.21,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}This Jiv is here.
+Dialogue: 0,0:13:54.24,0:13:57.40,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So why is it here, how\Nlong, and how is the
+Dialogue: 0,0:13:57.40,0:13:58.21,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}road ahead decided.
+Dialogue: 0,0:13:58.24,0:14:00.60,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Let me say it back before we close.
+Dialogue: 0,0:14:00.94,0:14:03.96,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Nothing is ever destroyed,\Nit only changes form.
+Dialogue: 0,0:14:03.96,0:14:08.63,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The one who leaves at death\Ndidn't die, the Jiv moved on.
+Dialogue: 0,0:14:08.66,0:14:13.18,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And we live inside Akash,\Nheld in one small region.
+Dialogue: 0,0:14:13.28,0:14:14.38,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And the deepest part.
+Dialogue: 0,0:14:15.04,0:14:17.87,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Where we really live is\Nbound inside this body.
+Dialogue: 0,0:14:17.90,0:14:22.30,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And the pull we feel toward\Nclean, free, natural places is
+Dialogue: 0,0:14:22.30,0:14:24.14,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}the soul asking to be let out.
+Dialogue: 0,0:14:24.28,0:14:28.62,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Beautifully held. That longing\Nis the beginning of the way out.
+Dialogue: 0,0:14:28.62,0:14:32.60,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Let's continue the conversation in\Nepisode seven of Inner Science, where
+Dialogue: 0,0:14:32.60,0:14:35.02,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}we talk about future\Nresults and their remedies.
+Dialogue: 0,0:14:35.44,0:14:38.42,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}How your gati is decided, who\Nkeeps the account of your
+Dialogue: 0,0:14:38.42,0:14:40.88,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}deeds, and what can change\Nwhere you're headed.
+Dialogue: 0,0:14:40.98,0:14:43.62,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Boliye, Mahavir Bhagwan ki jai.
