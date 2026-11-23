@@ -1,0 +1,266 @@
+NOTES: film "The Last Living Civilization", voice-over parts
+DO NOT IMPORT THIS FILE. VoiceStudio would read it aloud.
+
+SOURCE
+  "script for movie naration.docx" in the movie folder (saved 23 Nov 2026, 14:24). Parts written 23 Nov 2026.
+  The film's words are unchanged. Only these changes were made for the voice:
+  - Picture directions, timecodes, chapter cards and the production appendix are left out.
+  - Hindi, Sanskrit and Pali words are written in Devanagari. The film already explains each one in English, so no gloss was added.
+  - "108" in the two honorific names is spelled out ("एक सौ आठ") so the voice does not read digits.
+  - Tirthankar and muni have no English plural, as in the style guide.
+  - "(Beat.)" and the other pause cues became [pause] tags (see PAUSE CODES).
+  - The four one-word lines "Egypt. Mesopotamia. Greece. Rome." are one line.
+  - Curly quotes became straight quotes. Nothing else.
+
+THE 13 FILES (import one at a time; the film time is where the part starts in the film)
+  file                                                           film time    voice             words  at 2.58   at 2.2
+  part-00-prologue.txt                                           0:00-4:25    Narrator            485     3:14     3:47
+  part-01-opening.txt                                            0:00-1:17    Muniraj             139     0:56     1:06
+  part-02-chapter-01-the-strangers-who-came-to-look.txt          1:17-5:50    both (1N 32M)       543     3:35     4:11
+  part-03-chapter-02-what-this-actually-is.txt                   5:50-12:39   Muniraj             801     5:20     6:13
+  part-04-chapter-03-the-one-who-is-watching.txt                 12:39-18:00  Muniraj             635     4:11     4:54
+  part-05-chapter-04-the-dust-that-sticks.txt                    18:00-21:19  Muniraj             398     2:36     3:03
+  part-06-chapter-05-the-ant-on-the-doorstep.txt                 21:19-25:24  Muniraj             484     3:12     3:44
+  part-07-chapter-06-what-the-engineer-found.txt                 25:24-30:35  Narrator            622     4:08     4:50
+  part-08-chapter-07-the-road-is-full-of-them.txt                30:35-34:59  both (1N 32M)       509     3:26     4:00
+  part-09-chapter-08-the-elephant-in-the-dark.txt                34:59-40:22  Muniraj             659     4:19     5:03
+  part-10-chapter-09-the-two-men-who-never-met.txt               40:22-46:01  Muniraj             672     4:23     5:08
+  part-11-chapter-10-the-day-everyone-asks-forgiveness.txt       46:01-50:04  Muniraj             482     3:12     3:44
+  part-12-chapter-11-the-road-outside-this-room.txt              50:04-53:05  both (4N 24M)       332     2:17     2:39
+  TOTAL                                                                                          6761    44:49    52:22
+  Audio = words divided by speed, plus the pauses. 2.58 words a second is the speed of the podcast voice (measured).
+  2.2 words a second (130 a minute) is my guess for a slow, heavy read. The first render tells you which is nearer.
+  The film's own timecodes work out at about 2 words a second, so the film was timed for a slow narrator.
+
+VOICES
+  Muniraj   (deep, heavy, resonant movie narrator voice, slow measured pace, <mood>)
+            HEAVY, as you asked. The podcast baseline was (melodious, soulful, expressive voice, natural pace, <mood>).
+            His reference clip still gives the timbre; the direction steers weight and speed. I cannot test it (I do not run the
+            voice engine), so the first render shows how far it goes. If it is not heavy enough, change the words in the brackets
+            (for example add "low-pitched" or "trailer narrator") with one find-and-replace over the 13 files, or ask me.
+            The lighter moods (smiling, amused, pleased) are not used, so the weight holds even in the elephant story and the
+            Buddha comparison.
+  Narrator  (calm narration voice, natural pace, understated, <mood>)
+            NEW. Create a voice called Narrator in VoiceStudio (any calm male voice, a clean reference of about 12 seconds).
+            Without it the import cannot map those lines. The baseline wording is mine (the podcast has none for a narrator).
+            It stays calm; it is not made heavy. Say so if you want the Narrator heavy too.
+  Moods are only mild ones. Muniraj uses quiet, warm, gentle, grave (all on the style guide list). Narrator uses quiet,
+  thoughtful, warm, grave, sincere. Some lines carry only the baseline on purpose.
+
+THE LINES THE NARRATOR READS (the film lines about him; everything else is Muniraj)
+  part 00  all 33 lines (the whole prologue)
+  part 02  line 35: "And what did an engineer walk out of America to find?"
+  part 07  all 34 lines (the whole chapter)
+  part 08  line 3: "And he is not alone out there."
+  part 12  line 27: "Everything in this film is happening today. Not in a museum. Not ..."
+  part 12  line 28: "The man you have been watching is not an actor, and he ..."
+  part 12  line 29: "He is walking somewhere this morning, barefoot, carrying nothing."
+  part 12  line 30: "And if you step outside, you may find that he is not ..."
+  Why chapter 6 is all Narrator: the whole chapter follows him ("his own name", "a man once applied to engineering").
+  If you would rather Muniraj read the rules of a muni's day (chapter 6 from "Why does he wear nothing?" on), switch those lines.
+
+LINES LEFT WITH MUNIRAJ THAT TOUCH HIM (a passing allusion inside a sentence about something else; switch them if you disagree)
+  part 03, line 13, film 5:50: "Everything else in this film — the fasting, the walking, the strained water, the ..."
+  part 05, line 33, film 18:00: "The one carved on that hilltop was a man. The one walking the road ..."
+  Chapter 7 and chapter 9 also speak of "the muni" in general (the walk, the meal). Those are the practice of every muni, not him alone.
+
+TO SWITCH A LINE
+  Change the first word of the line (Narrator: or Muniraj:) and replace the direction in the brackets with the baseline of that voice:
+  (deep, heavy, resonant movie narrator voice, slow measured pace, <mood>)   or   (calm narration voice, natural pace, understated, <mood>)
+
+RENDER ORDER
+  1. Render first: parts 01 to 06 and parts 09 to 12 (the opening, chapters 1 to 5, chapters 8 to 11).
+  2. Hold: part 00 (prologue), part 07 (chapter 6) and part 08 (chapter 7). They carry things the film's own Appendix D wants
+     confirmed with the sangh before narration is recorded: employment history, how to address him, how often keshlonch happens,
+     and the count of munis on the road. See LINES TO CONFIRM.
+  3. The Narrator voice is needed for part 02 (last line), part 12 (last paragraph) and the three held parts.
+  4. About 44:49 of voice at the podcast speed, about 52:22 if the heavy voice reads at 2.2 words a second. On your 8 GB card plan on
+     roughly 1.5 to 2 hours of rendering. Use the 12-second Muniraj reference clip (5-archive\voice-tests\muniraj_ref_12s.wav)
+     and render one part at a time. The longest part is about 6:13 at 2.2.
+  5. Lay each clip on the film at its film time (cue sheet below). At 2.2 words a second the voice fills 85% to 97% of every timed
+     block, so there is little spare time for the silent shots. If a block runs over (marked OVER in the cue sheet), shorten a pause
+     tag or let the picture breathe a few seconds longer.
+
+CUE SHEET (film = where the block starts in the film script; length = how long the film gives it; uses = how much of that the voice fills)
+  PART 00  Prologue: The Engineer Who Walked Away   film 0:00 to 4:25
+     film     length  line  words  uses 2.58 uses 2.2  starts with
+     0:00     4:25    3     485    73%       86%       "Before this film begins, we would like you ..."
+  PART 01  Opening   film 0:00 to 1:17
+     film     length  line  words  uses 2.58 uses 2.2  starts with
+     0:00     1:17    3     139    73%       85%       "When the world tells the story of ancient ..."
+  PART 02  Chapter One: The Strangers Who Came to Look   film 1:17 to 5:50
+     film     length  line  words  uses 2.58 uses 2.2  starts with
+     1:17     2:36    3     313    79%       93%       "Before we show you anything, listen to what ..."
+     3:53     1:57    20    230    78%       91%       "And then, once, the tradition spoke for itself."
+  PART 03  Chapter Two: What This Actually Is   film 5:50 to 12:39
+     film     length  line  words  uses 2.58 uses 2.2  starts with
+     5:50     1:30    3     177    82%       95%       "So before we go any further — what ..."
+     7:20     2:07    14    250    77%       90%       "Now go back to where it starts. Which ..."
+     9:27     1:35    37    178    75%       88%       "And it happened again in the next generation."
+     11:02    1:37    53    196    79%       93%       "And that word — conqueror — is where ..."
+  PART 04  Chapter Three: The One Who Is Watching   film 12:39 to 18:00
+     film     length  line  words  uses 2.58 uses 2.2  starts with
+     12:39    1:42    3     204    79%       92%       "So what did he teach?"
+     14:21    1:15    17    148    79%       92%       "Here is the question this tradition asks. It ..."
+     15:36    1:19    31    159    79%       92%       "And now Jain philosophy says four things about ..."
+     16:55    1:05    43    124    75%       88%       "Which raises the obvious objection."
+  PART 05  Chapter Four: The Dust That Sticks   film 18:00 to 21:19
+     film     length  line  words  uses 2.58 uses 2.2  starts with
+     18:00    3:19    3     398    78%       92%       "So what is the covering made of?"
+  PART 06  Chapter Five: The Ant on the Doorstep   film 21:19 to 25:24
+     film     length  line  words  uses 2.58 uses 2.2  starts with
+     21:19    1:59    3     239    79%       93%       "And now the sentence that separates Jainism from ..."
+     23:18    2:06    22    245    77%       90%       "This is the part outsiders never see. Not ..."
+  PART 07  Chapter Six: What the Engineer Found   film 25:24 to 30:35
+     film     length  line  words  uses 2.58 uses 2.2  starts with
+     25:24    1:26    3     172    81%       94%       "Which brings us back to the man on ..."
+     26:50    0:46    12    91     78%       92%       "Which is where the world stops and asks ..."
+     27:36    2:59    19    359    80%       93%       "Almost none of this is left to him ..."
+  PART 08  Chapter Seven: The Road Is Full of Them   film 30:35 to 34:59
+     film     length  line  words  uses 2.58 uses 2.2  starts with
+     30:35    1:06    3     132    84%       97%       "And he is not alone out there."
+     31:41    0:52    11    101    75%       88%       "Except for four months of the year."
+     32:33    2:26    18    276    77%       89%       "But the moment to film, if you only ..."
+  PART 09  Chapter Eight: The Elephant in the Dark   film 34:59 to 40:22
+     film     length  line  words  uses 2.58 uses 2.2  starts with
+     34:59    5:23    3     659    80%       94%       "There is one more idea here. And of ..."
+  PART 10  Chapter Nine: The Two Men Who Never Met   film 40:22 to 46:01
+     film     length  line  words  uses 2.58 uses 2.2  starts with
+     40:22    1:18    3     154    78%       91%       "Now, the question almost every visitor to India ..."
+     41:40    0:44    13    86     76%       89%       "But the real answer is better than the ..."
+     42:24    0:51    19    102    79%       92%       "And before they parted, they were on the ..."
+     43:15    2:46    24    330    78%       91%       "The bowl. The Buddhist monk carries one and ..."
+  PART 11  Chapter Ten: The Day Everyone Asks Forgiveness   film 46:01 to 50:04
+     film     length  line  words  uses 2.58 uses 2.2  starts with
+     46:01    2:04    3     250    79%       92%       "Most Jains, of course, are not मुनि. They ..."
+     48:05    1:59    15    232    79%       92%       "And once a year, this whole way of ..."
+  PART 12  Chapter Eleven: The Road Outside This Room   film 50:04 to 53:05
+     film     length  line  words  uses 2.58 uses 2.2  starts with
+     50:04    1:00    3     113    76%       88%       "Which leaves the last question. Does any of ..."
+     51:04    2:01    14    219    76%       88%       "This film is not asking you to change ..."
+
+PAUSE CODES (each tag sits at the end of the line before the film cue)
+  (Beat.) = 0.8 s.  (Beat. Let it sit.) = 1.5 s.  (Beat. Then slow ...) = 1 s.  (Hold.) = 1.2 s.  (Hold on ...) and "Held" = 1 s.
+  (Long hold ...) = 1.5 s.  (Hold. Let him walk.) = 2 s.  "No narration ..." = 4 s.  "Complete silence on the track" = 2.5 s.
+  "Natural sound only" before "On this day, everybody asks everybody for forgiveness." = 2 s.
+  Chapter 2, the five lines read "one line at a time" (part 03, lines 4 to 8): 0.7 s each. The line after them ends the list
+  with the film's (Beat.), 0.8 s.
+  Chapter 11, "Let each one land" (the six "That ..." lines): 1 s each.
+  Where the film wants a longer silence, the tag is only a marker. Cut the file at that tag and slide the second half to the picture.
+  Silent stretches the film asks for:
+    film 27:36 (part 07): (A sequence with natural sound only: walking; the picchi; the standing meal; stillness at dusk.) -> no tag (it starts the block)
+    film 27:36 (part 07): (Complete silence on the track. Hands, in respectful mid-shot. The face is not shown.) -> a pause tag was added
+    film 30:35 (part 08): (Hold the line of walking figures. No narration for several seconds.) -> a pause tag was added
+    film 32:33 (part 08): (No narration for a while. Let the scene play.) -> a pause tag was added
+    film 48:05 (part 11): (Natural sound only. Voices. Feet. No music under this.) -> a pause tag was added
+
+SPELLING AND VOICE DECISIONS
+  भरत and भारत: the film writes "Bharat" for the son and for the country. In Devanagari they differ (भरत the son, भारत the country),
+  so the voice says each one right. The sentence is unchanged.
+  निगण्ठ नातपुत्त and नात: follow the film's spelling ("Nigantha Nataputta", "the Nata clan"). The Pali texts write it Nātaputta or
+  Nāṭaputta (dental or retroflex t), so the sangh may prefer the other spelling. It sounds nearly the same.
+  परस्परोपग्रहो जीवानाम्: the film writes "jivanam"; the Sanskrit has a long ā (Tattvartha Sutra 5.21).
+  सात्विक: the common Hindi spelling of "sattvic".
+  कर्म is Devanagari everywhere, including the sentence about how the word is used outside India.
+  Latin letters stay for: Jain, Jainism, Wonderful Jainism, Buddha, Buddhism, Buddhist, Vedic, Brahmanism, Hermann Jacobi,
+  Heinrich Zimmer, Herbert Warren, Google, Motorola, Qualcomm.
+  One English possessive follows a Devanagari word: "A तीर्थंकर's hands" (part 10, line 10). If the voice reads the 's oddly,
+  write "The hands of a तीर्थंकर" instead.
+  Very short lines (the engine sometimes misreads a line of one or two words). If one comes out wrong, join it to the line before it:
+    part 00 line 10 "He hasn't."   part 03 line 20 "ऋषभदेव."   part 03 line 24 "मसि — writing."
+    part 03 line 25 "कृषि — farming."   part 03 line 27 "विद्या — learning."   part 03 line 28 "वाणिज्य — trade."
+    part 03 line 41 "बाहुबली won."   part 03 line 44 "And stopped."   part 04 line 26 "The soul."
+    part 04 line 51 "Covered."   part 05 line 4 "कर्म."   part 05 line 28 "मोक्ष. Freedom."
+    part 05 line 30 "By work."   part 09 line 12 "Nobody."   part 09 line 14 "Also nobody."
+    part 09 line 18 "Only."   part 11 line 29 "मिच्छामि दुक्कडम्."   part 12 line 6 "अपरिग्रह."
+    part 12 line 10 "परस्परोपग्रहो जीवानाम्."
+
+LINES TO CONFIRM (I did not change any of them; each is spoken as the film has it)
+  ABOUT HIM. Appendix D asks the sangh to confirm several of these before narration is recorded.
+    [part 00, line 11, film 0:00] "Ten years ago, this man was a software engineer."
+        Our approved facts say "electronics engineer", not "software engineer". "Ten years ago" will date the film.
+    [part 00, line 12, film 0:00] "A Bachelor's degree in technology. A Master's. He lived and ..."
+        Our approved facts: a master's from BITS पिलानी; Motorola, then Google when it bought Motorola's phone business in 2012, then Qualcomm in San Diego. The bachelor's degree is not in our notes. Appendix D asks for the employment history in writing.
+    [part 00, line 19, film 0:00] "His name had been अंकुर जैन."
+        His earlier name. We left it out of the podcast on purpose. Speak it only if the sangh agrees.
+    [part 00, line 20, film 0:00] "Today he is मुनि श्री एक सौ आठ समत्व सागर ..."
+        How he is to be addressed on screen and in narration is still open (Appendix D).
+    [part 00, line 21, film 0:00] "He was born in जबलपुर, in central India, into an ..."
+        Jabalpur: only the weak web page (a Wikipedia user page) says this. Not confirmed.
+    [part 00, line 22, film 0:00] "He took initiation from आचार्य श्री एक सौ आठ विशुद्ध ..."
+        His guru: only the same weak page says this. The talk's opening honours several acharyas, which does not prove it. Appendix D does not ask about it.
+    [part 00, line 25, film 0:00] "And thousands of people follow him."
+        "Thousands of people": no number and no source.
+    [part 00, line 26, film 0:00] "Under his inspiration runs an initiative called Wonderful Jainism — ..."
+        The name Wonderful Jainism is checked (the Google Play listing of the app). "Under his inspiration" is the film's wording.
+    [part 07, line 9, film 25:24] "He is not a priest. He performs no ceremonies, collects ..."
+        "No phone. No social media": a deduction from the Digambar rule, not a sourced statement about him. The prologue also shows a live online session.
+    [part 07, line 26, film 27:36] "And three or four times a year, he pulls out ..."
+        Appendix D: reconfirm how often keshlonch happens.
+    [part 07, line 36, film 27:36] "And inside that day, he gives a minimum of three ..."
+        "A minimum of three hours" of swadhyaya: not in our notes. Confirm with the sangh.
+    [part 08, line 4, film 30:35] "At this moment, across India, approximately six hundred दिगंबर मुनि ..."
+        Appendix D: reconfirm the count of munis close to the recording date.
+
+  DOCTRINE AND WORDING
+    [part 04, line 30, film 14:21] "The word for that knowing is उपयोग — and it ..."
+        Upayoga is knowing (jnana) and perceiving (darshana), the two kinds in Tattvartha Sutra 2.8 and 2.9. "Feeling" is not one of them. The film itself says "endless perception" a few lines later.
+    [part 06, line 13, film 21:19] "There is not one line in Jain philosophy that says ..."
+        An absolute claim ("not one line"). The texts also call human birth rare, because only a human can reach moksha. Ask the sangh to confirm the sentence.
+    [part 07, line 25, film 27:36] "He does not bathe. He sleeps on bare ground, without ..."
+        The rule is to rest only on the earth or on a wooden pallet (Wikipedia, "Digambara monk"). "Bare ground, without bedding" may be too absolute.
+    [part 07, line 34, film 27:36] "Confessed to nobody. Forgiven by nobody. Just seen, admitted, and ..."
+        Daily pratikraman is private self-review, but serious lapses are told to the Acharya (alochana), who gives the penance. "Confessed to nobody" may need the word "daily". Ask the sangh.
+    [part 11, line 20, film 48:05] "Restraint. Austerity. Letting go. Owning nothing. And self-control."
+        The tenth virtue, brahmacharya, appears as "self-control". Our talks teach it as living in the self (Brahma = the ātmā), and "Restraint" (sanyam) is already the sixth. Wikipedia's Digambara monk page calls it perfect celibacy. A wording choice for the sangh.
+    [part 12, line 9, film 50:04] "The whole of it is cut into Jain temples in ..."
+        "Five words": Parasparopagraho jivanam is two words (Tattvartha Sutra 5.21, the motto on the Jain emblem of 1975).
+
+  HISTORY AND SOURCES
+    [part 02, line 24, film 3:53] "वीरचंद राघवजी गांधी. In his twenties. He had never left ..."
+        Checked on Wikipedia ("Virchand Gandhi"): born 25 Aug 1864, so 29 at the Parliament in 1893; a lawyer; Acharya Atmaramji could not travel overseas and sent him. The same page calls Atmaramji Svetambar. The film says "Digambar throughout", so the sangh may want to know.
+    [part 02, line 26, film 3:53] "An American newspaper reported that of all the Eastern scholars ..."
+        This one HAS a source: the Buffalo Courier (quoted on the same Wikipedia page).
+    [part 02, line 28, film 3:53] "An Englishman named Herbert Warren was in that audience."
+        Herbert Warren: Wikipedia says he studied Jainism under Gandhi and published a book on his lectures. It does not say he sat in the Chicago audience, or that he "went home and stopped eating meat". Confirm where and how he heard Gandhi.
+    [part 02, line 31, film 3:53] "That is the entire missionary history of this religion. One ..."
+        "That is the entire missionary history of this religion": an absolute claim a historian can challenge.
+    [part 03, line 29, film 7:20] "His daughter ब्राह्मी, tradition says, was given the knowledge of ..."
+        The film states Rishabhdev's son Bharat as the source of the country's name as plain fact. Other traditions derive the name differently. The sentence before it says "tradition says"; this one does not.
+    [part 04, line 13, film 12:39] "And two more that no other philosophy on earth has ..."
+        "No other philosophy on earth has ever named": an absolute claim.
+    [part 06, line 34, film 23:18] "Jainism has never sent a missionary anywhere. It has never ..."
+        "Not one war has been fought in its name": an absolute claim.
+    [part 09, line 42, film 34:59] "There is no record of Jains burning anyone's books, destroying ..."
+        "There is no record of Jains burning anyone's books ...": an absolute claim.
+    [part 10, line 31, film 43:15] "The renunciation never travelled. No दिगंबर मुनि has ever left ..."
+        "No Digambar muni has ever left India": not verified.
+    [part 10, line 34, film 43:15] "To meet the Buddha, you go to a text, or ..."
+        "To meet the Buddha, you go to a text, or a temple ...": Buddhist monks are alive today too. Foreign viewers may object.
+    [part 08, line 18, film 32:33] "But the moment to film, if you only ever see ..."
+        "But the moment to film, if you only ever see one, is this one." sounds like a note to the crew, not narration. It is spoken as written. Decide whether to cut it.
+
+THE AGRA CUT (Appendix C, about 34 minutes)
+  Use parts: 00, 01, 02, 04, 06, 07, 08, 10, 12  (prologue, opening, chapters 1, 3, 5, 6, 7, 9, 11).
+  That is 4421 words, about 29:23 of voice at 2.58 words a second and about 34:19 at 2.2.
+  Appendix C says to trim the Zimmer passage in chapter 1: part 02, lines 13 and 14 ("Others went further." to "That argument is still running.").
+  Held back for the long version: chapters 2, 4, 8 and 10 (parts 03, 05, 09, 11).
+
+CARDS NOT VOICED (they are on screen only)
+  film 0:00 (part 00): MUNI SHRI 108 SAMATVA SAGAR JI MAHARAJ
+  film 0:00 (part 00): Digambar Jain muni
+  film 0:00 (part 00): Formerly a software engineer in the United States
+  film 0:00 (part 01): THE LAST LIVING CIVILIZATION
+  film 9:27 (part 03): “I did not conquer the world. I conquered myself.”   <- no source. Appendix E drops an unsourced Kalam quote for the same reason.
+  film 18:00 (part 05): “Every soul can become the highest soul.”
+  film 51:04 (part 12): “Civilizations are remembered for what they built.
+  film 51:04 (part 12): This one may be remembered for what it refused to take.”
+  The two lines the narrator introduces, Micchami dukkadam and Parasparopagraho jivanam, are spoken (part 11 and part 12).
+
+CHECKS RUN
+  Layout check on all 13 files: 0 problems (title line, blank line, label, direction, one pause tag at the end, no brackets,
+  digits or curly quotes in the spoken text, every line under 800 characters).
+  Word-for-word check against the film text: 467 of 467 lines identical once the Devanagari words are set aside.
+  Latin-letter word list read through: no Hindi, Sanskrit or Pali word is left in Latin letters.
+  These came from a one-off script that is not saved in the project. The project's check_script.py is made for the podcast
+  (it rejects the label Narrator and the word "today"), so it was not used. If you edit the files, ask me to run the checks again.
