@@ -128,3 +128,13 @@ VERSION LOG
                Gone! Heh. You destroyed it. Such strength, you know!". Playful plus the soft "Heh." stays on the funny beats (the actual "Heh."
                only on the match and the milk reveal), and the tender/grave lines stay calm. Six lines changed from the playful version.
                Re-check 0 FAIL, 0 WARN. Backup of the playful version in 4-tools\_logs\ep06-script-playful-*.txt. Still not rendered.
+ video         the mix-pass script was rendered in VoiceStudio (ep06.mp3, 875.2 s = 14:35, host Harry) and the main video was built from it:
+               ep06-inner-science-video.mp4, 1920x1080, 24 fps, 875.2 s, -17.8 LUFS, true peak -1.5 dBFS, mono AAC. Main video only: the user joins his
+               own intro and outro, so no -final file exists. ep06-captions.srt is timed to the main video (add his intro length for YouTube).
+               Picture "Spiritual Podcast Conversation in Warm Studio.png" (Muniraj left, Harry right); the two earlier pictures ("Monk and
+               Interviewer Under Pink Drapes", "Mindful Dialogue in the Studio") are no longer used. Layout as he asked: names bottom-left
+               (JAIN MONK / Muni Shri Samatva Sagar Ji) and bottom-right (HOST / Harry, US flag), XL captions bottom middle (lines capped at
+               820 px so they fit between the two name pills), gold waveform on the round side table, the 10 deck slides (88 percent of the time).
+               369 caption cues, 0 with two speakers; worst early start 0.58 s. Whisper dropped the openings of three Harry lines on this audio;
+               patched (23 words), no line needed re-rendering. The slide-screen ghost of the bottom-left name pill was a PIL alpha of 235 on the
+               compact bar panel of the slide layouts; it is now 255 and the layout is forced opaque. Nothing committed.

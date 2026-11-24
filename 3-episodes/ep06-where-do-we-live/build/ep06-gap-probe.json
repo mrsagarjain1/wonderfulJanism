@@ -1,683 +1,296 @@
 [
  {
-  "a": 192.8,
-  "b": 196.3,
+  "a": 112.5,
+  "b": 117.3,
   "segments": [
    {
-    "start": 191.3,
-    "end": 197.0,
-    "text": "vanished actually vanished. So grief is partly a mistake about what was lost. In a way, yes.",
-    "avg_logprob": -0.266,
-    "no_speech_prob": 0.053,
+    "start": 111.0,
+    "end": 112.74,
+    "text": "It drops one form and takes another.",
+    "avg_logprob": -0.399,
+    "no_speech_prob": 0.147,
     "words": [
      {
-      "start": 191.3,
-      "end": 191.48,
-      "word": "vanished",
-      "p": 0.18
+      "start": 111.0,
+      "end": 111.08,
+      "word": "It",
+      "p": 0.24
      },
      {
-      "start": 191.48,
-      "end": 192.3,
-      "word": "actually",
-      "p": 0.6
-     },
-     {
-      "start": 192.3,
-      "end": 192.84,
-      "word": "vanished.",
-      "p": 1.0
-     },
-     {
-      "start": 193.02,
-      "end": 193.36,
-      "word": "So",
-      "p": 0.73
-     },
-     {
-      "start": 193.36,
-      "end": 193.78,
-      "word": "grief",
-      "p": 0.85
-     },
-     {
-      "start": 193.78,
-      "end": 194.04,
-      "word": "is",
-      "p": 1.0
-     },
-     {
-      "start": 194.04,
-      "end": 194.4,
-      "word": "partly",
-      "p": 1.0
-     },
-     {
-      "start": 194.4,
-      "end": 194.58,
-      "word": "a",
-      "p": 1.0
-     },
-     {
-      "start": 194.58,
-      "end": 194.86,
-      "word": "mistake",
-      "p": 1.0
-     },
-     {
-      "start": 194.86,
-      "end": 195.22,
-      "word": "about",
-      "p": 1.0
-     },
-     {
-      "start": 195.22,
-      "end": 195.42,
-      "word": "what",
-      "p": 1.0
-     },
-     {
-      "start": 195.42,
-      "end": 195.58,
-      "word": "was",
-      "p": 1.0
-     },
-     {
-      "start": 195.58,
-      "end": 195.88,
-      "word": "lost.",
-      "p": 1.0
-     },
-     {
-      "start": 196.14,
-      "end": 196.4,
-      "word": "In",
-      "p": 0.96
-     },
-     {
-      "start": 196.4,
-      "end": 196.52,
-      "word": "a",
-      "p": 1.0
-     },
-     {
-      "start": 196.52,
-      "end": 196.66,
-      "word": "way,",
-      "p": 1.0
-     },
-     {
-      "start": 196.74,
-      "end": 197.0,
-      "word": "yes.",
-      "p": 0.99
-     }
-    ]
-   }
-  ]
- },
- {
-  "a": 505.9,
-  "b": 508.9,
-  "segments": [
-   {
-    "start": 504.4,
-    "end": 505.94,
-    "text": "of the endless Akash.",
-    "avg_logprob": -0.562,
-    "no_speech_prob": 0.085,
-    "words": [
-     {
-      "start": 504.4,
-      "end": 504.5,
-      "word": "of",
-      "p": 0.43
-     },
-     {
-      "start": 504.5,
-      "end": 504.56,
-      "word": "the",
+      "start": 111.08,
+      "end": 111.18,
+      "word": "drops",
       "p": 0.99
      },
      {
-      "start": 504.56,
-      "end": 504.88,
-      "word": "endless",
-      "p": 0.88
-     },
-     {
-      "start": 504.88,
-      "end": 505.94,
-      "word": "Akash.",
-      "p": 0.77
-     }
-    ]
-   }
-  ]
- },
- {
-  "a": 718.2,
-  "b": 721.0,
-  "segments": [
-   {
-    "start": 716.7,
-    "end": 722.36,
-    "text": "to never live bound again learned from your own experience not from a book from my",
-    "avg_logprob": -0.232,
-    "no_speech_prob": 0.392,
-    "words": [
-     {
-      "start": 716.7,
-      "end": 717.1,
-      "word": "to",
-      "p": 0.74
-     },
-     {
-      "start": 717.1,
-      "end": 717.36,
-      "word": "never",
-      "p": 1.0
-     },
-     {
-      "start": 717.36,
-      "end": 717.64,
-      "word": "live",
-      "p": 0.98
-     },
-     {
-      "start": 717.64,
-      "end": 717.9,
-      "word": "bound",
-      "p": 0.99
-     },
-     {
-      "start": 717.9,
-      "end": 718.18,
-      "word": "again",
-      "p": 1.0
-     },
-     {
-      "start": 718.18,
-      "end": 718.8,
-      "word": "learned",
-      "p": 0.1
-     },
-     {
-      "start": 718.8,
-      "end": 719.1,
-      "word": "from",
-      "p": 1.0
-     },
-     {
-      "start": 719.1,
-      "end": 719.32,
-      "word": "your",
-      "p": 1.0
-     },
-     {
-      "start": 719.32,
-      "end": 719.6,
-      "word": "own",
-      "p": 1.0
-     },
-     {
-      "start": 719.6,
-      "end": 720.04,
-      "word": "experience",
-      "p": 1.0
-     },
-     {
-      "start": 720.04,
-      "end": 721.16,
-      "word": "not",
-      "p": 0.97
-     },
-     {
-      "start": 721.16,
-      "end": 721.46,
-      "word": "from",
-      "p": 1.0
-     },
-     {
-      "start": 721.46,
-      "end": 721.58,
-      "word": "a",
-      "p": 1.0
-     },
-     {
-      "start": 721.58,
-      "end": 721.82,
-      "word": "book",
-      "p": 1.0
-     },
-     {
-      "start": 721.82,
-      "end": 722.22,
-      "word": "from",
-      "p": 0.97
-     },
-     {
-      "start": 722.22,
-      "end": 722.36,
-      "word": "my",
-      "p": 0.96
-     }
-    ]
-   }
-  ]
- },
- {
-  "a": 783.7,
-  "b": 785.7,
-  "segments": [
-   {
-    "start": 782.2,
-    "end": 787.12,
-    "text": "here we'll open that next that's the one i'd most want answered we're walking through all of it",
-    "avg_logprob": -0.222,
-    "no_speech_prob": 0.044,
-    "words": [
-     {
-      "start": 782.2,
-      "end": 782.38,
-      "word": "here",
-      "p": 0.19
-     },
-     {
-      "start": 782.38,
-      "end": 783.06,
-      "word": "we'll",
-      "p": 0.76
-     },
-     {
-      "start": 783.06,
-      "end": 783.24,
-      "word": "open",
-      "p": 1.0
-     },
-     {
-      "start": 783.24,
-      "end": 783.4,
-      "word": "that",
-      "p": 1.0
-     },
-     {
-      "start": 783.4,
-      "end": 783.7,
-      "word": "next",
-      "p": 0.99
-     },
-     {
-      "start": 783.7,
-      "end": 784.16,
-      "word": "that's",
-      "p": 0.93
-     },
-     {
-      "start": 784.16,
-      "end": 784.26,
-      "word": "the",
-      "p": 1.0
-     },
-     {
-      "start": 784.26,
-      "end": 784.44,
+      "start": 111.18,
+      "end": 111.52,
       "word": "one",
-      "p": 1.0
-     },
-     {
-      "start": 784.44,
-      "end": 784.64,
-      "word": "i'd",
-      "p": 0.94
-     },
-     {
-      "start": 784.64,
-      "end": 784.82,
-      "word": "most",
-      "p": 1.0
-     },
-     {
-      "start": 784.82,
-      "end": 785.06,
-      "word": "want",
-      "p": 1.0
-     },
-     {
-      "start": 785.06,
-      "end": 785.4,
-      "word": "answered",
       "p": 0.99
      },
      {
-      "start": 785.4,
-      "end": 786.18,
-      "word": "we're",
-      "p": 0.97
-     },
-     {
-      "start": 786.18,
-      "end": 786.42,
-      "word": "walking",
-      "p": 1.0
-     },
-     {
-      "start": 786.42,
-      "end": 786.72,
-      "word": "through",
-      "p": 1.0
-     },
-     {
-      "start": 786.72,
-      "end": 786.92,
-      "word": "all",
-      "p": 1.0
-     },
-     {
-      "start": 786.92,
-      "end": 787.06,
-      "word": "of",
-      "p": 1.0
-     },
-     {
-      "start": 787.06,
-      "end": 787.12,
-      "word": "it",
-      "p": 0.98
-     }
-    ]
-   }
-  ]
- },
- {
-  "a": 838.2,
-  "b": 844.8,
-  "segments": [
-   {
-    "start": 836.7,
-    "end": 840.22,
-    "text": "and how is the road ahead decided let me say it back before we close",
-    "avg_logprob": -0.229,
-    "no_speech_prob": 0.152,
-    "words": [
-     {
-      "start": 836.7,
-      "end": 836.96,
-      "word": "and",
-      "p": 0.72
-     },
-     {
-      "start": 836.96,
-      "end": 837.1,
-      "word": "how",
-      "p": 0.97
-     },
-     {
-      "start": 837.1,
-      "end": 837.26,
-      "word": "is",
-      "p": 0.96
-     },
-     {
-      "start": 837.26,
-      "end": 837.38,
-      "word": "the",
-      "p": 0.99
-     },
-     {
-      "start": 837.38,
-      "end": 837.62,
-      "word": "road",
-      "p": 0.97
-     },
-     {
-      "start": 837.62,
-      "end": 837.82,
-      "word": "ahead",
-      "p": 0.98
-     },
-     {
-      "start": 837.82,
-      "end": 838.24,
-      "word": "decided",
-      "p": 0.98
-     },
-     {
-      "start": 838.24,
-      "end": 838.64,
-      "word": "let",
-      "p": 0.1
-     },
-     {
-      "start": 838.64,
-      "end": 838.84,
-      "word": "me",
-      "p": 1.0
-     },
-     {
-      "start": 838.84,
-      "end": 839.04,
-      "word": "say",
-      "p": 1.0
-     },
-     {
-      "start": 839.04,
-      "end": 839.16,
-      "word": "it",
-      "p": 1.0
-     },
-     {
-      "start": 839.16,
-      "end": 839.36,
-      "word": "back",
-      "p": 1.0
-     },
-     {
-      "start": 839.36,
-      "end": 839.72,
-      "word": "before",
-      "p": 1.0
-     },
-     {
-      "start": 839.72,
-      "end": 839.92,
-      "word": "we",
-      "p": 1.0
-     },
-     {
-      "start": 839.92,
-      "end": 840.22,
-      "word": "close",
-      "p": 1.0
-     }
-    ]
-   },
-   {
-    "start": 840.86,
-    "end": 846.02,
-    "text": "nothing is ever destroyed it only changes form the one who leaves at death",
-    "avg_logprob": -0.229,
-    "no_speech_prob": 0.152,
-    "words": [
-     {
-      "start": 840.84,
-      "end": 841.1,
-      "word": "nothing",
-      "p": 0.95
-     },
-     {
-      "start": 841.1,
-      "end": 841.38,
-      "word": "is",
-      "p": 1.0
-     },
-     {
-      "start": 841.38,
-      "end": 841.66,
-      "word": "ever",
-      "p": 1.0
-     },
-     {
-      "start": 841.66,
-      "end": 842.24,
-      "word": "destroyed",
-      "p": 1.0
-     },
-     {
-      "start": 842.24,
-      "end": 842.72,
-      "word": "it",
-      "p": 0.99
-     },
-     {
-      "start": 842.72,
-      "end": 842.98,
-      "word": "only",
-      "p": 1.0
-     },
-     {
-      "start": 842.98,
-      "end": 843.5,
-      "word": "changes",
-      "p": 1.0
-     },
-     {
-      "start": 843.5,
-      "end": 843.96,
+      "start": 111.52,
+      "end": 111.88,
       "word": "form",
       "p": 1.0
      },
      {
-      "start": 843.96,
-      "end": 844.86,
-      "word": "the",
-      "p": 0.98
+      "start": 111.88,
+      "end": 112.3,
+      "word": "and",
+      "p": 0.95
      },
      {
-      "start": 844.86,
-      "end": 845.02,
-      "word": "one",
-      "p": 1.0
-     },
-     {
-      "start": 845.02,
-      "end": 845.22,
-      "word": "who",
-      "p": 1.0
-     },
-     {
-      "start": 845.22,
-      "end": 845.54,
-      "word": "leaves",
+      "start": 112.3,
+      "end": 112.48,
+      "word": "takes",
       "p": 0.99
      },
      {
-      "start": 845.54,
-      "end": 845.74,
-      "word": "at",
-      "p": 0.91
-     },
-     {
-      "start": 845.74,
-      "end": 846.02,
-      "word": "death",
-      "p": 1.0
+      "start": 112.48,
+      "end": 112.74,
+      "word": "another.",
+      "p": 0.99
      }
     ]
    }
   ]
  },
  {
-  "a": 880.5,
-  "b": 885.1,
+  "a": 344.8,
+  "b": 348.2,
   "segments": [
    {
-    "start": 879.0,
-    "end": 880.68,
-    "text": "And what can change where you're headed?",
-    "avg_logprob": -0.449,
-    "no_speech_prob": 0.076,
+    "start": 344.1,
+    "end": 344.98,
+    "text": "Space itself.",
+    "avg_logprob": -0.383,
+    "no_speech_prob": 0.331,
     "words": [
      {
-      "start": 879.0,
-      "end": 879.34,
-      "word": "And",
-      "p": 0.33
+      "start": 344.1,
+      "end": 344.66,
+      "word": "Space",
+      "p": 0.51
      },
      {
-      "start": 879.34,
-      "end": 879.46,
-      "word": "what",
+      "start": 344.66,
+      "end": 344.98,
+      "word": "itself.",
       "p": 0.97
+     }
+    ]
+   },
+   {
+    "start": 345.34,
+    "end": 348.34,
+    "text": "I'd point up and say the sky, the blue.",
+    "avg_logprob": -0.383,
+    "no_speech_prob": 0.331,
+    "words": [
+     {
+      "start": 345.34,
+      "end": 345.54,
+      "word": "I'd",
+      "p": 0.91
      },
      {
-      "start": 879.46,
-      "end": 879.64,
-      "word": "can",
-      "p": 0.99
-     },
-     {
-      "start": 879.64,
-      "end": 880.12,
-      "word": "change",
+      "start": 345.54,
+      "end": 345.76,
+      "word": "point",
       "p": 1.0
      },
      {
-      "start": 880.12,
-      "end": 880.3,
-      "word": "where",
-      "p": 0.97
+      "start": 345.76,
+      "end": 345.98,
+      "word": "up",
+      "p": 1.0
      },
      {
-      "start": 880.3,
-      "end": 880.46,
-      "word": "you're",
-      "p": 0.82
+      "start": 345.98,
+      "end": 346.14,
+      "word": "and",
+      "p": 1.0
      },
      {
-      "start": 880.46,
-      "end": 880.68,
-      "word": "headed?",
+      "start": 346.14,
+      "end": 346.38,
+      "word": "say",
+      "p": 1.0
+     },
+     {
+      "start": 346.38,
+      "end": 346.82,
+      "word": "the",
+      "p": 0.35
+     },
+     {
+      "start": 346.82,
+      "end": 347.08,
+      "word": "sky,",
+      "p": 1.0
+     },
+     {
+      "start": 347.36,
+      "end": 347.98,
+      "word": "the",
+      "p": 0.99
+     },
+     {
+      "start": 347.98,
+      "end": 348.34,
+      "word": "blue.",
       "p": 1.0
      }
     ]
    },
    {
-    "start": 880.98,
-    "end": 883.36,
-    "text": "Boliye, Mahavir Bhagwan ki Jai.",
-    "avg_logprob": -0.449,
-    "no_speech_prob": 0.076,
+    "start": 348.58,
+    "end": 349.36,
+    "text": "That blue.",
+    "avg_logprob": -0.383,
+    "no_speech_prob": 0.331,
     "words": [
      {
-      "start": 880.98,
-      "end": 881.34,
-      "word": "Boliye,",
-      "p": 0.58
+      "start": 348.58,
+      "end": 348.86,
+      "word": "That",
+      "p": 0.98
      },
      {
-      "start": 881.36,
-      "end": 882.58,
-      "word": "Mahavir",
-      "p": 0.79
+      "start": 348.86,
+      "end": 349.36,
+      "word": "blue.",
+      "p": 0.98
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "a": 400.5,
+  "b": 402.6,
+  "segments": [
+   {
+    "start": 399.0,
+    "end": 400.78,
+    "text": "Akash, you can't grab it.",
+    "avg_logprob": -0.212,
+    "no_speech_prob": 0.398,
+    "words": [
+     {
+      "start": 399.0,
+      "end": 399.42,
+      "word": "Akash,",
+      "p": 0.8
      },
      {
-      "start": 882.58,
-      "end": 882.92,
-      "word": "Bhagwan",
-      "p": 0.77
+      "start": 399.44,
+      "end": 400.0,
+      "word": "you",
+      "p": 0.97
      },
      {
-      "start": 882.92,
-      "end": 883.08,
-      "word": "ki",
-      "p": 0.7
+      "start": 400.0,
+      "end": 400.36,
+      "word": "can't",
+      "p": 0.99
      },
      {
-      "start": 883.08,
-      "end": 883.36,
-      "word": "Jai.",
-      "p": 0.81
+      "start": 400.36,
+      "end": 400.54,
+      "word": "grab",
+      "p": 1.0
+     },
+     {
+      "start": 400.54,
+      "end": 400.78,
+      "word": "it.",
+      "p": 1.0
+     }
+    ]
+   },
+   {
+    "start": 400.84,
+    "end": 401.84,
+    "text": "So it's not up there.",
+    "avg_logprob": -0.212,
+    "no_speech_prob": 0.398,
+    "words": [
+     {
+      "start": 400.84,
+      "end": 401.04,
+      "word": "So",
+      "p": 0.95
+     },
+     {
+      "start": 401.04,
+      "end": 401.24,
+      "word": "it's",
+      "p": 0.95
+     },
+     {
+      "start": 401.24,
+      "end": 401.42,
+      "word": "not",
+      "p": 1.0
+     },
+     {
+      "start": 401.42,
+      "end": 401.62,
+      "word": "up",
+      "p": 1.0
+     },
+     {
+      "start": 401.62,
+      "end": 401.84,
+      "word": "there.",
+      "p": 1.0
+     }
+    ]
+   },
+   {
+    "start": 402.08,
+    "end": 403.74,
+    "text": "It's the room we're already in.",
+    "avg_logprob": -0.212,
+    "no_speech_prob": 0.398,
+    "words": [
+     {
+      "start": 402.08,
+      "end": 402.5,
+      "word": "It's",
+      "p": 1.0
+     },
+     {
+      "start": 402.5,
+      "end": 402.6,
+      "word": "the",
+      "p": 1.0
+     },
+     {
+      "start": 402.6,
+      "end": 402.9,
+      "word": "room",
+      "p": 1.0
+     },
+     {
+      "start": 402.9,
+      "end": 403.2,
+      "word": "we're",
+      "p": 0.99
+     },
+     {
+      "start": 403.2,
+      "end": 403.48,
+      "word": "already",
+      "p": 1.0
+     },
+     {
+      "start": 403.48,
+      "end": 403.74,
+      "word": "in.",
+      "p": 1.0
      }
     ]
    }

@@ -1,265 +1,120 @@
 {
- "remove": [
-  [
-   458.1,
-   458.14
-  ]
- ],
+ "remove": [],
  "add": [
   {
-   "start": 193.02,
-   "end": 193.36,
-   "word": "So"
+   "start": 112.8,
+   "end": 113.4,
+   "word": "That's"
   },
   {
-   "start": 193.36,
-   "end": 193.78,
-   "word": "grief"
+   "start": 113.4,
+   "end": 113.44,
+   "word": "the"
   },
   {
-   "start": 193.78,
-   "end": 194.04,
-   "word": "is"
+   "start": 113.44,
+   "end": 113.72,
+   "word": "law"
   },
   {
-   "start": 194.04,
-   "end": 194.4,
-   "word": "partly"
+   "start": 113.72,
+   "end": 113.88,
+   "word": "of"
   },
   {
-   "start": 194.4,
-   "end": 194.58,
-   "word": "a"
+   "start": 113.88,
+   "end": 114.3,
+   "word": "conservation."
   },
   {
-   "start": 194.58,
-   "end": 194.86,
-   "word": "mistake"
+   "start": 114.76,
+   "end": 115.4,
+   "word": "Almost"
   },
   {
-   "start": 194.86,
-   "end": 195.22,
-   "word": "about"
+   "start": 115.4,
+   "end": 115.86,
+   "word": "word"
   },
   {
-   "start": 195.22,
-   "end": 195.42,
-   "word": "what"
+   "start": 115.86,
+   "end": 116.12,
+   "word": "for"
   },
   {
-   "start": 195.42,
-   "end": 195.58,
-   "word": "was"
+   "start": 116.12,
+   "end": 116.44,
+   "word": "word."
   },
   {
-   "start": 195.58,
-   "end": 195.88,
-   "word": "lost."
+   "start": 345.34,
+   "end": 345.54,
+   "word": "I'd"
   },
   {
-   "start": 457.54,
-   "end": 458.14,
-   "word": "So"
+   "start": 345.54,
+   "end": 345.76,
+   "word": "point"
   },
   {
-   "start": 506.1,
-   "end": 506.36,
-   "word": "that"
-  },
-  {
-   "start": 506.36,
-   "end": 506.56,
-   "word": "part"
-  },
-  {
-   "start": 506.56,
-   "end": 506.86,
-   "word": "even"
-  },
-  {
-   "start": 506.86,
-   "end": 507.34,
-   "word": "physics"
-  },
-  {
-   "start": 507.34,
-   "end": 507.7,
-   "word": "backs"
-  },
-  {
-   "start": 507.7,
-   "end": 508.02,
+   "start": 345.76,
+   "end": 345.98,
    "word": "up"
   },
   {
-   "start": 718.18,
-   "end": 718.8,
-   "word": "learned"
+   "start": 345.98,
+   "end": 346.14,
+   "word": "and"
   },
   {
-   "start": 718.8,
-   "end": 719.1,
-   "word": "from"
-  },
-  {
-   "start": 719.1,
-   "end": 719.32,
-   "word": "your"
-  },
-  {
-   "start": 719.32,
-   "end": 719.6,
-   "word": "own"
-  },
-  {
-   "start": 719.6,
-   "end": 720.04,
-   "word": "experience"
-  },
-  {
-   "start": 783.7,
-   "end": 784.16,
-   "word": "that's"
-  },
-  {
-   "start": 784.16,
-   "end": 784.26,
-   "word": "the"
-  },
-  {
-   "start": 784.26,
-   "end": 784.44,
-   "word": "one"
-  },
-  {
-   "start": 784.44,
-   "end": 784.64,
-   "word": "i'd"
-  },
-  {
-   "start": 784.64,
-   "end": 784.82,
-   "word": "most"
-  },
-  {
-   "start": 784.82,
-   "end": 785.06,
-   "word": "want"
-  },
-  {
-   "start": 785.06,
-   "end": 785.4,
-   "word": "answered"
-  },
-  {
-   "start": 838.24,
-   "end": 838.64,
-   "word": "let"
-  },
-  {
-   "start": 838.64,
-   "end": 838.84,
-   "word": "me"
-  },
-  {
-   "start": 838.84,
-   "end": 839.04,
+   "start": 346.14,
+   "end": 346.38,
    "word": "say"
   },
   {
-   "start": 839.04,
-   "end": 839.16,
-   "word": "it"
-  },
-  {
-   "start": 839.16,
-   "end": 839.36,
-   "word": "back"
-  },
-  {
-   "start": 839.36,
-   "end": 839.72,
-   "word": "before"
-  },
-  {
-   "start": 839.72,
-   "end": 839.92,
-   "word": "we"
-  },
-  {
-   "start": 839.92,
-   "end": 840.22,
-   "word": "close"
-  },
-  {
-   "start": 840.84,
-   "end": 841.1,
-   "word": "nothing"
-  },
-  {
-   "start": 841.1,
-   "end": 841.38,
-   "word": "is"
-  },
-  {
-   "start": 841.38,
-   "end": 841.66,
-   "word": "ever"
-  },
-  {
-   "start": 841.66,
-   "end": 842.24,
-   "word": "destroyed"
-  },
-  {
-   "start": 842.24,
-   "end": 842.72,
-   "word": "it"
-  },
-  {
-   "start": 842.72,
-   "end": 842.98,
-   "word": "only"
-  },
-  {
-   "start": 842.98,
-   "end": 843.5,
-   "word": "changes"
-  },
-  {
-   "start": 843.5,
-   "end": 843.96,
-   "word": "form"
-  },
-  {
-   "start": 843.96,
-   "end": 844.86,
+   "start": 346.38,
+   "end": 346.82,
    "word": "the"
   },
   {
-   "start": 880.98,
-   "end": 881.34,
-   "word": "Boliye,"
+   "start": 346.82,
+   "end": 347.08,
+   "word": "sky,"
   },
   {
-   "start": 881.36,
-   "end": 882.58,
-   "word": "Mahavir"
+   "start": 347.36,
+   "end": 347.98,
+   "word": "the"
   },
   {
-   "start": 882.58,
-   "end": 882.92,
-   "word": "Bhagwan"
+   "start": 347.98,
+   "end": 348.34,
+   "word": "blue."
   },
   {
-   "start": 882.92,
-   "end": 883.08,
-   "word": "ki"
+   "start": 400.84,
+   "end": 401.04,
+   "word": "So"
   },
   {
-   "start": 883.08,
-   "end": 883.36,
-   "word": "Jai."
+   "start": 401.04,
+   "end": 401.24,
+   "word": "it's"
+  },
+  {
+   "start": 401.24,
+   "end": 401.42,
+   "word": "not"
+  },
+  {
+   "start": 401.42,
+   "end": 401.62,
+   "word": "up"
+  },
+  {
+   "start": 401.62,
+   "end": 401.84,
+   "word": "there."
   }
  ]
 }

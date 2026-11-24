@@ -54,7 +54,7 @@ SCENE_LINES = [
 # XL captions, centred low; PIL 58 px measures what libass draws at Arial Bold 64.
 CAPTION_POS = (960, 1005)
 CAPTION_FONT = ImageFont.truetype(r"C:\Windows\Fonts\arialbd.ttf", 58)
-MAX_LINE_PX = 1150
+MAX_LINE_PX = 820       # fit the gap between the bottom-corner pills (each 474 px wide at x48 and x1398)
 
 
 def probe_duration(path):
@@ -273,14 +273,17 @@ def make_slide_layouts():
             "pad=1550:865:(ow-iw)/2:(oh-ih)/2:color=0x090615,"
             "drawbox=x=0:y=0:w=iw:h=ih:color=0xDDBB74:t=3[fg];"
             "[bg][fg]overlay=(W-w)/2:40,"
-            "drawbox=x=0:y=906:w=iw:h=174:color=0x0B0716@0.97:t=fill,"
+            "drawbox=x=0:y=906:w=iw:h=174:color=0x0B0716:t=fill,"
             "drawbox=x=0:y=902:w=iw:h=3:color=0xD5AA62@0.82:t=fill,format=rgba[out]"
         )
         call_ffmpeg(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", str(source), "-filter_complex", graph,
                      "-map", "[out]", "-frames:v", "1", str(target)])
         layout = Image.open(target).convert("RGBA")
-        ImageDraw.Draw(layout).rounded_rectangle(SLIDE_PANEL_BOX, 22, fill=(20, 11, 34, 235),
-                                                 outline=(235, 193, 101, 235), width=3)
+        # PIL draws RGBA values onto the pixels instead of blending them, so an alpha below 255 here leaves holes in the
+        # opaque layout and the podcast screen's bottom-left name pill shows through the panel (a faint ghost on slides).
+        ImageDraw.Draw(layout).rounded_rectangle(SLIDE_PANEL_BOX, 22, fill=(20, 11, 34, 255),
+                                                 outline=(235, 193, 101, 255), width=3)
+        layout.putalpha(255)            # a slide layout is a full-frame opaque picture; it must never be see-through
         layout.save(target)
 
 

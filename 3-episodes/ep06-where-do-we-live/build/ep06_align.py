@@ -123,7 +123,7 @@ def norm(token):
 
 
 TOKEN_RE = re.compile(r"[A-Za-z0-9]+(?:['\u2019\-][A-Za-z0-9]+)*(?:[.,?!:;]+)?")
-LINE_RE = re.compile(r"^\s*(Adam|Muniraj)\s*:\s*(.*)$")
+LINE_RE = re.compile(r"^\s*(Harry|Muniraj)\s*:\s*(.*)$")
 
 
 def parse_script():

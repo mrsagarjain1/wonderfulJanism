@@ -1,11 +1,12 @@
 # -*- coding: utf-8 -*-
-"""Build the 1920x1080 podcast base frame from the temple courtyard conversation image (1672x941, 16:9)."""
+"""Build the 1920x1080 podcast base frame from the ep06 studio picture (1672x941, 16:9): Muniraj on the left behind the
+carved desk, Harry on the right in the armchair, the lotus wall and the round side table between them."""
 from pathlib import Path
 
 from PIL import Image, ImageEnhance
 
 ROOT = Path(__file__).resolve().parents[1]
-SRC = ROOT / "Monk and Interviewer Under Pink Drapes.png"
+SRC = ROOT / "Spiritual Podcast Conversation in Warm Studio.png"
 DST = ROOT / "build" / "base-frame.png"
 
 img = Image.open(SRC).convert("RGB")

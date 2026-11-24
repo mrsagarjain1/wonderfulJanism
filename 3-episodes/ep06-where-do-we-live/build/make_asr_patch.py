@@ -2,10 +2,11 @@
 """Build build\\ep06-asr-patch.json: the words Whisper's piece-wise pass left out of ep06.mp3.
 
 Why: faster-whisper decodes a 10 s piece in windows. When the first sentence of a piece is short, the
-decoder stops after it and the rest of the piece comes back empty. On ep06 the first pass dropped the
-openings of five quiet Adam lines and the Hindi sign-off. probe_gaps_ep06.py transcribed those stretches
-again with context and the text is real, clean speech (word probabilities mostly 0.9 to 1.0), so the words
-are patched in here. No line needed re-rendering.
+decoder stops after it and the rest of the piece comes back empty. On the re-rendered ep06.mp3 (875.2 s, host
+Harry) the first pass dropped the openings of three quiet Harry lines (23 words in all). probe_gaps_ep06.py
+transcribed those stretches again with context and the text is real, clean speech (word probabilities mostly 0.9 to
+1.0), so the words are patched in here. No line needed re-rendering. These windows belong to THIS audio: after
+another re-render, run audit_ep06.py, probe whatever it flags and rebuild KEEP.
 
 Each KEEP entry takes the probe words that start and end inside a window; REMOVE drops first-pass words.
 ep06_align.parse_asr() applies the patch. Run after probe_gaps_ep06.py:
@@ -18,21 +19,16 @@ BUILD = Path(__file__).resolve().parent
 
 # (probe file, probe range start a, keep window lo, hi, what it holds)
 KEEP = [
-    ("ep06-gap-probe.json",   192.8, 193.00, 195.90, "Adam 25: So grief is partly a mistake about what was lost."),
-    ("ep06-gap-probe-b.json", 506.3, 506.05, 508.05, "Adam 63 opener: That part even physics backs up"),
-    ("ep06-gap-probe.json",   718.2, 718.15, 720.10, "Adam 88 opener: Learned from your own experience"),
-    ("ep06-gap-probe.json",   783.7, 783.68, 785.45, "Adam 98: That's the one I'd most want answered."),
-    ("ep06-gap-probe.json",   838.2, 838.20, 844.90, "Adam 106 opener: Let me say it back ... changes form. The"),
-    ("ep06-gap-probe.json",   880.5, 880.95, 883.40, "Muniraj 110: Boliye, Mahavir Bhagwan ki jai."),
+    ("ep06-gap-probe-c.json", 113.0, 112.75, 116.50, "Harry 16 opener: That's the law of conservation, almost word for word"),
+    ("ep06-gap-probe.json",   344.8, 345.20, 348.40, "Harry 45: I'd point up and say, the sky. The blue."),
+    ("ep06-gap-probe.json",   400.5, 400.80, 401.90, "Harry 51 opener: So it's not up there."),
 ]
 # first-pass words that start inside these windows are dropped
 REMOVE = [
-    (458.10, 458.14),      # "Oh," that Whisper put at 458.12 s; the voice says "So" at 457.54-458.14 s
 ]
 
 # (word, start, end, who and why): from the voice map, one character = 20 ms
 MANUAL = [
-    ("So", 457.54, 458.14, "Muniraj, 7:37: 'So Akash is a real substance' (Whisper heard 'Oh,' 0.6 s late; the voice is on 457.54-458.14 s)"),
 ]
 
 

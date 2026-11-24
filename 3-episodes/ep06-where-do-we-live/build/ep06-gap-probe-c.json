@@ -1,0 +1,71 @@
+[
+ {
+  "a": 113.0,
+  "b": 117.2,
+  "segments": [
+   {
+    "start": 112.8,
+    "end": 116.44,
+    "text": "That's the law of conservation. Almost word for word.",
+    "avg_logprob": -0.157,
+    "no_speech_prob": 0.777,
+    "words": [
+     {
+      "start": 112.8,
+      "end": 113.4,
+      "word": "That's",
+      "p": 0.91
+     },
+     {
+      "start": 113.4,
+      "end": 113.44,
+      "word": "the",
+      "p": 1.0
+     },
+     {
+      "start": 113.44,
+      "end": 113.72,
+      "word": "law",
+      "p": 0.98
+     },
+     {
+      "start": 113.72,
+      "end": 113.88,
+      "word": "of",
+      "p": 1.0
+     },
+     {
+      "start": 113.88,
+      "end": 114.3,
+      "word": "conservation.",
+      "p": 1.0
+     },
+     {
+      "start": 114.76,
+      "end": 115.4,
+      "word": "Almost",
+      "p": 1.0
+     },
+     {
+      "start": 115.4,
+      "end": 115.86,
+      "word": "word",
+      "p": 1.0
+     },
+     {
+      "start": 115.86,
+      "end": 116.12,
+      "word": "for",
+      "p": 0.96
+     },
+     {
+      "start": 116.12,
+      "end": 116.44,
+      "word": "word.",
+      "p": 1.0
+     }
+    ]
+   }
+  ]
+ }
+]

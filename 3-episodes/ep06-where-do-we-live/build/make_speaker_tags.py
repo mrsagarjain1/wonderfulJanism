@@ -1,12 +1,10 @@
-"""Name tags for the ep05 video (podcast screen only; the slide screens cover them).
+"""Name tags for the ep06 video (podcast screen only; the slide screens cover them).
 
-One row along the top of the picture, one tag above each person:
-  Lina (left)   flag + 'HOST' / 'Lina'
-  Muniraj (centre)  'JAIN MONK' / 'Muni Shri Samatva Sagar Ji'
-  Harry (right) flag + 'HOST' / 'Harry'
-Same pill style as ep04 (dark navy, gold border, spaced gold role line, white name). All three tags are always
+Two pills at the bottom corners (user: names bottom-left and bottom-right):
+  Muniraj (bottom-left)   'JAIN MONK' / 'Muni Shri Samatva Sagar Ji'
+  Harry   (bottom-right)  US flag + 'HOST' / 'Harry'
+Same pill style as ep04 (dark navy, gold border, spaced gold role line, white name). Both tags are always
 shown at full opacity: the still base frame cannot show who is talking, so the tags stay neutral.
-The picture's desk fills the bottom centre, so the ep04 position (bottom corners) is not available here.
 
 Writes build\\video-assets\\tags.png (full-frame, transparent). The render lays it over the base frame.
 
@@ -30,7 +28,7 @@ TRACKING = 3                    # px between role letters, for the spaced-caps l
 PAD_X, PAD_Y, LINE_GAP = 26, 13, 6
 ROLE_LINE, NAME_LINE = 24, 38
 PILL_H = PAD_Y + ROLE_LINE + LINE_GAP + NAME_LINE + PAD_Y
-TOP_Y = 34
+BOTTOM_Y = 980                  # pills at the bottom corners (user: names bottom-left and bottom-right)
 MARGIN_X = 48
 
 
@@ -77,24 +75,22 @@ def natural_width(role, name, with_flag):
     return int(PAD_X + max(role_w, name_w) + PAD_X)
 
 
-TAGS = [  # (role, name, flag): Muniraj on the left of the picture, Adam on the right
+TAGS = [  # (role, name, flag): Muniraj on the left of the picture, Harry on the right
     ("JAIN MONK", "Muni Shri Samatva Sagar Ji", False),
-    ("HOST", "Adam", True),
+    ("HOST", "Harry", True),
 ]
 PILL_W = max(natural_width(*t) for t in TAGS)
-MUNI_CENTRE_X = 410             # Muniraj's head and torso sit around x 330-520 of the 1920 frame
-ADAM_CENTRE_X = 1640            # Adam's head sits around x 1530-1720
 
 
 def main():
-    muni, adam = (draw_pill(role, name, flag, PILL_W) for role, name, flag in TAGS)
+    muni, harry = (draw_pill(role, name, flag, PILL_W) for role, name, flag in TAGS)
     strip = Image.new("RGBA", (1920, 1080), (0, 0, 0, 0))
-    muni_x = max(MARGIN_X, MUNI_CENTRE_X - PILL_W // 2)
-    adam_x = min(1920 - MARGIN_X - PILL_W, ADAM_CENTRE_X - PILL_W // 2)
-    strip.alpha_composite(muni, (muni_x, TOP_Y))
-    strip.alpha_composite(adam, (adam_x, TOP_Y))
+    muni_x = MARGIN_X
+    harry_x = 1920 - MARGIN_X - PILL_W
+    strip.alpha_composite(muni, (muni_x, BOTTOM_Y))
+    strip.alpha_composite(harry, (harry_x, BOTTOM_Y))
     strip.save(ASSETS / "tags.png")
-    print(f"pill={PILL_W}x{PILL_H}; tags at y={TOP_Y}: Muniraj x={muni_x}, Adam x={adam_x}")
+    print(f"pill={PILL_W}x{PILL_H}; tags at y={BOTTOM_Y}: Muniraj x={muni_x}, Harry x={harry_x}")
 
 
 if __name__ == "__main__":

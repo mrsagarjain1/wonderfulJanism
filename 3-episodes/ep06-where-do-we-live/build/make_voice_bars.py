@@ -6,7 +6,7 @@ grayscale shape of the bars (white = bar) as a lossless 24 fps video; the render
 and lays it over the panel that make_ep06_assets.py draws.
 
 Geometry on the 1920x1080 frame:
-  podcast screen  PANEL_BOX / MASK_BOX      on the carved desk's top edge, just under Muniraj's microphone
+  podcast screen  PANEL_BOX / MASK_BOX      on the round side table between the two speakers
   slide screens   SLIDE_PANEL_BOX / SMALL_MASK_BOX  a compact copy at the left end of the caption band, because the
                   ep05 slides carry text at the bottom centre where the ep04 panel position would cover it
 
@@ -34,10 +34,11 @@ LEAD = 0.02              # look 20 ms ahead so the bars do not trail the voice
 LOW_HZ = 170
 HIGH_HZ = 5000
 
-# ep06 picture: the floor between Muniraj's desk (right end x 905) and Adam's microphone stand (x 1243-1290) is only
-# about 320 px wide, so the panel is narrower than ep05's (26 bars instead of 40) and sits in that gap, above the captions.
-PANEL_BOX = (926, 800, 1224, 872)    # x0, y0, x1, y1 of the gold-bordered panel (podcast screen)
-MASK_BOX = (941, 808, 268, 56)       # x, y, width, height of the bar layer (centre y=836)
+# ep06 studio picture ("Spiritual Podcast Conversation in Warm Studio"): the panel sits on the slatted body of the round
+# side table, in the centre gap between Muniraj's carved desk and Harry's armchair (table x 805-1215, body y 745-990),
+# 26 bars wide, above the caption zone (captions start at about y=935).
+PANEL_BOX = (859, 820, 1159, 892)    # x0, y0, x1, y1 of the gold-bordered panel (podcast screen)
+MASK_BOX = (874, 828, 270, 56)       # x, y, width, height of the bar layer (centre y=856)
 SLIDE_PANEL_BOX = (44, 972, 262, 1040)   # compact panel in the caption band (slide screens)
 SMALL_MASK_BOX = (59, 986, 188, 39)      # the bar layer scaled to 70 percent
 BAR_COUNT = 26

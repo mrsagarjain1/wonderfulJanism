@@ -1,6 +1,8 @@
 STYLE GUIDE: Inner Science scripts
-Reference script: 3-episodes\demo\script.txt (the user called it "perfect" after hearing the render).
-Every new script must read and sound like it. 4-tools\script\check_script.py tests most of these rules line by line.
+Reference scripts: 3-episodes\ep06-where-do-we-live\script.txt (one host; the Muniraj mood schema is in section 8) and
+3-episodes\ep05-who-sent-me-into-this-world\script.txt (two hosts). The earlier "demo" script the user called "perfect" has been
+removed, so these are the living models. Every new script must read and sound like them.
+4-tools\script\check_script.py tests most of these rules line by line.
 
 1. FILE LAYOUT
 - Plain .txt, UTF-8. First line "# Title", then a blank line, then one speaker turn per line:
@@ -8,7 +10,7 @@ Every new script must read and sound like it. 4-tools\script\check_script.py tes
 - Speaker labels must match the voice names in VoiceStudio. Episodes may use one host or two: Harry, Lina, or both; Muniraj is always
   the guest, voiced in the first person. If a label is renamed, change it throughout that episode.
 - "[pause 0.4s]" goes at the very end of a line, once. No other bracket tags: VoxCPM2 reads them aloud.
-- Every line starts with a (direction). Deliberate exception in the demo: Harry's line "ज्ञानी? Wise one? ..." has none.
+- Every line starts with a (direction). A line may deliberately carry none (check_script.py allows it); that is rare.
 - No brackets or parentheses inside the spoken text. Lines stay under 800 characters.
 - Sources, timecodes and decisions go in notes.txt (DO NOT IMPORT), never in script.txt.
 
@@ -23,7 +25,7 @@ Every new script must read and sound like it. 4-tools\script\check_script.py tes
             From episode 6 the palette also holds the lift words (bright and affirming, bright and emphatic, bright and pleased,
             musing then lit up, bright and strong) and the playful words (playful, lightly teasing, a knowing glint, wry, a soft
             chuckle). Section 8 is the full enthusiasm / playful / calm schema and says which line gets which.
-- A line may carry only the baseline (the स्त्री/श्री pun line in the demo does).
+- A line may carry only the baseline direction, with no extra mood (check_script.py allows it).
 - Avoid the word "teacher" in any direction: it pulls the voice toward lecturing.
 
 3. VOICE

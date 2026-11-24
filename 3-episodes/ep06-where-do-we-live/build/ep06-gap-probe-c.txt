@@ -1,0 +1,6 @@
+=== 113.00-117.20  (clip 112.80-117.40, rms 0.0862, auto language en p=0.60)
+  forced English:
+    [ 112.80- 116.44] lp=-0.157 nsp=0.78 | That's the law of conservation. Almost word for word.
+       That's(112.80-113.40,p0.91)  the(113.40-113.44,p1.0)  law(113.44-113.72,p0.98)  of(113.72-113.88,p1.0)  conservation.(113.88-114.30,p1.0)  Almost(114.76-115.40,p1.0)  word(115.40-115.86,p1.0)  for(115.86-116.12,p0.96)  word.(116.12-116.44,p1.0)
+  auto language:
+    [ 112.80- 116.44] lp=-0.157 | That's the law of conservation. Almost word for word.
