@@ -4,7 +4,7 @@ Do not feed this file to VoiceStudio.
 Rules: 1-guide\style-guide.txt. People and facts: 1-guide\people-and-facts.txt. Source map: 2-sources\rahasy-5\source-map.txt.
 Source: 2-sources\rahasy-5\transcript\rahasy-5-full-timed.txt (timecodes are [m:ss]). The talk is Part 5 of the webseries and continues
 directly from Part 4 (episode 5). The transcript is Whisper's Hindi, with many spelling errors.
-Host: Adam (new; solo). Muniraj never says the host's name or singles the host out. The title is a placeholder from the talk's Hindi title
+Host: Harry (solo). The user first used a new host named Adam for ep06, then relabelled the host Harry, so every "Adam" below means the host now labelled Harry. Muniraj now addresses the host by name a few times (comma-free, so it flows) as well as by ज्ञानी; the old "never says the host's name" rule was relaxed for this solo host. The title is a placeholder from the talk's Hindi title
 "हम कहां रहते हैं और इसे किसने बनाया"; say which title you used.
 
 FILES
@@ -90,7 +90,7 @@ THINGS TO CHECK BY EAR
 - 33:18-35:53: the वातवलय names (घनवात, घनोदधिवात, तनुवात) are clear enough in the ASR and match the standard three; verify spelling if shown.
 
 LAUGHS
-Two written "Hmm.": the "no edge" realization and the horoscope admission. Nowhere else; "smiling" stays in the direction mood only.
+Two written "Hmm.": the "no edge" realization and the horoscope admission. The user first asked for a "gentle smirk" (tone only), then changed it to a subtle LAUGH. VoxCPM2 has no laugh tag, so the audible laugh is a single soft "Heh." (the only token that passes check_script; "hehe" and a loud "Ha ha" stay rejected and banned). He approved "Gone. Heh. You destroyed it...". So the playful beats carry "a soft chuckle" in the direction, and an actual "Heh." sits on just the two funniest beats: the matchstick and the milk-factory reveal.
 
 VERSION LOG
  this session  source copied to 2-sources\rahasy-5 and transcribed in pieces (about 16 min of GPU, 401 blocks, 31,495 characters, 47:19).
@@ -100,3 +100,31 @@ VERSION LOG
  revision      the user's rule: Adam must not disagree on any topic. Two host lines were diverging (one asserted cosmic expansion, which the
                Muni doubts; one said the वातवलय cosmology and physics "part ways"). Both revised to support or stay neutral, and Muniraj's reply
                that said "hold them side by side" was adjusted to match. Re-check: 0 FAIL, 0 WARN.
+ mood pass     the user asked for enthusiasm and highs and lows in Muniraj's voice, "like a real conversation", with the laugh kept as a
+               gentle smirk and the address mixed "sometimes ज्ञानी sometimes Adam". All 76 Muniraj directions were remapped to an emotional
+               arc: teasing/bright on the match and the milk reveal, hushed and tender on death and the womb, bright and pleased on "Beautiful"
+               and the "no edge" aha, grave on the भाव lines, a rising bright call on the sign-off. The smirk lives only in the direction words
+               (a dry smirk, wry, playful, smiling); no written laugh; the two "Hmm." stay. A handful of "!" were added on real peaks
+               (Exactly!, Gone!, Beautiful!, आकाश is!, की जय!) and "..." on two hushes; the host (Adam) lines were left understated and
+               unchanged. check_script LOCKS the 4-token baseline "melodious, soulful, expressive voice, natural pace", so pace is NOT written
+               into the direction; the rise and fall ride on the mood words (up to 3) plus punctuation. Address relaxed for the solo host:
+               Muniraj now says "Adam" sometimes, comma-free so it flows (check_script FAILs a comma next to the host name in a Muniraj line),
+               e.g. "Listen closely Adam." and "You're right Adam."; ज्ञानी kept twice, in the flow. Final count: Adam 4, ज्ञानी 2. Re-check:
+               0 FAIL, 0 WARN. Pre-pass backup in 4-tools\_logs\ep06-script-premood-*.txt. Not rendered.
+ playful pass  the user heard the enthusiasm version and said "muniraj voice do not have enthusiasm. make muniraj playful", and separately
+               "harry is host" (he relabelled Adam -> Harry himself in the open file). So every enthusiasm mood (bright, eager, animated,
+               emphatic, affirming, lit up, strong) became playful or warm-calm, and all five "!" were removed (Exactly., Gone., Beautiful.,
+               आकाश is., की जय.). The smirk became a soft chuckle, with an actual "Heh." kept on just two beats (the match and the milk
+               reveal). The sign-off is now "warm and devotional" with a period (calm, not a loud call). The highs and lows remain but inside a
+               monk's calm: gentle lifts on the playful beats, hushed/tender/grave on the serious ones, carried by the mood words plus "..." and
+               "?" (never "!"). The user approved the level from single test lines first. Host is Harry (Muniraj says Harry 4 times, comma-free;
+               ज्ञानी 2). Re-check 0 FAIL, 0 WARN. Backup of the enthusiasm version in 4-tools\_logs\ep06-script-enthusiasm-*.txt. Still NOT
+               rendered: the earlier VoiceStudio render, the main video and the podcast picture/thumbnail still use the old script and the "Adam"
+               name label, so they are stale and need redoing.
+ mix pass      the user then asked for "a mix of both enthusiasm and playful, with a subtle laugh", so the register now follows each line.
+               Enthusiasm (a bright lift, a "!") returns on five genuine peaks: "Exactly!" (after the sugar point), the milk build "None.
+               Always a living being." (bright and emphatic), "Beautiful!" (the blue-sky answer), the aha "That's just what आकाश is!", and
+               the sign-off बोलिए, महावीर भगवान की जय! (bright and strong). The match blends both: "(bright and playful, with a soft chuckle)
+               Gone! Heh. You destroyed it. Such strength, you know!". Playful plus the soft "Heh." stays on the funny beats (the actual "Heh."
+               only on the match and the milk reveal), and the tender/grave lines stay calm. Six lines changed from the playful version.
+               Re-check 0 FAIL, 0 WARN. Backup of the playful version in 4-tools\_logs\ep06-script-playful-*.txt. Still not rendered.

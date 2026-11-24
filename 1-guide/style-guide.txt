@@ -20,6 +20,9 @@ Every new script must read and sound like it. 4-tools\script\check_script.py tes
 - Muniraj:  (melodious, soulful, expressive voice, natural pace, <mood>)
             Up to three moods, all inside a monk's calm: warm, gentle, tender, grave, humble, smiling, pleased, amused, quiet.
             Never: laughing (write smiling), delighted (write pleased), angry, sarcastic, stern.
+            From episode 6 the palette also holds the lift words (bright and affirming, bright and emphatic, bright and pleased,
+            musing then lit up, bright and strong) and the playful words (playful, lightly teasing, a knowing glint, wry, a soft
+            chuckle). Section 8 is the full enthusiasm / playful / calm schema and says which line gets which.
 - A line may carry only the baseline (the स्त्री/श्री pun line in the demo does).
 - Avoid the word "teacher" in any direction: it pulls the voice toward lecturing.
 
@@ -30,6 +33,8 @@ Every new script must read and sound like it. 4-tools\script\check_script.py tes
   No fillers on one-line punchlines, verses, mantras, the grave passages, or the goodbye.
 - Laughs are plain text. In Lina episodes, most smiles stay in the direction and only a few audible beats use "Hmm." Episodes 1 and 2
   retain their accepted soft "Heh." / "Heh heh.". Never "Ha ha!" (too loud) and never "hehe" (it sounded awful on Muniraj in VoxCPM2).
+  From episode 6, a subtle Muniraj laugh is a single soft "Heh." on only the two or three funniest beats, with "a soft chuckle" in the
+  direction on the other playful beats (section 8). Still never "Ha ha!" and never "hehe".
 - No anger and no sarcasm from Muniraj. No opening bow line.
 - The host or hosts know almost nothing about Jainism. They are curious and lightly playful about their own ignorance, never about the
   teaching or the Muni. They react in short lines and never explain doctrine: Muniraj does, and corrects their guesses. With two hosts,
@@ -68,3 +73,43 @@ Every new script must read and sound like it. 4-tools\script\check_script.py tes
 - Commit to git before every round of edits, so the earlier version is in the history.
 - The user edits script.txt between turns: re-read the file before touching it, and leave his edits as he made them.
 - Never run the voice engine unless the user asks. Editing scripts and analysing a render he made are fine.
+
+8. MUNIRAJ MOOD SCHEMA  (the episode 6 model; the user approved it and asked to reuse it for every later episode)
+Muniraj's delivery is a MIX: the register follows what each line is doing, so the voice rises and falls like a real talk instead of
+sitting on one flat setting. Three registers, all still inside a monk's calm. Give every Muniraj line exactly one.
+
+  ENTHUSIASM  — a bright, genuine lift, on the few real peaks only: an emphatic affirmation, a moment of delight, an "aha", the
+      closing जयकार. Moods: bright and affirming, bright and emphatic, bright and pleased, musing then lit up, bright and strong.
+      These lines may end a sentence with "!" (allowed for Muniraj, never for a host). Keep it to about four to six lines an
+      episode, or it stops reading as a peak. ep06 examples: "Exactly!"; "...None. Always a living being."; "Beautiful!";
+      "That's just what आकाश is!"; the sign-off "बोलिए, महावीर भगवान की जय!"
+  PLAYFUL + a subtle laugh  — the light, teasing beats: a gentle joke, a wry aside, a mock-challenge. Moods: playful, lightly
+      teasing, a knowing glint, wry, a soft chuckle (or "with a soft chuckle"). The audible laugh is a single soft "Heh." written
+      into the spoken text, on ONLY the two or three funniest beats so it never turns repetitive; everywhere else the chuckle stays
+      in the direction. At most a rare "Hmm." as well. Never "hehe", never "Ha ha!". ep06 puts the "Heh." on the matchstick and the
+      milk-factory reveal, and keeps a chuckle on the feather, the blue sky, "a little sharper here", the garland and the drain.
+  CALM  — everything serious or tender: death, grief, the womb, a revelation, a verse, the grave lines, the close. Moods: warm,
+      gentle, tender, hushed, grave, quiet, reverent, measured, softening, reassuring. A hush trails on "..." and a rhetorical turn
+      uses "?"; no "!" here.
+
+A beat that is funny AND lifts can carry both (the blend line). ep06's matchstick:
+  Muniraj: (melodious, soulful, expressive voice, natural pace, bright and playful, with a soft chuckle) Gone! Heh. You destroyed it. Such strength, you know! My भगवान can't destroy one matchstick. And you destroyed it.
+
+What check_script.py enforces, so write with it, not against it:
+  - The direction ALWAYS opens with the exact baseline "melodious, soulful, expressive voice, natural pace". Pace is never written in;
+    the lift is carried by the mood word plus "!", and the hush by "..." plus the mood word.
+  - At most three moods after the baseline, and never a STRONG word: laughing, delighted, sarcastic, mocking, angry, annoyed,
+    shouting, excited. So write bright/pleased (not delighted/excited) and a soft chuckle/smiling (not laughing).
+  - A host name in a Muniraj line must be comma-free so it flows: "Listen closely Harry.", "You're right Harry."
+  - ज्ञानी sits inside its sentence with a word after it, never sentence-final, and no comma beside it.
+
+Host address: with a SOLO host (ep06, Harry) Muniraj mixes the host's name (comma-free, a few times) with ज्ञानी. With TWO hosts
+  (ep05) he names neither and stays generic (people, we, anyone) or ज्ञानी. The host (Harry or Lina) always stays understated; only
+  Muniraj carries the mix.
+
+To replicate on a new episode:
+  1. Write the script calm and faithful first; the content rules in sections 1 to 6 do not change.
+  2. Walk the Muniraj lines and tag each one ENTHUSIASM, PLAYFUL or CALM by what it is doing.
+  3. Set the direction and punctuation to match, keeping enthusiasm to the few true peaks and the "Heh." to the funniest two or three.
+  4. Render ONE test line of each new register and let the user judge before applying the whole pass (he tests by ear; the assistant cannot).
+  5. check_script.py 0 FAIL, list_words.py clean.
