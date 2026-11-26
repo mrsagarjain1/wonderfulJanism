@@ -1,0 +1,148 @@
+=== DO NOT IMPORT — reference / sources only ===
+Notes for episode 7, "Who Writes Your Future?": the whole relevant part of rahasy-6 in the talk's own order. For auditing.
+Do not feed this file to VoiceStudio.
+Rules: 1-guide\style-guide.txt. People and facts: 1-guide\people-and-facts.txt. Source map: 2-sources\rahasy-6\source-map.txt.
+Source: 2-sources\rahasy-6\transcript\rahasy-6-full-timed.txt (timecodes are [m:ss]). The talk is "भविष्य फल एवं उपाय भाग - 03"
+(Future results and remedies, Part 3) by Muni Shri Samatva Sagar Ji, 48:05. It answers the question episode 6 ended on: who decides
+your future, who keeps the account, and what can change it. The Muni's answer: not God, you do. The transcript is Whisper's Hindi, with
+many spelling errors.
+Host: Harry (solo), continuing from episode 6. Muniraj addresses him by name a few times (comma-free) and by ज्ञानी. The title is a
+placeholder from the talk's theme ("you write your own कुंडली"); say which title you used.
+
+FILES
+- script.txt .......... the script. One host, Harry, and Muniraj in first person. Follows the whole talk in its own order; keeps ALL of
+                        Muniraj's teaching (the user's instruction), and adds nothing from outside the talk EXCEPT the real-world science
+                        examples the user asked for (SCIENCE ADDED below), all spoken by Harry. Final check_script.py: 0 FAIL, 0 WARN.
+                        list_words.py clean. Not rendered.
+- audio\ .............. empty until the user renders it in VoiceStudio.
+
+WHERE EACH SECTION COMES FROM (script order = talk order; the user asked that none of Muniraj's teaching be reduced, so every distinct
+beat is kept; only the chant, the crowd banter, the named listeners, the day-specific lines and word-for-word repetition are cut)
+ 1. Welcome; one-line recap of episode 6's closing question; why does what happens to me happen; people run to the astrologer for their
+    कुंडली; the unseen-hand question; a real God would be all-knowing, all-powerful, full of करुणा ..... the host's opening plus 1:47-4:18
+ 2. No fear, no correction by harm: to fear God is to expect him angry, and an angry one cannot be the merciful one; a mother raises her
+    hand only when cruelty has entered her, so a God who set you right with pain would have to turn cruel, and he will not ...... 4:18-6:03
+ 3. The kindness puzzle: if God is all three, why does the devoted one still suffer while the one who bows to no one seems fine; if he
+    truly did it and loved his own, not one would carry a sorrow; so he is not the one doing it ............................. 6:03-8:25
+ 4. "May all beings be happy, may none ever fear": you pray it daily, yet you wound your own household; so the wish was never truly for all  8:25-11:00
+ 5. The mother: her love (वात्सल्य) plays no favourites (four children, shared evenly); even the lioness and the cat are tender to their
+    own young; a true mother never harms her own; and even a good mother who lets one become her favourite divides her heart ... 11:00-17:34
+ 6. So a father of all would favour no one; yet we cling to our group and fight over whose father he is; and a mother parts fighting
+    children and explains, she never punishes, nor does God ............................................................. 16:05-18:35
+ 7. Presence, not meddling: two men stop fighting the moment a powerful person walks up; near महावीर even snake and mongoose, cow and lion
+    are calm; God's power is a presence, not a meddling hand ............................................................. 17:56-20:30
+ 8. The hidden thing people call luck is पुण्य and पाप; who sent it, who controls it, who raises it and who lets it fall; God himself says
+    he is not the one, it is in your own hands .......................................................................... 20:30-21:52
+ 9. The potter and the clay: God says I am not the potter who shapes you; I too was clay once, pot, pitcher, bowl; who changed that clay   21:52-22:55
+10. Should I stop believing, and what does God actually do; the teacher and the marks: you can walk out with more marks than you wrote
+    only if the teacher cheats; so a God who raised your result for flattery would be a cheat, and he will not, he cannot rewrite it ... 23:25-25:21
+11. You fill your own book and read it back; good lines or bad, the pen is yours; God will not erase it ...................... 25:21-25:48
+12. God is a mirror (दर्पणवत): the जिनेंद्र said I did not make the things I see; fire does not heat me, your weeping does not move me ..... 25:48-27:00
+13. "We are all God's अंश (parts)" taken apart: your hand and eye are you; if one hand shoots a man, did God fire; a diseased finger makes
+    the whole man ill; so your faults would be God's; therefore you are स्वतंत्र, independent, not his part ............... 27:00-29:40
+14. The puppet (कठपुतली) refuted: a God above pulling strings would carry the blame for every wrong; the other दर्शन too say it follows
+    your own कर्म; and God is the purest soul there is (परम विशुद्ध), so to blame him is only my own ignorance ............ 29:40-32:40
+15. "It is all written above" refuted: the all-knowing one only knows; his केवल ज्ञान sees, it does not write or push; to think otherwise
+    makes God the puppeteer again; the pen proof, your own thought cannot lift a pen, so another's knowing cannot move your life ... 32:40-36:10
+16. So who runs the ups and downs of life (rich and poor, the easy life and the hard); not another, not God; it rests with you ..... 36:10-37:12
+17. The remedy (उपाय): the way to become परमात्मा that God himself showed, step free of the five wrongs, हिंसा, झूठ, चोरी, कुशील,
+    परिग्रह; most people never notice they are caught in them ............................................................ 37:12-37:49
+18. The broken-glass story: her foot broke your glass, you blamed her eyes; your foot broke her carefully-placed glass, you blamed the
+    spot; the blame flips with whose foot it was ........................................................................ 37:49-40:10
+19. Stop blaming: the one who felt it was you; let the habit of blame stop; once you see your own soul standing free, you see how the
+    आत्मा itself becomes परमात्मा; and whatever comes, do not curse God, the fault, when there is one, is my own ......... 40:10-41:30 and 47:03-47:26
+20. Close: I set out from your कुंडली and never reached it, on purpose; God did not draw it, keeps no account, his knowing wrote no line
+    of it, he asks only for your own पुरुषार्थ; the web series; each talk lifts a layer, the way a gift opens; something precious inside;
+    Jain and non-Jain welcome; what a प्रवचन is (it carries you to सत्य); the forward tease (who keeps the account, who wrote your कुंडली
+    before and who writes it now); sign-off बोलिए महावीर भगवान की जय ..................................................... 41:38-47:55
+
+SCIENCE ADDED (Harry only; NOT in the talk; added at the user's explicit request)
+Each is anchored to an example the Muni himself uses, named by its real principle, and spoken by the host so Muniraj's words stay faithful.
+ a. Maternal care across species, after the lioness and the cat with her kitten. Backs "even the fiercest are tender to their own young".
+    Accurate (parental care is seen across mammals, predators included). ~11:44-13:20.
+ b. A mirror reflects without changing, at दर्पणवत. Backs "sees all, moved by none": light bounces off and the glass itself neither warms
+    nor cools. Accurate. ~25:48-26:31.
+ c. Thought alone does not move matter, at the pen proof. Backs "knowing is not doing" (the all-knowing one's knowing does not cause your
+    परिणमन). A thought on its own moves nothing; you need a signal to the muscles and an actual push. Accurate. ~35:05-35:32.
+ d. The blame bias, at the glass story. Backs "we always blame the other": when I slip I fault the situation, when you slip I fault you
+    (the self-serving / actor-observer asymmetry). Accurate, well-established psychology. ~37:49-40:10.
+ DROPPED at the user's steer: a "order without a designer / self-organization" touch at the puppet, to avoid straying into creation and
+ evolution debates. The host raises no such point.
+
+THE HOST NEVER DISAGREES (the user's standing rule)
+- Harry's science only supports the teaching or stays neutral; he never contradicts, qualifies or corrects Muniraj anywhere.
+- The whole case that God is not the doer of your fate is in MUNIRAJ's voice. Harry only reacts and reflects. The "problem of evil" (the
+  kindness puzzle, section 3) is argued by Muniraj, never raised by Harry as a challenge to God.
+- No claim that science proves or disproves God or the soul. Science is used only to echo the Muni's own everyday examples.
+
+LEFT OUT ON PURPOSE (the user confirmed: cut the chant and crowd banter, do NOT reduce Muniraj's teaching, a repeated line is told once)
+- 0:00-1:47: the Navkar chant and the invocation (Kundkund, Samantabhadra, Virag Sagar, Vishuddh Sagar, the Jinvani). Standing choice;
+  ASR garbled; includes the 1:41-1:47 gap.
+- Crowd banter: "how many of you have used a match", "are you following, something is landing", "wake up", the aside about PhD students
+  versus a class. Not teaching.
+- Listener names and direct address (मनोज पंडे जी, संजीव, नवीन जी, सनत भैया, खाला जी and others): generalised to "you" / "someone".
+- Day-specific words: कल (yesterday / tomorrow) -> "last time" / "next"; "दो-तीन दिन से" -> "these past talks"; "आज" avoided entirely
+  (check_script.py bans "today").
+- Word-for-word repetition only: where the Muni says the same line several times over (the God-attributes loop, the "no edge of blame"
+  ladder, the glass story's echoes), it is told once. Every DISTINCT teaching, argument and analogy is kept.
+- NOW RESTORED (were trimmed in the first, shorter draft; the user asked for them back): the no-fear / correction-by-harm argument (sec 2),
+  the "may all beings be happy" passage (sec 4), the favourite-child-divides-the-heart point and the mother-parts-and-explains point
+  (secs 5-6), the who-sent-and-controls-पुण्य questions (sec 8), the should-I-stop-believing bridge and the teacher-and-marks analogy
+  (sec 10), God-is-परम-विशुद्ध / blaming-is-my-ignorance (sec 14), and how the आत्मा itself becomes परमात्मा (sec 19).
+
+DOCTRINE RESTORED / TO VERIFY (the user audits every claim)
+- दर्पणवत (mirror-like) परमात्मा; the जिनेंद्र "sees but is unmoved, did not make what he sees": the standard Digambara ज्ञायक view (the Muni
+  opened by honouring Kundkund). Verify phrasing against Samayasar / Niyamsar if ever quoted verbatim; the script paraphrases, quotes nothing.
+- केवल ज्ञान knows but does NOT cause परवस्तु का परिणमन; each substance is स्वतंत्र, कण-कण independent. Core Jain doctrine. Accurate.
+- Non-creationism: God is not the कर्ता of the world or of your fate. Matches Jainism (no creator God). The episode never says "there is no
+  God"; it says God does not control your fate.
+- The way to become परमात्मा is freedom from the five पाप: हिंसा, झूठ, चोरी, कुशील, परिग्रह (the Muni's exact five; कुशील = misuse of the
+  senses / unchastity, परिग्रह = possessiveness). Accurate.
+- "We are not God's अंश": refutes the view that the जीव is a part of God/ब्रह्म; the Jain view is that each जीव is a separate, independent
+  dravya. Accurate.
+- The teacher-and-marks argument makes the Jain point that devotion cannot buy a changed result from a detached God; it matches "he is
+  mirror-like, he does not do". Faithful to the talk (24:00-25:21).
+- प्रवचन = प्रकृष्ट वचन, words that lead to सत्य, spoken by the आप्त (the जिनेंद्र सर्वज्ञ). Kept as an idea; the term आप्त itself is left out
+  to hold the term count down.
+
+CARE POINTS (sensitive)
+- The womb passage (13:20-14:32): the Muni's point is that even the fiercest mother is tender to her own, and a mother who destroys her
+  unborn has failed to conquer her वासना and lost her nature. Rendered as ONE gentle line ("A true mother never harms her young; if one
+  ever turns on her own, something in her has broken") WITHOUT the graphic detail. Say if you want it sharper, softer, or removed.
+- The God material stays REVERENT: the Muni affirms the परमात्मा is supreme and mirror-like; he refutes only the idea that God CONTROLS
+  your fate, and says plainly "don't blame God; the fault is my own ignorance." The script keeps that ("He's the one soul with no wrong in
+  him. The fault, when there is one, is my own").
+- The sect point (people favour their own group and fight over it): rendered as the Muni's logic (a father of all would favour no one; we
+  fight over whose father he is), not aimed at any particular religion.
+- "One hand shoots a man": kept briefly because it is the Muni's own image for the "parts of God" argument.
+
+LAUGHS
+Three soft "Heh." on the funniest beats, as in episode 6: the "parts of God" line (one hand shoots, who fired, God did, Heh), the glass you
+smash with your own foot (Heh), and the youngsters binge-watching a web series (Heh). Everywhere else the playfulness stays in the direction
+("a knowing glint", "playful", "with a soft chuckle", "lightly teasing", "wry"). Never "hehe", never "Ha ha".
+
+MOOD (the Section 8 schema, carried over from ep06)
+Enthusiasm with a "!" on the genuine peaks only: "the snake and the mongoose sat together!"; "Exactly! ... स्वतंत्र, independent"; "No one
+would hang that on God!"; "There it is!" (after the pen proof); "something precious waits in there ज्ञानी ...!"; and the two-part sign-off "बोलिए,
+महावीर भगवान की जय! आचार्य श्री विशुद्ध सागर जी महाराज की जय!". Playful plus the soft chuckle on the teasing beats. Calm, tender or grave on the mother, the womb line, the mirror,
+"don't curse God" and the close. Numbers from check_script.py: Muniraj 82 lines, avg 24.3 words, fillers 39%, Harry named 4 times and ज्ञानी
+4 times, host lines understated. 0 FAIL, 0 WARN.
+
+VERSION LOG
+ this session  source audio "भविष्य फल एवं उपाय भाग - 03" (the exact Downloads path the user gave) copied to 2-sources\rahasy-6 and
+               transcribed in pieces by 4-tools\ingest\transcribe_pieces.py (826 s of GPU, 3.5x realtime, 299 pieces, 434 blocks, 31,024
+               characters, 48:05). transcript\rahasy-6-check.txt flags 22 uncertain pieces, all in the opening chant that is cut, plus the
+               Muni's natural repetitions; nothing in the used material needed a re-transcribe. First draft written, host Harry (solo),
+               Muniraj in the ep06 enthusiasm / playful / calm mix. check_script.py 0 FAIL, 0 WARN. ~1,962 words, about 12.7 min.
+ full-teaching  the user asked that the chant and crowd banter stay cut but that NONE of Muniraj's teaching be reduced, and that a repeated
+ pass          line be told once. The trimmed beats were restored (see LEFT OUT -> NOW RESTORED): no-fear/correction-by-harm, the "all
+               beings" prayer, the favourite-child and parts-not-punishes points, the who-sent/controls-पुण्य questions, the
+               should-I-stop-believing bridge and the teacher-and-marks analogy, God-is-परम-विशुद्ध, and how the आत्मा becomes परमात्मा.
+               Harry reactions were added so no speaker runs more than four lines. Re-check 0 FAIL, 0 WARN; list_words.py clean. Now ~2,529
+               words, about 16.3 min (ep06 was ~2,337 words, 14:35). The pre-pass (shorter) version is backed up in
+               4-tools\_logs\ep07-script-v1-compressed-*.txt. Not rendered.
+ sign-off      the user added a second जयकार to the close in the open file, "आचार्य श्री विशुद्ध सागर जी महाराज की जय". Checked: spelling
+               and doctrine are right (Vishuddh Sagar Ji is the Acharya honoured at the start of these talks; a jay to Lord Mahavir then to
+               the Acharya is the proper close). Added the matching closing "!" so both calls read bright and strong. Made the two-part jay
+               the standing close for NEW episodes (episode 7 on) in 1-guide\style-guide.txt, sections 6 and 8; episodes 1 to 6 keep the
+               one-line jay unless re-rendered. check_script.py 0 FAIL, 0 WARN.

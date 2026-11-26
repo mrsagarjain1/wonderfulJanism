@@ -1,0 +1,73 @@
+SOURCE MAP: rahasy-6
+The talk: "भविष्य फल एवं उपाय भाग - 03" (Future results and remedies, Part 3), by Muni Shri Samatva Sagar Ji, 48 min 05 s
+(audio\rahasy-6-original.mp3, copied from the exact Downloads path the user gave this session; the source file name carries the date
+10 09 25 and "जैन मुनि प्रवचन LIVE Wonderful Jainism Channel"). This is Part 3 of the "भविष्य फल एवं उपाय" sub-series. It is a different
+sub-series from rahasy-1 to rahasy-5 (the "रहस्यमयी Webseries" Part 1 to Part 5), but it continues the SAME thread episode 6 ended on:
+how your गति is decided, who keeps the account (लिखा-जोखा), and what can change where you are headed.
+Use transcript\rahasy-6-full-timed.txt ([m:ss] at the start of each line) or rahasy-6-full.srt. Made in pieces of about 10 s by
+4-tools\ingest\transcribe_pieces.py (826 s of GPU, 3.5x realtime, 434 blocks, 31,024 characters); transcript\rahasy-6-check.txt lists
+uncertain pieces (22 flagged, all in the opening chant that is cut, plus the Muni's natural repetitions). No digital silence in the file;
+one 6 s gap at 1:41-1:47 inside the invocation.
+
+The whole talk is ONE episode: 3-episodes\ep07-who-writes-your-future. It has one host, Harry. The numbers in brackets are the section
+numbers in that episode's notes.txt. The user asked that none of Muniraj's teaching be reduced, so every distinct beat is kept; only the
+chant, the crowd banter, the named listeners, the day-specific lines and word-for-word repetition are cut. The spine: who decides your
+future is NOT God, it is you; the remedy is your own effort, freedom from the five wrongs, and writing your own कुंडली.
+
+  0:00-1:47    Navkar chant and invocation (Kundkund, Samantabhadra, Virag Sagar,
+               Vishuddh Sagar, the Jinvani) ........................................ not used (standing choice; ASR garbled; 1:41-1:47 gap)
+  1:47-4:18    Recap: why does what happens to me happen; people run to the
+               astrologer for their कुंडली; is there an unseen hand; if it is God,
+               is he all-knowing, all-powerful, full of करुणा ...................... ep07 (1)
+  4:18-6:03    God sees and knows all; no need to fear him (fear expects anger, and
+               anger is not mercy); a mother strikes only when cruelty enters, so
+               God would not set you right by harming you .......................... ep07 (2)
+  6:03-8:25    The kindness puzzle: if God is all three, why does the devotee still
+               suffer and the non-believer prosper; so God is not the doer ......... ep07 (3)
+  8:25-11:00   You pray "may all beings be happy" yet give sorrow at home; so the
+               wish was never truly for all ........................................ ep07 (4)
+ 11:00-17:34   The mother: the sweetest bond (वात्सल्य); the lioness and the cat
+               tender to their young; the cruel exception; four children treated
+               alike; even a good mother who keeps a favourite divides her heart ... ep07 (5)
+ 16:05-18:35   A father of all would favour no sect; we fight over whose father he
+               is; a mother parts fighting children and explains, she never
+               punishes, and nor does God .......................................... ep07 (6)
+ 17:56-20:30   God's mere presence settles a quarrel (the collector, the minister);
+               near महावीर natural enemies sit calm; his power is his presence ..... ep07 (7)
+ 20:30-21:52   Luck is पुण्य and पाप; who sent them, who controls them, who raises
+               and lowers them; God says I am not the one, it is in your own hands   ep07 (8)
+ 21:52-22:55   The potter and the clay: God says I am not the potter who shapes you;
+               I too was clay that changed, pot, pitcher, bowl; who changed it ..... ep07 (9)
+ 23:25-25:21   Should I stop believing, and what does God do; the teacher and the
+               marks, more marks than you wrote need a cheating teacher, so a God
+               who changed your result would be a cheat, and he will not ........... ep07 (10)
+ 25:21-25:48   You write your own book and read it back; God will not erase it ...... ep07 (11)
+ 25:48-27:00   God is दर्पणवत, a mirror: the जिनेंद्र said I did not make what I see;
+               fire does not heat me, your weeping does not move me ................ ep07 (12)
+ 27:00-29:40   "We are all God's अंश" refuted: your hand and eye are you; if one hand
+               shoots, did God fire; a diseased finger makes the whole man ill; so
+               you are स्वतंत्र, not his part ...................................... ep07 (13)
+ 29:40-32:40   The कठपुतली (puppet): a puppeteer God would own every wrong; the other
+               दर्शन too say it follows your own कर्म; God is परम विशुद्ध, so to
+               blame him is only my own ignorance .................................. ep07 (14)
+ 32:40-36:10   "It is all written in केवल ज्ञान" refuted: the Kevali only knows, he
+               does not write or push; believing otherwise makes him the puppeteer
+               again; the pen proof, your thought cannot lift a pen ................ ep07 (15)
+ 36:10-37:12   So who runs the varied world, rich and poor, wise and ignorant; not
+               another, not God, that would blame God .............................. ep07 (16)
+ 37:12-37:49   The remedy: become परमात्मा the way God showed, free of the five
+               wrongs, हिंसा, झूठ, चोरी, कुशील, परिग्रह; most never notice them .... ep07 (17)
+ 37:49-40:10   The broken-glass story: her foot, you blamed her; your foot, you blamed
+               the spot; the blame flips with whose foot it was .................... ep07 (18)
+ 40:10-41:30   We hand the whole weight of our sorrow to the other; but who felt it
+               was you; once the soul stands free, the आत्मा becomes परमात्मा ..... ep07 (19)
+ 41:38-43:44   Bridge: I began from your कुंडली and have not reached it; God did not
+               make it, keeps no account, his केवल ज्ञान wrote no line of it; he asks
+               only for your own पुरुषार्थ; the web-series curiosity .............. ep07 (20)
+ 43:44-45:54   The gift that opens layer by layer; something precious inside; I will
+               give it to everyone, Jain and non-Jain ............................. ep07 (20)
+ 45:54-47:03   What प्रवचन means: it is about your own life; whatever carries you to
+               सत्य is प्रवचन; the सत्य-knower is the आप्त, the जिनेंद्र सर्वज्ञ .... ep07 (20)
+ 47:03-47:55   Close: when trouble comes, do not curse God; we will learn how we make
+               and refine our own life, how we write our own कुंडली, who wrote it
+               before and who writes it now; sign-off बोलिए महावीर भगवान की जय ..... ep07 (19, 20)

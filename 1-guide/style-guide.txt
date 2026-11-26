@@ -69,6 +69,10 @@ removed, so these are the living models. Every new script must read and sound li
   Later episodes open with a short "welcome back" (two or three lines).
 - Every episode ends with a host saying "Let's continue the conversation in episode N of Inner Science, where we talk about <topic>",
   then a short summary of that topic.
+- After that line, Muniraj closes with the जयकार, a bright and strong two-part call:
+  "बोलिए, महावीर भगवान की जय! आचार्य श्री विशुद्ध सागर जी महाराज की जय!" (victory to Lord Mahavir, then to Acharya Vishuddh Sagar Ji
+  Maharaj, the Acharya honoured in these talks' invocation). This two-part जय is the standing close for every NEW episode (episode 7 on).
+  Episodes 1 to 6 were rendered with the shorter one-line "बोलिए, महावीर भगवान की जय!" and stay as they are unless re-rendered.
 
 7. BEFORE CALLING A SCRIPT FINAL
 - check_script.py (0 FAIL), list_words.py (no Hindi in Latin letters).
@@ -84,7 +88,7 @@ sitting on one flat setting. Three registers, all still inside a monk's calm. Gi
       closing जयकार. Moods: bright and affirming, bright and emphatic, bright and pleased, musing then lit up, bright and strong.
       These lines may end a sentence with "!" (allowed for Muniraj, never for a host). Keep it to about four to six lines an
       episode, or it stops reading as a peak. ep06 examples: "Exactly!"; "...None. Always a living being."; "Beautiful!";
-      "That's just what आकाश is!"; the sign-off "बोलिए, महावीर भगवान की जय!"
+      "That's just what आकाश is!"; the two-part sign-off "बोलिए, महावीर भगवान की जय! आचार्य श्री विशुद्ध सागर जी महाराज की जय!" (section 6)
   PLAYFUL + a subtle laugh  — the light, teasing beats: a gentle joke, a wry aside, a mock-challenge. Moods: playful, lightly
       teasing, a knowing glint, wry, a soft chuckle (or "with a soft chuckle"). The audible laugh is a single soft "Heh." written
       into the spoken text, on ONLY the two or three funniest beats so it never turns repetitive; everywhere else the chuckle stays
