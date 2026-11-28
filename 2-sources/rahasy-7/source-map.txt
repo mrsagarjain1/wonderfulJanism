@@ -1,0 +1,71 @@
+SOURCE MAP: rahasy-7
+The talk: "आखिर कौन चला रहा है संसार" (After all, who is running the world), by Muni Shri Samatva Sagar Ji, 45 min 16 s
+(audio\rahasy-7-original.mp3, copied from the exact Downloads path the user gave this session; the source file name carries
+"रहस्यमयी"). This is the रहस्यमयी Webseries thread (the Muni calls his series निमेष and jokes about a "web series"). It opens
+mid-stream, with no chant, and recaps BOTH episode 6 (रहस्यमयी Part 5: nothing is made or destroyed, the six substances, आकाश
+and where we live, the cow and its unseen power) AND episode 7 (भविष्य फल Part 3: God does not write your fate, your भाव do),
+so it sits directly after episode 7. The spine: who is running this whole संसार, the wheel of it? Not God. YOU are, through your
+भाव and your actions, each with its own fruit; the wheel of birth across the four गति has turned since beginningless time, and the
+responsibility is entirely yours; the remedy is to choose good actions, keep good company, and work to step off the wheel.
+
+Use transcript\rahasy-7-full-timed.txt ([m:ss] at the start of each line) or rahasy-7-full.srt. Made in pieces of about 10 s by
+4-tools\ingest\transcribe_pieces.py (764 s of GPU, 3.6x realtime, 389 blocks, 29,111 characters); transcript\rahasy-7-check.txt
+lists 24 uncertain pieces, all the Muni's natural repetition plus Whisper's low-confidence flags; nothing in the used material was
+lost. No digital silence in the file, no gap of 6 s or more between blocks.
+
+The whole talk is ONE episode: 3-episodes\ep08-who-keeps-the-wheel-turning. It has one host, Harry. The numbers in brackets are
+the section numbers in that episode's notes.txt. The user asked (from episode 7 on) that none of Muniraj's teaching be reduced, so
+every distinct beat is kept; only the crowd banter, the named/local asides, the day-and-month lines and word-for-word repetition
+are cut.
+
+  0:00-1:20    Recap: I was never made; nothing new is built and nothing destroyed;
+               six substances make the संसार; so how does it keep running? ......... ep08 (1)
+  1:20-3:20    Visitors marvel that it "runs on God's trust"; we raise fine systems
+               outside but leave the inside a mess; who is the real maker ........... ep08 (1)
+  3:20-5:29    It felt as if I was kept bound (परतंत्र), and the bound one struggles
+               to break free; recap of where we live (आकाश, वातवलय, लोकाकाश), the
+               expanding-universe / "it is just nature" question (episode 6 ground) . ep08 (1, recap, mostly left to ep06)
+  5:29-6:33    The responsibility is mine; the cow's milk needs an unseen spark, so
+               there is a जीव; where does it live, why am I here ................... ep08 (2)
+  6:33-7:52    Every action has a reaction; who turned the संसार चक्र; nobody, each
+               जीव turns his own; which action made me a human .................... ep08 (2)
+  7:52-9:16    Why did you come to hear the talk? Your good भाव carried your feet;
+               the others' भाव pulled them elsewhere; know the action, the कुंडली
+               changes ............................................................ ep08 (3)
+  9:16-9:53    You go to the astrologer for the hour and the ritual; but the ritual
+               only seats you somewhere through your भाव ........................... ep08 (4)
+  9:53-13:31   The fruit cart: you reached for the grape, not the lemon; you chose,
+               you knew the taste; choose your actions the same way for a sweet life;
+               you spend such care buying fruit, spend it on living ................ ep08 (5)
+ 13:31-16:47   Cheap, spoiled fruit (can't afford the good); the bargaining aside;
+               it brings sickness, the doctor, and round again; the circle ......... ep08 (6)
+ 16:47-18:30   Who runs the cycle? The जीव. You came in a wheeled vehicle; who
+               steered; where your भाव leaned the handle turned, and there the pit .. ep08 (7)
+ 18:30-19:40   The train: no परमात्मा drives it; the company you keep (संगति) is the
+               train you boarded; a गुरु's train runs to the सिद्ध शिला; stop fretting
+               over rituals, settle your direction ................................ ep08 (8)
+ 19:40-22:48   Your कुंडली turns when you know your way; your future is your भाव now;
+               the present is the past's future (last night's food = this morning's
+               stomach; craving; the chili); a clean-living person's illness ripened
+               from पूर्व भव (past lives); you taste past-life and this-life ........ ep08 (9)
+ 22:48-28:16   The cycle: the seasons return; the weather-by-remote God joke; the
+               wheel of time (काल चक्र, प्रथम-षष्ठ काल, कल्पकाल); fashion and hair
+               return; nothing is truly new, yet we chase it ...................... ep08 (10, 11)
+ 28:16-36:42   The balls game: four colours in a basket, drawn over a thousand, a
+               lakh, a crore and beyond, each colour holding its share; the four गति
+               (तिर्यंच, देव, नरक, मनुष्य); the human is rarest, most draws were the
+               animal (अनंत काल as a creature); nobody hands you the ball, you draw
+               it; aim at least for the human/heavenly ball, and better, to stop
+               drawing; the whole responsibility is ours .......................... ep08 (12)
+ 36:42-37:52   The clock has come round to the same hour again; your time to re-enter
+               the wheel has come; when will you step off .......................... ep08 (13)
+ 37:52-39:45   Teaser: you brought your five इन्द्रियां and feed them; from that come
+               anger and the five पाप; why, in the next episode .................... ep08 (15)
+ 39:45-44:09   The रहट (old water wheel): the top pot empties but the bottom fills;
+               सुख and दुख keep refilling; you think the dry days have come, but the
+               next potful is already climbing; we stock कर्म like a pantry or a
+               shop with an endless line (कर्मों का तांता), so the wheel never empties  ep08 (14)
+ 44:09-45:16   He names the series (निमेष / "web series"); what the next episode will
+               open (why the planets in your कुंडली go wrong and when they right
+               themselves; how to make your भाव good; how to step off the wheel);
+               "to be continued"; sign-off (cut off: "बोली महावीर भगवान की") ........ ep08 (15, 16)

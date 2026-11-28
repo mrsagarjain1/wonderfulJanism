@@ -1,0 +1,115 @@
+=== DO NOT IMPORT — reference / sources only ===
+Notes for episode 8, "Who Keeps the Wheel Turning?" (placeholder title; say which title you used). Do not feed this file to
+VoiceStudio.
+Rules: 1-guide\style-guide.txt. People and facts: 1-guide\people-and-facts.txt. Source map: 2-sources\rahasy-7\source-map.txt.
+Source: 2-sources\rahasy-7\transcript\rahasy-7-full-timed.txt (timecodes are [m:ss]). The talk is "आखिर कौन चला रहा है संसार"
+(After all, who is running the world), by Muni Shri Samatva Sagar Ji, 45:16. It is the रहस्यमयी Webseries thread and the direct
+sequel to episode 7: it recaps episode 6 (nothing made or destroyed, the six substances, आकाश, the cow) and episode 7 (God does
+not write your fate, your भाव do), then asks its own question. The Muni's answer: no one up there runs your life; you turn your
+own wheel, through your भाव and your actions.
+Host: Harry (solo), continuing from episodes 6 and 7. Muniraj addresses him by name a few times (comma-free) and by ज्ञानी.
+
+BRIDGE FROM EPISODE 7
+Episode 7 closed teasing episode 8 as "who keeps the account of your life, who wrote your कुंडली before, and who is writing it
+now." This talk answers it: your own भाव, across past and present lives, write your कुंडली; the account itself (the pile of कर्म)
+is introduced here as the endless queue and is set up to be detailed next. The episode opens with Harry recapping episode 7's
+"the pen is mine." Overlap to flag: episode 4 "Who Runs Your Life?" (rahasy-3) shares the "you run it, not God" theme, but this is
+a different talk with different pictures (the wheel of rebirth, the fruit cart, the four-colour balls, the रहट water wheel), so the
+title steers to the wheel/cycle to set it apart.
+
+FILES
+- script.txt .......... the script. One host, Harry, and Muniraj in the first person. Follows the whole talk in its own order and
+                        keeps ALL of Muniraj's teaching (the user's instruction), adding nothing from outside the talk EXCEPT the
+                        real-world science the user asked for (SCIENCE ADDED below), all spoken by Harry. check_script.py 0 FAIL,
+                        0 WARN. list_words.py clean. Not rendered.
+- audio\ .............. empty until the user renders it in VoiceStudio.
+
+WHERE EACH SECTION COMES FROM (script order = talk order; only the crowd banter, the local/named asides, the day-and-month lines
+and word-for-word repetition are cut)
+ 1. Welcome back; recap of episode 7 (the pen is mine) and the ground laid (never made, nothing new or destroyed, six substances,
+    we live in आकाश, the cow needs an unseen spark); people say it "runs on God's trust"; we order the outside but leave the inside
+    a mess; who is the maker ............................................................................. 0:00-5:29
+ 2. The responsibility is mine; every action has a reaction; no one turned the wheel, each जीव turns his own; why did I become a
+    human .............................................................................................. 5:29-7:52
+ 3. Why did you come to this talk? Your good भाव carried your feet; the others' भाव pulled them elsewhere; know which action brings
+    which result, and your कुंडली turns ................................................................. 7:52-9:16
+ 4. You go to the astrologer for the hour and the ritual; but the ritual only seats you somewhere through your भाव ..... 9:16-9:53
+ 5. The fruit cart: you chose the grape, not the lemon; you knew the taste; choose your actions the same way; you spend such care
+    buying fruit, spend it on living .................................................................... 9:53-13:31
+ 6. Cheap, spoiled fruit brings a sour life and sickness; the doctor, and round again; the circle (act, fruit, fruit of the fruit,
+    the same spot) ..................................................................................... 13:31-16:47
+ 7. Who steers? You do; the wheeled vehicle, the handle, where your भाव leaned, and the pit ............. 16:47-18:30
+ 8. The train and the company you keep: no परमात्मा drives it; your संगति is the train you boarded; a गुरु's train runs to the
+    सिद्ध शिला; stop fretting over rituals, settle your direction ...................................... 18:30-19:40
+ 9. Your कुंडली turns when you know your way; your future is your भाव now; the present is the past's future (last night's food,
+    the craving); the illness of a gentle soul ripened from past lives; you taste both a past life and this one .... 19:40-22:48
+10. The seasons return; the weather-by-remote God joke; the wheel of time, age after age ............... 22:48-25:41
+11. Fashion and hair come round again; nothing is truly new, yet we chase the new ..................... 25:41-28:16
+12. The balls game: four colours drawn over a thousand, a hundred thousand and beyond, each holding its share; the four गति
+    (तिर्यंच animal, देव heavenly, नरक hellish, मनुष्य human); the human is rarest, most draws were the animal; nobody hands you the
+    ball, you draw it; at the least keep the animal and hellish ball out of your hand, and better, stop drawing; the responsibility
+    is ours ............................................................................................ 28:16-36:42
+13. The clock has come round to the same hour again; when will you step off the wheel ................. 36:42-37:52
+14. The रहट (old water wheel): the top pot empties but the bottom fills; सुख and दुख keep refilling; we stock कर्म like a pantry,
+    like a shop with an endless line, so the wheel never empties ....................................... 39:45-44:09
+15. Teaser: you feed your five senses; from that rise the कषाय and the five पाप; why, in the next episode; Harry's recap and the
+    episode 9 announcement ............................................................................. 37:52-39:45, 44:09-45:10
+16. Close: Muniraj's two-part जयकार ................................................................... (standing close; the talk's own
+    sign-off was cut off at 45:12)
+
+SCIENCE ADDED (Harry's voice only, support never proof; the user's standing request from episode 6 on)
+- Newton's third law, "every action has an equal and opposite reaction": the familiar physics echo of the Muni's own क्रिया /
+  प्रतिक्रिया, which he ties to what "science accepted lately" (6:41-6:52). Kept in the physical world; Harry does not claim it
+  proves कर्म.
+- The law of large numbers (probability): backs the Muni's own arithmetic in the balls game, that over many draws each colour lands
+  near its true share (28:16-36:42).
+- Hedonic adaptation, the "treadmill": the science behind "nothing is truly new; we chase the next new thing" (25:41-28:16).
+- The water cycle: what falls rises again as vapour and returns, the physical echo of the रहट that never runs dry (39:45-44:09).
+
+CARE POINTS (sensitive)
+- God stays REVERENT. The Muni mocks the MISCONCEPTION, never God: the idea of God running the weather by phone from above
+  (24:19-24:40) and of a परमात्मा driving your train (18:26-18:39). He refutes God CONTROLLING the wheel; he never denies God, and
+  the गुरु / सिद्ध शिला line is reverent. The weather joke is kept light, with the single "Heh."
+- The four गति, including नरक (hellish) and तिर्यंच (animal) births, are rendered plainly as the four kinds of birth, no graphic
+  detail (34:30-35:52).
+- The Jain wheel of time (काल चक्र, प्रथम to षष्ठ काल, कल्पकाल, 25:24-25:32): the Muni himself keeps this light, saying that in
+  scriptural terms it goes over heads (25:41-25:49); rendered as one plain line, "the wheel of time, age after age."
+- Astrology / the कुंडली: redirected, not mocked (9:16-9:53, 19:24-19:40). "Your कुंडली turns when your भाव turn."
+- The rarity of the human birth (the Muni's "you got a human life, a Jain कुल, a good family", 28:16-28:46) is rendered inclusively
+  through the balls game (the human ball is rarest), not as lineage pride.
+
+CUT (per the rule, their teaching folded into the clean points)
+- No opening chant (the talk opens mid-stream). The local Bundelkhandi banter: bargaining for cheaper fruit (13:55-14:32), the
+  sugar/ration aside (41:38-42:30), the shopkeeper's crowd (43:01-43:28) and the रबड़ी (20:38-20:55), kept only as the craving line
+  and the "endless line / shop" image for the कर्म queue. The raise-your-hand "do you have ears / four-sensed beings" aside
+  (37:52-38:31). The महापद्म number-name comedy (31:24-33:38), kept as "a million, a billion, more". The month-specific lines
+  (भादों, अश्विन, 23:09-23:49).
+
+LAUGHS
+Three soft "Heh.", on the funniest beats: the fruit cart (nobody told you which to pick), the weather-by-remote joke, and the
+fashion line (the beard grows, goes, grows). The playfulness elsewhere stays in the direction ("playful", "lightly teasing", "a
+knowing glint", "with a soft chuckle"), on the craving and other teasing beats. Never "hehe", never "Ha ha".
+
+MOOD (the section 8 mix, carried from episodes 6 and 7)
+Enthusiasm with a "!" on the genuine peaks only: "you need a good भाव first!"; "You were driving all along!"; "It's yours!"; and
+the two-part sign-off "बोलिए, महावीर भगवान की जय! आचार्य श्री विशुद्ध सागर जी महाराज की जय!". Playful plus the soft chuckle on the
+teasing beats. Calm, tender or grave on the illness that ripened from far back, the four गति, and the close. Numbers from
+check_script.py: Muniraj 58 lines, avg 24.1 words, fillers 45%, 3 soft "Heh", 40 contractions / 0 formal, Harry named 4 times and
+ज्ञानी 5 times, host lines understated. 0 FAIL, 0 WARN. About 1,889 words, about 12.2 minutes estimated (this talk leans more on
+repetition and local comedy than episode 7, so faithfully it runs shorter; every distinct teaching beat is kept).
+
+VERSION LOG
+ this session  source audio "आखिर कौन चला रहा है संसार रहस्यमयी" (the exact Downloads path the user gave) copied to
+               2-sources\rahasy-7 and transcribed in pieces by 4-tools\ingest\transcribe_pieces.py (764 s of GPU, 3.6x realtime,
+               280 pieces, 389 blocks, 29,111 characters, 45:16). transcript\rahasy-7-check.txt flags 24 uncertain pieces, all the
+               Muni's natural repetition plus Whisper's low-confidence marks; nothing in the used material was lost. Script written,
+               host Harry (solo), Muniraj in the episode 6 enthusiasm / playful / calm mix, with the four science points above in
+               Harry's voice. A first draft came in short (about 1,550 words, roughly 10 minutes); it was rewritten fuller, keeping
+               every teaching beat, to about 1,927 words. check_script.py 0 FAIL, 0 WARN; list_words.py clean.
+ conversational the user said the Muniraj lines read like dictation and asked for the episode 6 texture or more conversational. So
+ pass          every Muniraj line was rewritten as spoken talk, matching episode 6: short beats and fragments, direct questions to
+               Harry, little restarts and asides, "you know / I mean / you see / well" on about 45 percent of his lines (up from the
+               even declaratives), a few more playful touches and a third soft "Heh" (the fashion line). The teaching beats, order
+               and science are unchanged. Now about 1,889 words, about 12.2 minutes. check_script.py 0 FAIL, 0 WARN (40 contractions,
+               0 formal forms, Muniraj avg 24.1); list_words.py clean. The pre-rewrite version is backed up in
+               4-tools\_logs\ep08-script-predictation-*.txt. Not rendered.
