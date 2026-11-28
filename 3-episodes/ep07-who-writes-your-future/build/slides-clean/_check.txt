@@ -1,0 +1,13 @@
+slide-01.png: pill, band: shift s=248 dy=0 cost 713; corner: mirror dx=6 dy=1 cost 398
+slide-02.png: pill, band: mirror dx=2 dy=0 cost 298; corner: mirror dx=5 dy=0 cost 574
+slide-03.png: pill, band: mirror dx=0 dy=0 cost 247; corner: mirror dx=1 dy=0 cost 383
+slide-04.png: pill, band: mirror dx=0 dy=0 cost 257; corner: mirror dx=0 dy=0 cost 373
+slide-05.png: pill, band: mirror dx=0 dy=0 cost 272; corner: mirror dx=0 dy=0 cost 203
+slide-06.png: pill, band: mirror dx=0 dy=0 cost 245; corner: mirror dx=0 dy=0 cost 418
+slide-07.png: pill, band: mirror dx=1 dy=0 cost 275; corner: mirror dx=1 dy=0 cost 127
+slide-08.png: pill, band: mirror dx=0 dy=0 cost 381; corner: mirror dx=1 dy=0 cost 490
+slide-09.png: pill, band: mirror dx=1 dy=0 cost 337; corner: mirror dx=1 dy=0 cost 137
+slide-10.png: pill, band: mirror dx=0 dy=0 cost 827; corner: mirror dx=1 dy=0 cost 345
+slide-11.png: pill, band: mirror dx=1 dy=0 cost 162; corner: mirror dx=0 dy=0 cost 116
+slide-12.png: pill, band: mirror dx=1 dy=0 cost 210; corner: mirror dx=0 dy=0 cost 114
+slide-13.png: pill, band: mirror dx=2 dy=0 cost 165; corner: mirror dx=1 dy=0 cost 171

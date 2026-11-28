@@ -1,0 +1,170 @@
+[
+ {
+  "a": 59.4,
+  "b": 65.0,
+  "segments": [
+   {
+    "start": 59.4,
+    "end": 64.86,
+    "text": "knows everything can do anything and cares that's the god most people pick",
+    "avg_logprob": -0.191,
+    "no_speech_prob": 0.816,
+    "words": [
+     {
+      "start": 59.4,
+      "end": 59.9,
+      "word": "knows",
+      "p": 0.23
+     },
+     {
+      "start": 59.9,
+      "end": 60.3,
+      "word": "everything",
+      "p": 1.0
+     },
+     {
+      "start": 60.3,
+      "end": 60.9,
+      "word": "can",
+      "p": 0.35
+     },
+     {
+      "start": 60.9,
+      "end": 61.12,
+      "word": "do",
+      "p": 1.0
+     },
+     {
+      "start": 61.12,
+      "end": 61.56,
+      "word": "anything",
+      "p": 1.0
+     },
+     {
+      "start": 61.56,
+      "end": 62.14,
+      "word": "and",
+      "p": 0.99
+     },
+     {
+      "start": 62.14,
+      "end": 62.54,
+      "word": "cares",
+      "p": 1.0
+     },
+     {
+      "start": 62.54,
+      "end": 63.7,
+      "word": "that's",
+      "p": 0.94
+     },
+     {
+      "start": 63.7,
+      "end": 63.76,
+      "word": "the",
+      "p": 1.0
+     },
+     {
+      "start": 63.76,
+      "end": 64.02,
+      "word": "god",
+      "p": 0.85
+     },
+     {
+      "start": 64.02,
+      "end": 64.3,
+      "word": "most",
+      "p": 1.0
+     },
+     {
+      "start": 64.3,
+      "end": 64.62,
+      "word": "people",
+      "p": 1.0
+     },
+     {
+      "start": 64.62,
+      "end": 64.86,
+      "word": "pick",
+      "p": 0.98
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "a": 868.4,
+  "b": 872.5,
+  "segments": [
+   {
+    "start": 868.4,
+    "end": 871.74,
+    "text": "Let's continue the conversation in Episode 8 of Inner Science.",
+    "avg_logprob": -0.168,
+    "no_speech_prob": 0.276,
+    "words": [
+     {
+      "start": 868.4,
+      "end": 868.84,
+      "word": "Let's",
+      "p": 0.98
+     },
+     {
+      "start": 868.84,
+      "end": 869.12,
+      "word": "continue",
+      "p": 1.0
+     },
+     {
+      "start": 869.12,
+      "end": 869.34,
+      "word": "the",
+      "p": 1.0
+     },
+     {
+      "start": 869.34,
+      "end": 869.7,
+      "word": "conversation",
+      "p": 1.0
+     },
+     {
+      "start": 869.7,
+      "end": 870.22,
+      "word": "in",
+      "p": 1.0
+     },
+     {
+      "start": 870.22,
+      "end": 870.5,
+      "word": "Episode",
+      "p": 0.43
+     },
+     {
+      "start": 870.5,
+      "end": 870.94,
+      "word": "8",
+      "p": 1.0
+     },
+     {
+      "start": 870.94,
+      "end": 871.2,
+      "word": "of",
+      "p": 1.0
+     },
+     {
+      "start": 871.2,
+      "end": 871.38,
+      "word": "Inner",
+      "p": 0.99
+     },
+     {
+      "start": 871.38,
+      "end": 871.74,
+      "word": "Science.",
+      "p": 0.94
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -13,8 +13,9 @@ FILES
 - script.txt .......... the script. One host, Harry, and Muniraj in first person. Follows the whole talk in its own order; keeps ALL of
                         Muniraj's teaching (the user's instruction), and adds nothing from outside the talk EXCEPT the real-world science
                         examples the user asked for (SCIENCE ADDED below), all spoken by Harry. Final check_script.py: 0 FAIL, 0 WARN.
-                        list_words.py clean. Not rendered.
-- audio\ .............. empty until the user renders it in VoiceStudio.
+                        list_words.py clean. Rendered in VoiceStudio since (ep07.mp3, 14:43) and the main video is built: see the "video"
+                        entry in the VERSION LOG.
+- audio\ .............. empty; the VoiceStudio render lives in C:\Users\user\Documents\philosphy\podcast\rahasya-eng\ep07\ep07.mp3.
 
 WHERE EACH SECTION COMES FROM (script order = talk order; the user asked that none of Muniraj's teaching be reduced, so every distinct
 beat is kept; only the chant, the crowd banter, the named listeners, the day-specific lines and word-for-word repetition are cut)
@@ -146,3 +147,35 @@ VERSION LOG
                the Acharya is the proper close). Added the matching closing "!" so both calls read bright and strong. Made the two-part jay
                the standing close for NEW episodes (episode 7 on) in 1-guide\style-guide.txt, sections 6 and 8; episodes 1 to 6 keep the
                one-line jay unless re-rendered. check_script.py 0 FAIL, 0 WARN.
+ video         the script was rendered in VoiceStudio (ep07.mp3, 883.5 s = 14:43, host Harry) and the main video was built from it:
+               ep07-inner-science-video.mp4, 1920x1080, 24 fps, 883.5 s, -17.8 LUFS, true peak -1.5 dBFS, mono AAC, 118.5 MB, file title tag
+               "Who Writes Your Future? | Inner Science Episode 7" (the deck's own title is "The Architecture of Destiny"). Main video only: the
+               user joins his own intro and outro, so no -final file exists. ep07-captions.srt is timed to the main video (add his intro length
+               for YouTube). The render is shorter than the ~16.3 min estimate because it speaks faster (2,536 words in 14:43), not because
+               anything is missing: the audit heard 2,538 words against the script's 2,536, 0 lines left out, 0 flagged, no gap of 1.5 s or
+               more between lines, and the longest silence anywhere is 1.48 s. Full render about 10 min (h264_nvenc p7 cq19, AAC 192k).
+               Picture "Jain Wisdom Podcast in Golden Light.png" (1670x941: Muniraj left, Harry right, a mic stand each, NO side table) and the
+               13-slide deck "The_Architecture_of_Destiny.pptx" (slides on screen about 78 percent of the time). Layout follows his red-marked
+               screenshot: name pills bottom-left (JAIN MONK / Muni Shri Samatva Sagar Ji) and bottom-right (HOST / Harry, US flag), 474x94 at
+               y=980, x=48 and x=1398; XL captions centred between them (820 px cap); the gold waveform sits between the two mic-stand poles
+               (x 890 to 1100) over the plant's pot: 16 bars in panel (898,852)-(1090,924), because the ep06 26-bar panel would cross the
+               poles (four placements were mocked first). The deck order differs from the talk: the slides run 1, 2, 3, 3, 4, 5, 6, 7, 9, 8, 8,
+               11, 10, 12, 13 (SCENE_LINES in build\make_ep07_assets.py). The slide logo was removed on all 13 slides.
+               368 caption cues holding all 2,536 script words, 0 with two speakers, none shown early; the only late-ending cue is "Heh." at
+               13:49.7 (1.04 s). Whisper dropped seven stretches (75 words, patched from a re-probe, no line needed re-rendering) and cannot
+               hear the Hindi sign-off, so its 13 words are hand-timed from a Hindi pass (4-tools\_logs\ep07_signoff_hi.txt) and the voice map
+               (88 patched words in all). Captions spell परमात्मा "parmatma" to match slide 11 ("Path to Parmatma"); the other new terms are in
+               ep07_align.TERMS. Slide ghost check: max pixel difference 0 on all 13 layouts. Scratch layout scripts still in build\:
+               ep07_measure_positions.py, ep07_mock_frames.py, _measure_positions.py, _mock_candidates.py, _mock_frames.py (ep06's were moved
+               to 5-archive\one-off-scripts). Not committed: build\ and the captions file are new and untracked.
+ background    on 28 Nov the user replaced the studio picture of the main video with "Jain Wisdom in the Studio.png" (1670x942: Muniraj
+ swap          left, Harry right, the golden Jain emblem plaque on the wall, a mic stand each, a plant in a gold pot, NO side table). The
+               first picture ("Jain Wisdom Podcast in Golden Light.png") and the first video file were no longer in the folder; the old
+               1920x1080 base frame is kept in 4-tools\_logs\ep07-base-frame-golden-light.png. Only the base frame and the waveform
+               position changed (this supersedes the picture and panel numbers in the "video" entry above): the mic-stand poles measured
+               x 843-868 and 1112-1138, a 244 px lane centred on x 990, and the pot x 929-1049, y 852-974, so the 16 bars now sit in
+               PANEL_BOX (894,836,1086,908) / MASK_BOX (904,844,172,56), 26 px clear of each pole and about 33 px above a two-line caption.
+               The bar mask video is unchanged (same audio, same 172x56 bar layer). Pills, XL captions (368 cues; the .srt and .ass came out
+               byte-identical to the first build) and all 13 slide layouts are unchanged; slide ghost check max difference 0 on all 13.
+               New ep07-inner-science-video.mp4: 1920x1080, 24 fps, 883.5 s, 119.3 MB, -17.8 LUFS, true peak -1.5 dBFS, mono AAC, rendered
+               in 13.5 min; stills checked from 0:02 to the sign-off. Not committed.

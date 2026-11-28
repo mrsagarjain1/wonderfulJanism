@@ -1,0 +1,70 @@
+=== 59.40-63.40  (clip 57.90-64.90, rms 0.0905, auto language en p=0.95)
+  forced English:
+    [  57.90-  59.38] lp=-0.369 nsp=0.31 | Hold those three.
+       Hold(57.90-58.70,p0.45)  those(58.70-59.14,p1.0)  three.(59.14-59.38,p0.97)
+  auto language:
+    [  57.90-  59.38] lp=-0.369 | Hold those three.
+=== 415.90-420.80  (clip 414.40-422.30, rms 0.0965, auto language en p=0.95)
+  forced English:
+    [ 414.40- 415.94] lp=-0.258 nsp=0.26 | Simply can't rewrite what you earned.
+       Simply(414.40-414.58,p0.32)  can't(414.58-414.90,p0.97)  rewrite(414.90-415.08,p0.98)  what(415.08-415.46,p0.99)  you(415.46-415.62,p1.0)  earned.(415.62-415.94,p0.95)
+    [ 416.10- 418.68] lp=-0.258 nsp=0.26 | So pleasing him can't quietly upgrade my fate,
+       So(416.10-416.32,p0.83)  pleasing(416.32-416.66,p0.94)  him(416.66-416.94,p0.91)  can't(416.94-417.38,p0.98)  quietly(417.38-417.70,p1.0)  upgrade(417.70-418.06,p1.0)  my(418.06-418.40,p1.0)  fate,(418.40-418.68,p0.99)
+    [ 418.80- 420.54] lp=-0.258 nsp=0.26 | not without making him dishonest.
+       not(418.80-419.20,p0.98)  without(419.20-419.40,p1.0)  making(419.40-419.76,p1.0)  him(419.76-419.98,p1.0)  dishonest.(419.98-420.54,p1.0)
+    [ 420.64- 422.12] lp=-0.258 nsp=0.26 | Just so, you feel.
+       Just(420.64-421.06,p0.99)  so,(421.06-421.20,p1.0)  you(421.32-422.02,p0.99)  feel.(422.02-422.12,p0.93)
+  auto language:
+    [ 414.40- 415.94] lp=-0.258 | Simply can't rewrite what you earned.
+    [ 416.10- 418.68] lp=-0.258 | So pleasing him can't quietly upgrade my fate,
+    [ 418.80- 420.54] lp=-0.258 | not without making him dishonest.
+    [ 420.64- 422.12] lp=-0.258 | Just so, you feel.
+=== 495.80-498.70  (clip 494.30-500.20, rms 0.1166, auto language en p=0.62)
+  forced English:
+    [ 494.30- 499.96] lp=-0.307 nsp=0.18 | fired, got dead, hai. That's a stark way to put it. And if your finger falls,
+       fired,(494.30-494.68,p0.53)  got(494.76-495.46,p0.61)  dead,(495.46-495.84,p0.54)  hai.(495.98-496.58,p0.42)  That's(496.78-497.18,p0.85)  a(497.18-497.22,p0.98)  stark(497.22-497.72,p0.99)  way(497.72-498.00,p1.0)  to(498.00-498.16,p1.0)  put(498.16-498.36,p1.0)  it.(498.36-498.52,p1.0)  And(498.56-498.86,p0.97)  if(498.86-499.16,p0.98)  your(499.16-499.28,p0.99)  finger(499.28-499.64,p1.0)  falls,(499.64-499.96,p0.99)
+  auto language:
+    [ 494.30- 499.96] lp=-0.307 | fired, got dead, hai. That's a stark way to put it. And if your finger falls,
+=== 611.40-613.50  (clip 609.90-615.00, rms 0.1182, auto language en p=0.97)
+  forced English:
+    [ 609.90- 611.44] lp=-0.180 nsp=0.13 | It got the puppeteer all over again.
+       It(609.90-610.00,p0.55)  got(610.00-610.16,p1.0)  the(610.16-610.36,p0.98)  puppeteer(610.36-610.84,p0.99)  all(610.84-610.98,p0.99)  over(610.98-611.16,p1.0)  again.(611.16-611.44,p1.0)
+    [ 611.58- 614.86] lp=-0.180 nsp=0.13 | So the idea that he moves us and the idea that he wrote it all.
+       So(611.58-611.78,p0.88)  the(611.78-611.94,p0.96)  idea(611.94-612.30,p1.0)  that(612.30-612.46,p1.0)  he(612.46-612.56,p1.0)  moves(612.56-612.88,p0.99)  us(612.88-613.04,p1.0)  and(613.04-613.50,p0.62)  the(613.50-613.64,p1.0)  idea(613.64-614.02,p1.0)  that(614.02-614.22,p1.0)  he(614.22-614.34,p1.0)  wrote(614.34-614.58,p1.0)  it(614.58-614.76,p1.0)  all.(614.76-614.86,p0.98)
+  auto language:
+    [ 609.90- 611.44] lp=-0.180 | It got the puppeteer all over again.
+    [ 611.58- 614.86] lp=-0.180 | So the idea that he moves us and the idea that he wrote it all.
+=== 690.50-696.40  (clip 689.00-697.90, rms 0.1169, auto language en p=0.89)
+  forced English:
+    [ 689.00- 693.26] lp=-0.186 nsp=0.30 | practicing gyani is where it all starts so the remedy isn't pleasing someone up there
+       practicing(689.00-689.18,p0.07)  gyani(689.18-689.50,p0.55)  is(689.50-689.66,p0.98)  where(689.66-689.78,p1.0)  it(689.78-689.94,p1.0)  all(689.94-690.08,p1.0)  starts(690.08-690.52,p1.0)  so(690.52-691.08,p0.43)  the(691.08-691.28,p0.99)  remedy(691.28-691.60,p1.0)  isn't(691.60-692.12,p1.0)  pleasing(692.12-692.42,p1.0)  someone(692.42-692.78,p1.0)  up(692.78-693.02,p1.0)  there(693.02-693.26,p1.0)
+    [ 693.26- 697.82] lp=-0.186 nsp=0.30 | it's working on what's already in my hands just so let me tell you a little
+       it's(693.26-694.08,p0.98)  working(694.08-694.40,p1.0)  on(694.40-694.62,p1.0)  what's(694.62-694.90,p1.0)  already(694.90-695.30,p1.0)  in(695.30-695.60,p1.0)  my(695.60-695.72,p1.0)  hands(695.72-696.12,p1.0)  just(696.12-696.58,p0.89)  so(696.58-696.80,p1.0)  let(696.80-697.28,p0.99)  me(697.28-697.44,p1.0)  tell(697.44-697.56,p1.0)  you(697.56-697.70,p1.0)  a(697.70-697.82,p0.98)  little(697.82-697.82,p0.98)
+  auto language:
+    [ 689.00- 693.26] lp=-0.186 | practicing gyani is where it all starts so the remedy isn't pleasing someone up there
+    [ 693.26- 697.82] lp=-0.186 | it's working on what's already in my hands just so let me tell you a little
+=== 849.50-852.90  (clip 848.00-854.40, rms 0.0919, auto language en p=0.96)
+  forced English:
+    [ 848.00- 849.46] lp=-0.245 nsp=0.21 | Then everyone is welcome.
+       Then(848.00-848.12,p0.3)  everyone(848.12-848.96,p0.77)  is(848.96-849.18,p1.0)  welcome.(849.18-849.46,p1.0)
+    [ 849.62- 852.02] lp=-0.245 nsp=0.21 | Let me hold on to the heart of it before we close.
+       Let(849.62-849.82,p0.98)  me(849.82-850.00,p1.0)  hold(850.00-850.28,p1.0)  on(850.28-850.48,p0.98)  to(850.48-850.62,p1.0)  the(850.62-850.72,p1.0)  heart(850.72-851.00,p1.0)  of(851.00-851.14,p1.0)  it(851.14-851.26,p1.0)  before(851.26-851.52,p0.99)  we(851.52-851.74,p1.0)  close.(851.74-852.02,p1.0)
+    [ 852.52- 854.14] lp=-0.245 nsp=0.21 | My future isn't handed.
+       My(852.52-852.96,p1.0)  future(852.96-853.36,p1.0)  isn't(853.36-853.94,p1.0)  handed.(853.94-854.14,p0.99)
+  auto language:
+    [ 848.00- 849.46] lp=-0.245 | Then everyone is welcome.
+    [ 849.62- 852.02] lp=-0.245 | Let me hold on to the heart of it before we close.
+    [ 852.52- 854.14] lp=-0.245 | My future isn't handed.
+=== 868.40-872.40  (clip 866.90-873.90, rms 0.1062, auto language en p=0.96)
+  forced English:
+    [ 866.90- 868.36] lp=-0.087 nsp=0.41 | words that carry you to the real.
+       words(866.90-867.16,p0.69)  that(867.16-867.36,p1.0)  carry(867.36-867.70,p1.0)  you(867.70-867.88,p1.0)  to(867.88-868.02,p1.0)  the(868.02-868.12,p1.0)  real.(868.12-868.36,p1.0)
+  auto language:
+    [ 866.90- 868.36] lp=-0.087 | words that carry you to the real.
+=== 877.90-883.50  (clip 876.40-885.00, rms 0.1562, auto language hi p=0.73)
+  forced English:
+    [ 876.40- 877.86] lp=-0.399 nsp=0.01 | and who is writing it now?
+       and(876.40-876.84,p0.31)  who(876.84-876.94,p0.98)  is(876.94-877.08,p0.98)  writing(877.08-877.38,p0.99)  it(877.38-877.64,p0.99)  now?(877.64-877.86,p0.99)
+  auto language:
+    [ 878.14- 880.18] lp=-0.107 | बोलिये महावीर भगवान की जय
+    [ 880.18- 883.26] lp=-0.107 | आचारे श्री विशुद्ध सागर जी महराज की जय

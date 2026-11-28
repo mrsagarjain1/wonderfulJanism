@@ -1,0 +1,445 @@
+{
+ "remove": [],
+ "add": [
+  {
+   "start": 59.4,
+   "end": 59.9,
+   "word": "knows"
+  },
+  {
+   "start": 59.9,
+   "end": 60.3,
+   "word": "everything"
+  },
+  {
+   "start": 60.3,
+   "end": 60.9,
+   "word": "can"
+  },
+  {
+   "start": 60.9,
+   "end": 61.12,
+   "word": "do"
+  },
+  {
+   "start": 61.12,
+   "end": 61.56,
+   "word": "anything"
+  },
+  {
+   "start": 61.56,
+   "end": 62.14,
+   "word": "and"
+  },
+  {
+   "start": 62.14,
+   "end": 62.54,
+   "word": "cares"
+  },
+  {
+   "start": 62.54,
+   "end": 63.7,
+   "word": "that's"
+  },
+  {
+   "start": 416.1,
+   "end": 416.32,
+   "word": "So"
+  },
+  {
+   "start": 416.32,
+   "end": 416.66,
+   "word": "pleasing"
+  },
+  {
+   "start": 416.66,
+   "end": 416.94,
+   "word": "him"
+  },
+  {
+   "start": 416.94,
+   "end": 417.38,
+   "word": "can't"
+  },
+  {
+   "start": 417.38,
+   "end": 417.7,
+   "word": "quietly"
+  },
+  {
+   "start": 417.7,
+   "end": 418.06,
+   "word": "upgrade"
+  },
+  {
+   "start": 418.06,
+   "end": 418.4,
+   "word": "my"
+  },
+  {
+   "start": 418.4,
+   "end": 418.68,
+   "word": "fate,"
+  },
+  {
+   "start": 418.8,
+   "end": 419.2,
+   "word": "not"
+  },
+  {
+   "start": 419.2,
+   "end": 419.4,
+   "word": "without"
+  },
+  {
+   "start": 419.4,
+   "end": 419.76,
+   "word": "making"
+  },
+  {
+   "start": 419.76,
+   "end": 419.98,
+   "word": "him"
+  },
+  {
+   "start": 419.98,
+   "end": 420.54,
+   "word": "dishonest."
+  },
+  {
+   "start": 495.98,
+   "end": 496.58,
+   "word": "hai."
+  },
+  {
+   "start": 496.78,
+   "end": 497.18,
+   "word": "That's"
+  },
+  {
+   "start": 497.18,
+   "end": 497.22,
+   "word": "a"
+  },
+  {
+   "start": 497.22,
+   "end": 497.72,
+   "word": "stark"
+  },
+  {
+   "start": 497.72,
+   "end": 498.0,
+   "word": "way"
+  },
+  {
+   "start": 498.0,
+   "end": 498.16,
+   "word": "to"
+  },
+  {
+   "start": 498.16,
+   "end": 498.36,
+   "word": "put"
+  },
+  {
+   "start": 498.36,
+   "end": 498.52,
+   "word": "it."
+  },
+  {
+   "start": 611.58,
+   "end": 611.78,
+   "word": "So"
+  },
+  {
+   "start": 611.78,
+   "end": 611.94,
+   "word": "the"
+  },
+  {
+   "start": 611.94,
+   "end": 612.3,
+   "word": "idea"
+  },
+  {
+   "start": 612.3,
+   "end": 612.46,
+   "word": "that"
+  },
+  {
+   "start": 612.46,
+   "end": 612.56,
+   "word": "he"
+  },
+  {
+   "start": 612.56,
+   "end": 612.88,
+   "word": "moves"
+  },
+  {
+   "start": 612.88,
+   "end": 613.04,
+   "word": "us"
+  },
+  {
+   "start": 690.52,
+   "end": 691.08,
+   "word": "so"
+  },
+  {
+   "start": 691.08,
+   "end": 691.28,
+   "word": "the"
+  },
+  {
+   "start": 691.28,
+   "end": 691.6,
+   "word": "remedy"
+  },
+  {
+   "start": 691.6,
+   "end": 692.12,
+   "word": "isn't"
+  },
+  {
+   "start": 692.12,
+   "end": 692.42,
+   "word": "pleasing"
+  },
+  {
+   "start": 692.42,
+   "end": 692.78,
+   "word": "someone"
+  },
+  {
+   "start": 692.78,
+   "end": 693.02,
+   "word": "up"
+  },
+  {
+   "start": 693.02,
+   "end": 693.26,
+   "word": "there"
+  },
+  {
+   "start": 693.26,
+   "end": 694.08,
+   "word": "it's"
+  },
+  {
+   "start": 694.08,
+   "end": 694.4,
+   "word": "working"
+  },
+  {
+   "start": 694.4,
+   "end": 694.62,
+   "word": "on"
+  },
+  {
+   "start": 694.62,
+   "end": 694.9,
+   "word": "what's"
+  },
+  {
+   "start": 694.9,
+   "end": 695.3,
+   "word": "already"
+  },
+  {
+   "start": 695.3,
+   "end": 695.6,
+   "word": "in"
+  },
+  {
+   "start": 695.6,
+   "end": 695.72,
+   "word": "my"
+  },
+  {
+   "start": 695.72,
+   "end": 696.12,
+   "word": "hands"
+  },
+  {
+   "start": 849.62,
+   "end": 849.82,
+   "word": "Let"
+  },
+  {
+   "start": 849.82,
+   "end": 850.0,
+   "word": "me"
+  },
+  {
+   "start": 850.0,
+   "end": 850.28,
+   "word": "hold"
+  },
+  {
+   "start": 850.28,
+   "end": 850.48,
+   "word": "on"
+  },
+  {
+   "start": 850.48,
+   "end": 850.62,
+   "word": "to"
+  },
+  {
+   "start": 850.62,
+   "end": 850.72,
+   "word": "the"
+  },
+  {
+   "start": 850.72,
+   "end": 851.0,
+   "word": "heart"
+  },
+  {
+   "start": 851.0,
+   "end": 851.14,
+   "word": "of"
+  },
+  {
+   "start": 851.14,
+   "end": 851.26,
+   "word": "it"
+  },
+  {
+   "start": 851.26,
+   "end": 851.52,
+   "word": "before"
+  },
+  {
+   "start": 851.52,
+   "end": 851.74,
+   "word": "we"
+  },
+  {
+   "start": 851.74,
+   "end": 852.02,
+   "word": "close."
+  },
+  {
+   "start": 852.52,
+   "end": 852.96,
+   "word": "My"
+  },
+  {
+   "start": 868.4,
+   "end": 868.84,
+   "word": "Let's"
+  },
+  {
+   "start": 868.84,
+   "end": 869.12,
+   "word": "continue"
+  },
+  {
+   "start": 869.12,
+   "end": 869.34,
+   "word": "the"
+  },
+  {
+   "start": 869.34,
+   "end": 869.7,
+   "word": "conversation"
+  },
+  {
+   "start": 869.7,
+   "end": 870.22,
+   "word": "in"
+  },
+  {
+   "start": 870.22,
+   "end": 870.5,
+   "word": "Episode"
+  },
+  {
+   "start": 870.5,
+   "end": 870.94,
+   "word": "8"
+  },
+  {
+   "start": 870.94,
+   "end": 871.2,
+   "word": "of"
+  },
+  {
+   "start": 871.2,
+   "end": 871.38,
+   "word": "Inner"
+  },
+  {
+   "start": 871.38,
+   "end": 871.74,
+   "word": "Science."
+  },
+  {
+   "start": 878.28,
+   "end": 878.78,
+   "word": "Boliye,"
+  },
+  {
+   "start": 878.78,
+   "end": 879.4,
+   "word": "Mahavir"
+  },
+  {
+   "start": 879.4,
+   "end": 879.76,
+   "word": "Bhagwan"
+  },
+  {
+   "start": 879.76,
+   "end": 879.96,
+   "word": "ki"
+  },
+  {
+   "start": 879.96,
+   "end": 880.36,
+   "word": "jai!"
+  },
+  {
+   "start": 880.8,
+   "end": 881.12,
+   "word": "Acharya"
+  },
+  {
+   "start": 881.12,
+   "end": 881.38,
+   "word": "Shri"
+  },
+  {
+   "start": 881.38,
+   "end": 881.82,
+   "word": "Vishuddh"
+  },
+  {
+   "start": 881.82,
+   "end": 882.22,
+   "word": "Sagar"
+  },
+  {
+   "start": 882.22,
+   "end": 882.34,
+   "word": "Ji"
+  },
+  {
+   "start": 882.34,
+   "end": 882.86,
+   "word": "Maharaj"
+  },
+  {
+   "start": 882.86,
+   "end": 883.04,
+   "word": "ki"
+  },
+  {
+   "start": 883.04,
+   "end": 883.42,
+   "word": "jai!"
+  }
+ ]
+}

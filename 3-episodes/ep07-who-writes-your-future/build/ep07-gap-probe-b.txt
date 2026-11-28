@@ -1,0 +1,12 @@
+=== 59.40-65.00  (clip 59.40-65.00, rms 0.0876, auto language en p=0.96)
+  forced English:
+    [  59.40-  64.86] lp=-0.191 nsp=0.82 | knows everything can do anything and cares that's the god most people pick
+       knows(59.40-59.90,p0.23)  everything(59.90-60.30,p1.0)  can(60.30-60.90,p0.35)  do(60.90-61.12,p1.0)  anything(61.12-61.56,p1.0)  and(61.56-62.14,p0.99)  cares(62.14-62.54,p1.0)  that's(62.54-63.70,p0.94)  the(63.70-63.76,p1.0)  god(63.76-64.02,p0.85)  most(64.02-64.30,p1.0)  people(64.30-64.62,p1.0)  pick(64.62-64.86,p0.98)
+  auto language:
+    [  59.40-  64.86] lp=-0.191 | knows everything can do anything and cares that's the god most people pick
+=== 868.40-872.50  (clip 868.40-872.50, rms 0.0817, auto language en p=0.99)
+  forced English:
+    [ 868.40- 871.74] lp=-0.168 nsp=0.28 | Let's continue the conversation in Episode 8 of Inner Science.
+       Let's(868.40-868.84,p0.98)  continue(868.84-869.12,p1.0)  the(869.12-869.34,p1.0)  conversation(869.34-869.70,p1.0)  in(869.70-870.22,p1.0)  Episode(870.22-870.50,p0.43)  8(870.50-870.94,p1.0)  of(870.94-871.20,p1.0)  Inner(871.20-871.38,p0.99)  Science.(871.38-871.74,p0.94)
+  auto language:
+    [ 868.40- 871.74] lp=-0.168 | Let's continue the conversation in Episode 8 of Inner Science.

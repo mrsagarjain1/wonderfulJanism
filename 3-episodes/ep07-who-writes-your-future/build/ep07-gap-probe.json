@@ -1,0 +1,953 @@
+[
+ {
+  "a": 59.4,
+  "b": 63.4,
+  "segments": [
+   {
+    "start": 57.9,
+    "end": 59.38,
+    "text": "Hold those three.",
+    "avg_logprob": -0.369,
+    "no_speech_prob": 0.306,
+    "words": [
+     {
+      "start": 57.9,
+      "end": 58.7,
+      "word": "Hold",
+      "p": 0.45
+     },
+     {
+      "start": 58.7,
+      "end": 59.14,
+      "word": "those",
+      "p": 1.0
+     },
+     {
+      "start": 59.14,
+      "end": 59.38,
+      "word": "three.",
+      "p": 0.97
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "a": 415.9,
+  "b": 420.8,
+  "segments": [
+   {
+    "start": 414.4,
+    "end": 415.94,
+    "text": "Simply can't rewrite what you earned.",
+    "avg_logprob": -0.258,
+    "no_speech_prob": 0.255,
+    "words": [
+     {
+      "start": 414.4,
+      "end": 414.58,
+      "word": "Simply",
+      "p": 0.32
+     },
+     {
+      "start": 414.58,
+      "end": 414.9,
+      "word": "can't",
+      "p": 0.97
+     },
+     {
+      "start": 414.9,
+      "end": 415.08,
+      "word": "rewrite",
+      "p": 0.98
+     },
+     {
+      "start": 415.08,
+      "end": 415.46,
+      "word": "what",
+      "p": 0.99
+     },
+     {
+      "start": 415.46,
+      "end": 415.62,
+      "word": "you",
+      "p": 1.0
+     },
+     {
+      "start": 415.62,
+      "end": 415.94,
+      "word": "earned.",
+      "p": 0.95
+     }
+    ]
+   },
+   {
+    "start": 416.1,
+    "end": 418.68,
+    "text": "So pleasing him can't quietly upgrade my fate,",
+    "avg_logprob": -0.258,
+    "no_speech_prob": 0.255,
+    "words": [
+     {
+      "start": 416.1,
+      "end": 416.32,
+      "word": "So",
+      "p": 0.83
+     },
+     {
+      "start": 416.32,
+      "end": 416.66,
+      "word": "pleasing",
+      "p": 0.94
+     },
+     {
+      "start": 416.66,
+      "end": 416.94,
+      "word": "him",
+      "p": 0.91
+     },
+     {
+      "start": 416.94,
+      "end": 417.38,
+      "word": "can't",
+      "p": 0.98
+     },
+     {
+      "start": 417.38,
+      "end": 417.7,
+      "word": "quietly",
+      "p": 1.0
+     },
+     {
+      "start": 417.7,
+      "end": 418.06,
+      "word": "upgrade",
+      "p": 1.0
+     },
+     {
+      "start": 418.06,
+      "end": 418.4,
+      "word": "my",
+      "p": 1.0
+     },
+     {
+      "start": 418.4,
+      "end": 418.68,
+      "word": "fate,",
+      "p": 0.99
+     }
+    ]
+   },
+   {
+    "start": 418.8,
+    "end": 420.54,
+    "text": "not without making him dishonest.",
+    "avg_logprob": -0.258,
+    "no_speech_prob": 0.255,
+    "words": [
+     {
+      "start": 418.8,
+      "end": 419.2,
+      "word": "not",
+      "p": 0.98
+     },
+     {
+      "start": 419.2,
+      "end": 419.4,
+      "word": "without",
+      "p": 1.0
+     },
+     {
+      "start": 419.4,
+      "end": 419.76,
+      "word": "making",
+      "p": 1.0
+     },
+     {
+      "start": 419.76,
+      "end": 419.98,
+      "word": "him",
+      "p": 1.0
+     },
+     {
+      "start": 419.98,
+      "end": 420.54,
+      "word": "dishonest.",
+      "p": 1.0
+     }
+    ]
+   },
+   {
+    "start": 420.64,
+    "end": 422.12,
+    "text": "Just so, you feel.",
+    "avg_logprob": -0.258,
+    "no_speech_prob": 0.255,
+    "words": [
+     {
+      "start": 420.64,
+      "end": 421.06,
+      "word": "Just",
+      "p": 0.99
+     },
+     {
+      "start": 421.06,
+      "end": 421.2,
+      "word": "so,",
+      "p": 1.0
+     },
+     {
+      "start": 421.32,
+      "end": 422.02,
+      "word": "you",
+      "p": 0.99
+     },
+     {
+      "start": 422.02,
+      "end": 422.12,
+      "word": "feel.",
+      "p": 0.93
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "a": 495.8,
+  "b": 498.7,
+  "segments": [
+   {
+    "start": 494.3,
+    "end": 499.96,
+    "text": "fired, got dead, hai. That's a stark way to put it. And if your finger falls,",
+    "avg_logprob": -0.307,
+    "no_speech_prob": 0.178,
+    "words": [
+     {
+      "start": 494.3,
+      "end": 494.68,
+      "word": "fired,",
+      "p": 0.53
+     },
+     {
+      "start": 494.76,
+      "end": 495.46,
+      "word": "got",
+      "p": 0.61
+     },
+     {
+      "start": 495.46,
+      "end": 495.84,
+      "word": "dead,",
+      "p": 0.54
+     },
+     {
+      "start": 495.98,
+      "end": 496.58,
+      "word": "hai.",
+      "p": 0.42
+     },
+     {
+      "start": 496.78,
+      "end": 497.18,
+      "word": "That's",
+      "p": 0.85
+     },
+     {
+      "start": 497.18,
+      "end": 497.22,
+      "word": "a",
+      "p": 0.98
+     },
+     {
+      "start": 497.22,
+      "end": 497.72,
+      "word": "stark",
+      "p": 0.99
+     },
+     {
+      "start": 497.72,
+      "end": 498.0,
+      "word": "way",
+      "p": 1.0
+     },
+     {
+      "start": 498.0,
+      "end": 498.16,
+      "word": "to",
+      "p": 1.0
+     },
+     {
+      "start": 498.16,
+      "end": 498.36,
+      "word": "put",
+      "p": 1.0
+     },
+     {
+      "start": 498.36,
+      "end": 498.52,
+      "word": "it.",
+      "p": 1.0
+     },
+     {
+      "start": 498.56,
+      "end": 498.86,
+      "word": "And",
+      "p": 0.97
+     },
+     {
+      "start": 498.86,
+      "end": 499.16,
+      "word": "if",
+      "p": 0.98
+     },
+     {
+      "start": 499.16,
+      "end": 499.28,
+      "word": "your",
+      "p": 0.99
+     },
+     {
+      "start": 499.28,
+      "end": 499.64,
+      "word": "finger",
+      "p": 1.0
+     },
+     {
+      "start": 499.64,
+      "end": 499.96,
+      "word": "falls,",
+      "p": 0.99
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "a": 611.4,
+  "b": 613.5,
+  "segments": [
+   {
+    "start": 609.9,
+    "end": 611.44,
+    "text": "It got the puppeteer all over again.",
+    "avg_logprob": -0.18,
+    "no_speech_prob": 0.13,
+    "words": [
+     {
+      "start": 609.9,
+      "end": 610.0,
+      "word": "It",
+      "p": 0.55
+     },
+     {
+      "start": 610.0,
+      "end": 610.16,
+      "word": "got",
+      "p": 1.0
+     },
+     {
+      "start": 610.16,
+      "end": 610.36,
+      "word": "the",
+      "p": 0.98
+     },
+     {
+      "start": 610.36,
+      "end": 610.84,
+      "word": "puppeteer",
+      "p": 0.99
+     },
+     {
+      "start": 610.84,
+      "end": 610.98,
+      "word": "all",
+      "p": 0.99
+     },
+     {
+      "start": 610.98,
+      "end": 611.16,
+      "word": "over",
+      "p": 1.0
+     },
+     {
+      "start": 611.16,
+      "end": 611.44,
+      "word": "again.",
+      "p": 1.0
+     }
+    ]
+   },
+   {
+    "start": 611.58,
+    "end": 614.86,
+    "text": "So the idea that he moves us and the idea that he wrote it all.",
+    "avg_logprob": -0.18,
+    "no_speech_prob": 0.13,
+    "words": [
+     {
+      "start": 611.58,
+      "end": 611.78,
+      "word": "So",
+      "p": 0.88
+     },
+     {
+      "start": 611.78,
+      "end": 611.94,
+      "word": "the",
+      "p": 0.96
+     },
+     {
+      "start": 611.94,
+      "end": 612.3,
+      "word": "idea",
+      "p": 1.0
+     },
+     {
+      "start": 612.3,
+      "end": 612.46,
+      "word": "that",
+      "p": 1.0
+     },
+     {
+      "start": 612.46,
+      "end": 612.56,
+      "word": "he",
+      "p": 1.0
+     },
+     {
+      "start": 612.56,
+      "end": 612.88,
+      "word": "moves",
+      "p": 0.99
+     },
+     {
+      "start": 612.88,
+      "end": 613.04,
+      "word": "us",
+      "p": 1.0
+     },
+     {
+      "start": 613.04,
+      "end": 613.5,
+      "word": "and",
+      "p": 0.62
+     },
+     {
+      "start": 613.5,
+      "end": 613.64,
+      "word": "the",
+      "p": 1.0
+     },
+     {
+      "start": 613.64,
+      "end": 614.02,
+      "word": "idea",
+      "p": 1.0
+     },
+     {
+      "start": 614.02,
+      "end": 614.22,
+      "word": "that",
+      "p": 1.0
+     },
+     {
+      "start": 614.22,
+      "end": 614.34,
+      "word": "he",
+      "p": 1.0
+     },
+     {
+      "start": 614.34,
+      "end": 614.58,
+      "word": "wrote",
+      "p": 1.0
+     },
+     {
+      "start": 614.58,
+      "end": 614.76,
+      "word": "it",
+      "p": 1.0
+     },
+     {
+      "start": 614.76,
+      "end": 614.86,
+      "word": "all.",
+      "p": 0.98
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "a": 690.5,
+  "b": 696.4,
+  "segments": [
+   {
+    "start": 689.0,
+    "end": 693.26,
+    "text": "practicing gyani is where it all starts so the remedy isn't pleasing someone up there",
+    "avg_logprob": -0.186,
+    "no_speech_prob": 0.304,
+    "words": [
+     {
+      "start": 689.0,
+      "end": 689.18,
+      "word": "practicing",
+      "p": 0.07
+     },
+     {
+      "start": 689.18,
+      "end": 689.5,
+      "word": "gyani",
+      "p": 0.55
+     },
+     {
+      "start": 689.5,
+      "end": 689.66,
+      "word": "is",
+      "p": 0.98
+     },
+     {
+      "start": 689.66,
+      "end": 689.78,
+      "word": "where",
+      "p": 1.0
+     },
+     {
+      "start": 689.78,
+      "end": 689.94,
+      "word": "it",
+      "p": 1.0
+     },
+     {
+      "start": 689.94,
+      "end": 690.08,
+      "word": "all",
+      "p": 1.0
+     },
+     {
+      "start": 690.08,
+      "end": 690.52,
+      "word": "starts",
+      "p": 1.0
+     },
+     {
+      "start": 690.52,
+      "end": 691.08,
+      "word": "so",
+      "p": 0.43
+     },
+     {
+      "start": 691.08,
+      "end": 691.28,
+      "word": "the",
+      "p": 0.99
+     },
+     {
+      "start": 691.28,
+      "end": 691.6,
+      "word": "remedy",
+      "p": 1.0
+     },
+     {
+      "start": 691.6,
+      "end": 692.12,
+      "word": "isn't",
+      "p": 1.0
+     },
+     {
+      "start": 692.12,
+      "end": 692.42,
+      "word": "pleasing",
+      "p": 1.0
+     },
+     {
+      "start": 692.42,
+      "end": 692.78,
+      "word": "someone",
+      "p": 1.0
+     },
+     {
+      "start": 692.78,
+      "end": 693.02,
+      "word": "up",
+      "p": 1.0
+     },
+     {
+      "start": 693.02,
+      "end": 693.26,
+      "word": "there",
+      "p": 1.0
+     }
+    ]
+   },
+   {
+    "start": 693.26,
+    "end": 697.82,
+    "text": "it's working on what's already in my hands just so let me tell you a little",
+    "avg_logprob": -0.186,
+    "no_speech_prob": 0.304,
+    "words": [
+     {
+      "start": 693.26,
+      "end": 694.08,
+      "word": "it's",
+      "p": 0.98
+     },
+     {
+      "start": 694.08,
+      "end": 694.4,
+      "word": "working",
+      "p": 1.0
+     },
+     {
+      "start": 694.4,
+      "end": 694.62,
+      "word": "on",
+      "p": 1.0
+     },
+     {
+      "start": 694.62,
+      "end": 694.9,
+      "word": "what's",
+      "p": 1.0
+     },
+     {
+      "start": 694.9,
+      "end": 695.3,
+      "word": "already",
+      "p": 1.0
+     },
+     {
+      "start": 695.3,
+      "end": 695.6,
+      "word": "in",
+      "p": 1.0
+     },
+     {
+      "start": 695.6,
+      "end": 695.72,
+      "word": "my",
+      "p": 1.0
+     },
+     {
+      "start": 695.72,
+      "end": 696.12,
+      "word": "hands",
+      "p": 1.0
+     },
+     {
+      "start": 696.12,
+      "end": 696.58,
+      "word": "just",
+      "p": 0.89
+     },
+     {
+      "start": 696.58,
+      "end": 696.8,
+      "word": "so",
+      "p": 1.0
+     },
+     {
+      "start": 696.8,
+      "end": 697.28,
+      "word": "let",
+      "p": 0.99
+     },
+     {
+      "start": 697.28,
+      "end": 697.44,
+      "word": "me",
+      "p": 1.0
+     },
+     {
+      "start": 697.44,
+      "end": 697.56,
+      "word": "tell",
+      "p": 1.0
+     },
+     {
+      "start": 697.56,
+      "end": 697.7,
+      "word": "you",
+      "p": 1.0
+     },
+     {
+      "start": 697.7,
+      "end": 697.82,
+      "word": "a",
+      "p": 0.98
+     },
+     {
+      "start": 697.82,
+      "end": 697.82,
+      "word": "little",
+      "p": 0.98
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "a": 849.5,
+  "b": 852.9,
+  "segments": [
+   {
+    "start": 848.0,
+    "end": 849.46,
+    "text": "Then everyone is welcome.",
+    "avg_logprob": -0.245,
+    "no_speech_prob": 0.213,
+    "words": [
+     {
+      "start": 848.0,
+      "end": 848.12,
+      "word": "Then",
+      "p": 0.3
+     },
+     {
+      "start": 848.12,
+      "end": 848.96,
+      "word": "everyone",
+      "p": 0.77
+     },
+     {
+      "start": 848.96,
+      "end": 849.18,
+      "word": "is",
+      "p": 1.0
+     },
+     {
+      "start": 849.18,
+      "end": 849.46,
+      "word": "welcome.",
+      "p": 1.0
+     }
+    ]
+   },
+   {
+    "start": 849.62,
+    "end": 852.02,
+    "text": "Let me hold on to the heart of it before we close.",
+    "avg_logprob": -0.245,
+    "no_speech_prob": 0.213,
+    "words": [
+     {
+      "start": 849.62,
+      "end": 849.82,
+      "word": "Let",
+      "p": 0.98
+     },
+     {
+      "start": 849.82,
+      "end": 850.0,
+      "word": "me",
+      "p": 1.0
+     },
+     {
+      "start": 850.0,
+      "end": 850.28,
+      "word": "hold",
+      "p": 1.0
+     },
+     {
+      "start": 850.28,
+      "end": 850.48,
+      "word": "on",
+      "p": 0.98
+     },
+     {
+      "start": 850.48,
+      "end": 850.62,
+      "word": "to",
+      "p": 1.0
+     },
+     {
+      "start": 850.62,
+      "end": 850.72,
+      "word": "the",
+      "p": 1.0
+     },
+     {
+      "start": 850.72,
+      "end": 851.0,
+      "word": "heart",
+      "p": 1.0
+     },
+     {
+      "start": 851.0,
+      "end": 851.14,
+      "word": "of",
+      "p": 1.0
+     },
+     {
+      "start": 851.14,
+      "end": 851.26,
+      "word": "it",
+      "p": 1.0
+     },
+     {
+      "start": 851.26,
+      "end": 851.52,
+      "word": "before",
+      "p": 0.99
+     },
+     {
+      "start": 851.52,
+      "end": 851.74,
+      "word": "we",
+      "p": 1.0
+     },
+     {
+      "start": 851.74,
+      "end": 852.02,
+      "word": "close.",
+      "p": 1.0
+     }
+    ]
+   },
+   {
+    "start": 852.52,
+    "end": 854.14,
+    "text": "My future isn't handed.",
+    "avg_logprob": -0.245,
+    "no_speech_prob": 0.213,
+    "words": [
+     {
+      "start": 852.52,
+      "end": 852.96,
+      "word": "My",
+      "p": 1.0
+     },
+     {
+      "start": 852.96,
+      "end": 853.36,
+      "word": "future",
+      "p": 1.0
+     },
+     {
+      "start": 853.36,
+      "end": 853.94,
+      "word": "isn't",
+      "p": 1.0
+     },
+     {
+      "start": 853.94,
+      "end": 854.14,
+      "word": "handed.",
+      "p": 0.99
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "a": 868.4,
+  "b": 872.4,
+  "segments": [
+   {
+    "start": 866.9,
+    "end": 868.36,
+    "text": "words that carry you to the real.",
+    "avg_logprob": -0.087,
+    "no_speech_prob": 0.413,
+    "words": [
+     {
+      "start": 866.9,
+      "end": 867.16,
+      "word": "words",
+      "p": 0.69
+     },
+     {
+      "start": 867.16,
+      "end": 867.36,
+      "word": "that",
+      "p": 1.0
+     },
+     {
+      "start": 867.36,
+      "end": 867.7,
+      "word": "carry",
+      "p": 1.0
+     },
+     {
+      "start": 867.7,
+      "end": 867.88,
+      "word": "you",
+      "p": 1.0
+     },
+     {
+      "start": 867.88,
+      "end": 868.02,
+      "word": "to",
+      "p": 1.0
+     },
+     {
+      "start": 868.02,
+      "end": 868.12,
+      "word": "the",
+      "p": 1.0
+     },
+     {
+      "start": 868.12,
+      "end": 868.36,
+      "word": "real.",
+      "p": 1.0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "a": 877.9,
+  "b": 883.5,
+  "segments": [
+   {
+    "start": 876.4,
+    "end": 877.86,
+    "text": "and who is writing it now?",
+    "avg_logprob": -0.399,
+    "no_speech_prob": 0.013,
+    "words": [
+     {
+      "start": 876.4,
+      "end": 876.84,
+      "word": "and",
+      "p": 0.31
+     },
+     {
+      "start": 876.84,
+      "end": 876.94,
+      "word": "who",
+      "p": 0.98
+     },
+     {
+      "start": 876.94,
+      "end": 877.08,
+      "word": "is",
+      "p": 0.98
+     },
+     {
+      "start": 877.08,
+      "end": 877.38,
+      "word": "writing",
+      "p": 0.99
+     },
+     {
+      "start": 877.38,
+      "end": 877.64,
+      "word": "it",
+      "p": 0.99
+     },
+     {
+      "start": 877.64,
+      "end": 877.86,
+      "word": "now?",
+      "p": 0.99
+     }
+    ]
+   }
+  ]
+ }
+]
