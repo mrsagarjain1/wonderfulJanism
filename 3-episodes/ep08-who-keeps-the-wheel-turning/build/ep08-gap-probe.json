@@ -1,0 +1,1421 @@
+[
+ {
+  "a": 21.2,
+  "b": 27.5,
+  "segments": [
+   {
+    "start": 19.7,
+    "end": 21.22,
+    "text": "the whole wheel of it.",
+    "avg_logprob": -0.267,
+    "no_speech_prob": 0.157,
+    "words": [
+     {
+      "start": 19.7,
+      "end": 20.3,
+      "word": "the",
+      "p": 0.48
+     },
+     {
+      "start": 20.3,
+      "end": 20.58,
+      "word": "whole",
+      "p": 1.0
+     },
+     {
+      "start": 20.58,
+      "end": 20.88,
+      "word": "wheel",
+      "p": 0.99
+     },
+     {
+      "start": 20.88,
+      "end": 21.04,
+      "word": "of",
+      "p": 1.0
+     },
+     {
+      "start": 21.04,
+      "end": 21.22,
+      "word": "it.",
+      "p": 1.0
+     }
+    ]
+   },
+   {
+    "start": 21.32,
+    "end": 24.5,
+    "text": "Yes, Harry, and look how far we've walked already, you know.",
+    "avg_logprob": -0.267,
+    "no_speech_prob": 0.157,
+    "words": [
+     {
+      "start": 21.32,
+      "end": 21.62,
+      "word": "Yes,",
+      "p": 0.82
+     },
+     {
+      "start": 21.62,
+      "end": 21.88,
+      "word": "Harry,",
+      "p": 0.99
+     },
+     {
+      "start": 22.06,
+      "end": 22.68,
+      "word": "and",
+      "p": 0.99
+     },
+     {
+      "start": 22.68,
+      "end": 23.0,
+      "word": "look",
+      "p": 1.0
+     },
+     {
+      "start": 23.0,
+      "end": 23.14,
+      "word": "how",
+      "p": 1.0
+     },
+     {
+      "start": 23.14,
+      "end": 23.44,
+      "word": "far",
+      "p": 1.0
+     },
+     {
+      "start": 23.44,
+      "end": 23.64,
+      "word": "we've",
+      "p": 0.77
+     },
+     {
+      "start": 23.64,
+      "end": 23.86,
+      "word": "walked",
+      "p": 1.0
+     },
+     {
+      "start": 23.86,
+      "end": 24.2,
+      "word": "already,",
+      "p": 1.0
+     },
+     {
+      "start": 24.32,
+      "end": 24.36,
+      "word": "you",
+      "p": 1.0
+     },
+     {
+      "start": 24.36,
+      "end": 24.5,
+      "word": "know.",
+      "p": 1.0
+     }
+    ]
+   },
+   {
+    "start": 25.3,
+    "end": 28.02,
+    "text": "We started with one question, who made me?",
+    "avg_logprob": -0.267,
+    "no_speech_prob": 0.157,
+    "words": [
+     {
+      "start": 25.3,
+      "end": 25.76,
+      "word": "We",
+      "p": 1.0
+     },
+     {
+      "start": 25.76,
+      "end": 26.08,
+      "word": "started",
+      "p": 1.0
+     },
+     {
+      "start": 26.08,
+      "end": 26.32,
+      "word": "with",
+      "p": 1.0
+     },
+     {
+      "start": 26.32,
+      "end": 26.48,
+      "word": "one",
+      "p": 1.0
+     },
+     {
+      "start": 26.48,
+      "end": 26.88,
+      "word": "question,",
+      "p": 1.0
+     },
+     {
+      "start": 27.02,
+      "end": 27.52,
+      "word": "who",
+      "p": 0.98
+     },
+     {
+      "start": 27.52,
+      "end": 27.8,
+      "word": "made",
+      "p": 1.0
+     },
+     {
+      "start": 27.8,
+      "end": 28.02,
+      "word": "me?",
+      "p": 1.0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "a": 83.2,
+  "b": 87.6,
+  "segments": [
+   {
+    "start": 81.7,
+    "end": 83.2,
+    "text": "Because nobody tells us it's secret.",
+    "avg_logprob": -0.234,
+    "no_speech_prob": 0.095,
+    "words": [
+     {
+      "start": 81.7,
+      "end": 81.84,
+      "word": "Because",
+      "p": 0.48
+     },
+     {
+      "start": 81.84,
+      "end": 82.06,
+      "word": "nobody",
+      "p": 0.99
+     },
+     {
+      "start": 82.06,
+      "end": 82.44,
+      "word": "tells",
+      "p": 0.99
+     },
+     {
+      "start": 82.44,
+      "end": 82.7,
+      "word": "us",
+      "p": 1.0
+     },
+     {
+      "start": 82.7,
+      "end": 82.9,
+      "word": "it's",
+      "p": 0.72
+     },
+     {
+      "start": 82.9,
+      "end": 83.2,
+      "word": "secret.",
+      "p": 0.96
+     }
+    ]
+   },
+   {
+    "start": 83.44,
+    "end": 84.86,
+    "text": "And that secret's what we're after.",
+    "avg_logprob": -0.234,
+    "no_speech_prob": 0.095,
+    "words": [
+     {
+      "start": 83.44,
+      "end": 83.56,
+      "word": "And",
+      "p": 0.61
+     },
+     {
+      "start": 83.56,
+      "end": 83.72,
+      "word": "that",
+      "p": 1.0
+     },
+     {
+      "start": 83.72,
+      "end": 84.28,
+      "word": "secret's",
+      "p": 0.83
+     },
+     {
+      "start": 84.28,
+      "end": 84.4,
+      "word": "what",
+      "p": 1.0
+     },
+     {
+      "start": 84.4,
+      "end": 84.58,
+      "word": "we're",
+      "p": 0.99
+     },
+     {
+      "start": 84.58,
+      "end": 84.86,
+      "word": "after.",
+      "p": 1.0
+     }
+    ]
+   },
+   {
+    "start": 85.48,
+    "end": 87.18,
+    "text": "Who's the maker of the thing inside?",
+    "avg_logprob": -0.234,
+    "no_speech_prob": 0.095,
+    "words": [
+     {
+      "start": 85.48,
+      "end": 85.94,
+      "word": "Who's",
+      "p": 0.99
+     },
+     {
+      "start": 85.94,
+      "end": 86.04,
+      "word": "the",
+      "p": 1.0
+     },
+     {
+      "start": 86.04,
+      "end": 86.4,
+      "word": "maker",
+      "p": 1.0
+     },
+     {
+      "start": 86.4,
+      "end": 86.6,
+      "word": "of",
+      "p": 1.0
+     },
+     {
+      "start": 86.6,
+      "end": 86.68,
+      "word": "the",
+      "p": 1.0
+     },
+     {
+      "start": 86.68,
+      "end": 86.9,
+      "word": "thing",
+      "p": 1.0
+     },
+     {
+      "start": 86.9,
+      "end": 87.18,
+      "word": "inside?",
+      "p": 1.0
+     }
+    ]
+   },
+   {
+    "start": 87.54,
+    "end": 89.0,
+    "text": "So hold this first Gyan.",
+    "avg_logprob": -0.234,
+    "no_speech_prob": 0.095,
+    "words": [
+     {
+      "start": 87.54,
+      "end": 87.8,
+      "word": "So",
+      "p": 0.99
+     },
+     {
+      "start": 87.8,
+      "end": 88.18,
+      "word": "hold",
+      "p": 0.91
+     },
+     {
+      "start": 88.18,
+      "end": 88.38,
+      "word": "this",
+      "p": 1.0
+     },
+     {
+      "start": 88.38,
+      "end": 88.68,
+      "word": "first",
+      "p": 0.99
+     },
+     {
+      "start": 88.68,
+      "end": 89.0,
+      "word": "Gyan.",
+      "p": 0.65
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "a": 105.0,
+  "b": 107.8,
+  "segments": [
+   {
+    "start": 103.5,
+    "end": 105.08,
+    "text": "Each of us turns his own.",
+    "avg_logprob": -0.347,
+    "no_speech_prob": 0.525,
+    "words": [
+     {
+      "start": 103.5,
+      "end": 104.22,
+      "word": "Each",
+      "p": 0.78
+     },
+     {
+      "start": 104.22,
+      "end": 104.32,
+      "word": "of",
+      "p": 1.0
+     },
+     {
+      "start": 104.32,
+      "end": 104.48,
+      "word": "us",
+      "p": 1.0
+     },
+     {
+      "start": 104.48,
+      "end": 104.7,
+      "word": "turns",
+      "p": 0.99
+     },
+     {
+      "start": 104.7,
+      "end": 104.86,
+      "word": "his",
+      "p": 1.0
+     },
+     {
+      "start": 104.86,
+      "end": 105.08,
+      "word": "own.",
+      "p": 0.92
+     }
+    ]
+   },
+   {
+    "start": 105.12,
+    "end": 106.92,
+    "text": "That phrase is in our physics too.",
+    "avg_logprob": -0.347,
+    "no_speech_prob": 0.525,
+    "words": [
+     {
+      "start": 105.12,
+      "end": 105.34,
+      "word": "That",
+      "p": 0.85
+     },
+     {
+      "start": 105.34,
+      "end": 105.7,
+      "word": "phrase",
+      "p": 1.0
+     },
+     {
+      "start": 105.7,
+      "end": 105.96,
+      "word": "is",
+      "p": 1.0
+     },
+     {
+      "start": 105.96,
+      "end": 106.16,
+      "word": "in",
+      "p": 1.0
+     },
+     {
+      "start": 106.16,
+      "end": 106.26,
+      "word": "our",
+      "p": 1.0
+     },
+     {
+      "start": 106.26,
+      "end": 106.58,
+      "word": "physics",
+      "p": 0.98
+     },
+     {
+      "start": 106.58,
+      "end": 106.92,
+      "word": "too.",
+      "p": 0.95
+     }
+    ]
+   },
+   {
+    "start": 107.56,
+    "end": 109.28,
+    "text": "Every action has an equal...",
+    "avg_logprob": -0.347,
+    "no_speech_prob": 0.525,
+    "words": [
+     {
+      "start": 107.56,
+      "end": 108.0,
+      "word": "Every",
+      "p": 1.0
+     },
+     {
+      "start": 108.0,
+      "end": 108.4,
+      "word": "action",
+      "p": 1.0
+     },
+     {
+      "start": 108.4,
+      "end": 108.72,
+      "word": "has",
+      "p": 1.0
+     },
+     {
+      "start": 108.72,
+      "end": 108.88,
+      "word": "an",
+      "p": 1.0
+     },
+     {
+      "start": 108.88,
+      "end": 109.28,
+      "word": "equal...",
+      "p": 0.8
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "a": 133.8,
+  "b": 136.0,
+  "segments": [
+   {
+    "start": 132.3,
+    "end": 133.82,
+    "text": "I did your feet right to this seat.",
+    "avg_logprob": -0.336,
+    "no_speech_prob": 0.15,
+    "words": [
+     {
+      "start": 132.3,
+      "end": 132.38,
+      "word": "I",
+      "p": 0.3
+     },
+     {
+      "start": 132.38,
+      "end": 132.44,
+      "word": "did",
+      "p": 0.39
+     },
+     {
+      "start": 132.44,
+      "end": 132.62,
+      "word": "your",
+      "p": 0.99
+     },
+     {
+      "start": 132.62,
+      "end": 132.88,
+      "word": "feet",
+      "p": 0.96
+     },
+     {
+      "start": 132.88,
+      "end": 133.14,
+      "word": "right",
+      "p": 0.97
+     },
+     {
+      "start": 133.14,
+      "end": 133.34,
+      "word": "to",
+      "p": 0.98
+     },
+     {
+      "start": 133.34,
+      "end": 133.52,
+      "word": "this",
+      "p": 0.98
+     },
+     {
+      "start": 133.52,
+      "end": 133.82,
+      "word": "seat.",
+      "p": 0.99
+     }
+    ]
+   },
+   {
+    "start": 133.98,
+    "end": 135.6,
+    "text": "And the ones who didn't come.",
+    "avg_logprob": -0.336,
+    "no_speech_prob": 0.15,
+    "words": [
+     {
+      "start": 133.98,
+      "end": 134.2,
+      "word": "And",
+      "p": 0.8
+     },
+     {
+      "start": 134.2,
+      "end": 134.36,
+      "word": "the",
+      "p": 1.0
+     },
+     {
+      "start": 134.36,
+      "end": 134.66,
+      "word": "ones",
+      "p": 1.0
+     },
+     {
+      "start": 134.66,
+      "end": 134.92,
+      "word": "who",
+      "p": 1.0
+     },
+     {
+      "start": 134.92,
+      "end": 135.34,
+      "word": "didn't",
+      "p": 1.0
+     },
+     {
+      "start": 135.34,
+      "end": 135.6,
+      "word": "come.",
+      "p": 1.0
+     }
+    ]
+   },
+   {
+    "start": 135.78,
+    "end": 137.4,
+    "text": "Ah, their bhaap pulled them.",
+    "avg_logprob": -0.336,
+    "no_speech_prob": 0.15,
+    "words": [
+     {
+      "start": 135.78,
+      "end": 136.14,
+      "word": "Ah,",
+      "p": 0.66
+     },
+     {
+      "start": 136.34,
+      "end": 136.74,
+      "word": "their",
+      "p": 0.82
+     },
+     {
+      "start": 136.74,
+      "end": 137.14,
+      "word": "bhaap",
+      "p": 0.59
+     },
+     {
+      "start": 137.14,
+      "end": 137.3,
+      "word": "pulled",
+      "p": 0.83
+     },
+     {
+      "start": 137.3,
+      "end": 137.4,
+      "word": "them.",
+      "p": 0.83
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "a": 161.5,
+  "b": 164.7,
+  "segments": [
+   {
+    "start": 160.0,
+    "end": 166.02,
+    "text": "only starts to turn on its own that's what people visit an astrologer for the chart the lucky",
+    "avg_logprob": -0.27,
+    "no_speech_prob": 0.196,
+    "words": [
+     {
+      "start": 160.0,
+      "end": 160.18,
+      "word": "only",
+      "p": 0.13
+     },
+     {
+      "start": 160.18,
+      "end": 160.38,
+      "word": "starts",
+      "p": 0.99
+     },
+     {
+      "start": 160.38,
+      "end": 160.64,
+      "word": "to",
+      "p": 1.0
+     },
+     {
+      "start": 160.64,
+      "end": 160.9,
+      "word": "turn",
+      "p": 1.0
+     },
+     {
+      "start": 160.9,
+      "end": 161.08,
+      "word": "on",
+      "p": 1.0
+     },
+     {
+      "start": 161.08,
+      "end": 161.26,
+      "word": "its",
+      "p": 0.98
+     },
+     {
+      "start": 161.26,
+      "end": 161.52,
+      "word": "own",
+      "p": 1.0
+     },
+     {
+      "start": 161.52,
+      "end": 162.12,
+      "word": "that's",
+      "p": 0.58
+     },
+     {
+      "start": 162.12,
+      "end": 162.22,
+      "word": "what",
+      "p": 1.0
+     },
+     {
+      "start": 162.22,
+      "end": 162.58,
+      "word": "people",
+      "p": 1.0
+     },
+     {
+      "start": 162.58,
+      "end": 162.96,
+      "word": "visit",
+      "p": 1.0
+     },
+     {
+      "start": 162.96,
+      "end": 163.22,
+      "word": "an",
+      "p": 1.0
+     },
+     {
+      "start": 163.22,
+      "end": 163.78,
+      "word": "astrologer",
+      "p": 1.0
+     },
+     {
+      "start": 163.78,
+      "end": 163.96,
+      "word": "for",
+      "p": 1.0
+     },
+     {
+      "start": 163.96,
+      "end": 164.78,
+      "word": "the",
+      "p": 0.97
+     },
+     {
+      "start": 164.78,
+      "end": 165.1,
+      "word": "chart",
+      "p": 1.0
+     },
+     {
+      "start": 165.1,
+      "end": 165.78,
+      "word": "the",
+      "p": 0.98
+     },
+     {
+      "start": 165.78,
+      "end": 166.02,
+      "word": "lucky",
+      "p": 0.99
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "a": 206.5,
+  "b": 209.4,
+  "segments": [
+   {
+    "start": 205.0,
+    "end": 206.46,
+    "text": "The hard days could hardly touch you.",
+    "avg_logprob": -0.231,
+    "no_speech_prob": 0.047,
+    "words": [
+     {
+      "start": 205.0,
+      "end": 205.1,
+      "word": "The",
+      "p": 0.68
+     },
+     {
+      "start": 205.1,
+      "end": 205.3,
+      "word": "hard",
+      "p": 0.98
+     },
+     {
+      "start": 205.3,
+      "end": 205.52,
+      "word": "days",
+      "p": 1.0
+     },
+     {
+      "start": 205.52,
+      "end": 205.7,
+      "word": "could",
+      "p": 1.0
+     },
+     {
+      "start": 205.7,
+      "end": 205.96,
+      "word": "hardly",
+      "p": 1.0
+     },
+     {
+      "start": 205.96,
+      "end": 206.24,
+      "word": "touch",
+      "p": 1.0
+     },
+     {
+      "start": 206.24,
+      "end": 206.46,
+      "word": "you.",
+      "p": 1.0
+     }
+    ]
+   },
+   {
+    "start": 206.58,
+    "end": 208.1,
+    "text": "So I'm shopping for my life, really.",
+    "avg_logprob": -0.231,
+    "no_speech_prob": 0.047,
+    "words": [
+     {
+      "start": 206.58,
+      "end": 206.78,
+      "word": "So",
+      "p": 0.98
+     },
+     {
+      "start": 206.78,
+      "end": 207.02,
+      "word": "I'm",
+      "p": 0.95
+     },
+     {
+      "start": 207.02,
+      "end": 207.3,
+      "word": "shopping",
+      "p": 1.0
+     },
+     {
+      "start": 207.3,
+      "end": 207.5,
+      "word": "for",
+      "p": 1.0
+     },
+     {
+      "start": 207.5,
+      "end": 207.6,
+      "word": "my",
+      "p": 1.0
+     },
+     {
+      "start": 207.6,
+      "end": 207.92,
+      "word": "life,",
+      "p": 1.0
+     },
+     {
+      "start": 207.92,
+      "end": 208.1,
+      "word": "really.",
+      "p": 1.0
+     }
+    ]
+   },
+   {
+    "start": 208.44,
+    "end": 209.08,
+    "text": "Every day.",
+    "avg_logprob": -0.231,
+    "no_speech_prob": 0.047,
+    "words": [
+     {
+      "start": 208.44,
+      "end": 208.84,
+      "word": "Every",
+      "p": 0.99
+     },
+     {
+      "start": 208.84,
+      "end": 209.08,
+      "word": "day.",
+      "p": 1.0
+     }
+    ]
+   },
+   {
+    "start": 209.26,
+    "end": 209.94,
+    "text": "Every day.",
+    "avg_logprob": -0.231,
+    "no_speech_prob": 0.047,
+    "words": [
+     {
+      "start": 209.26,
+      "end": 209.66,
+      "word": "Every",
+      "p": 0.99
+     },
+     {
+      "start": 209.66,
+      "end": 209.94,
+      "word": "day.",
+      "p": 1.0
+     }
+    ]
+   },
+   {
+    "start": 210.0,
+    "end": 210.88,
+    "text": "So which do you?",
+    "avg_logprob": -0.231,
+    "no_speech_prob": 0.047,
+    "words": [
+     {
+      "start": 210.0,
+      "end": 210.4,
+      "word": "So",
+      "p": 1.0
+     },
+     {
+      "start": 210.4,
+      "end": 210.58,
+      "word": "which",
+      "p": 1.0
+     },
+     {
+      "start": 210.58,
+      "end": 210.76,
+      "word": "do",
+      "p": 1.0
+     },
+     {
+      "start": 210.76,
+      "end": 210.88,
+      "word": "you?",
+      "p": 1.0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "a": 231.8,
+  "b": 235.0,
+  "segments": [
+   {
+    "start": 230.3,
+    "end": 231.78,
+    "text": "Round and round, you see the circle.",
+    "avg_logprob": -0.173,
+    "no_speech_prob": 0.179,
+    "words": [
+     {
+      "start": 230.3,
+      "end": 230.44,
+      "word": "Round",
+      "p": 0.48
+     },
+     {
+      "start": 230.44,
+      "end": 230.56,
+      "word": "and",
+      "p": 1.0
+     },
+     {
+      "start": 230.56,
+      "end": 230.76,
+      "word": "round,",
+      "p": 1.0
+     },
+     {
+      "start": 230.88,
+      "end": 231.26,
+      "word": "you",
+      "p": 1.0
+     },
+     {
+      "start": 231.26,
+      "end": 231.4,
+      "word": "see",
+      "p": 1.0
+     },
+     {
+      "start": 231.4,
+      "end": 231.52,
+      "word": "the",
+      "p": 1.0
+     },
+     {
+      "start": 231.52,
+      "end": 231.78,
+      "word": "circle.",
+      "p": 1.0
+     }
+    ]
+   },
+   {
+    "start": 231.96,
+    "end": 234.22,
+    "text": "So the hard days aren't dropped on me.",
+    "avg_logprob": -0.173,
+    "no_speech_prob": 0.179,
+    "words": [
+     {
+      "start": 231.96,
+      "end": 232.34,
+      "word": "So",
+      "p": 0.94
+     },
+     {
+      "start": 232.34,
+      "end": 232.54,
+      "word": "the",
+      "p": 0.98
+     },
+     {
+      "start": 232.54,
+      "end": 232.82,
+      "word": "hard",
+      "p": 1.0
+     },
+     {
+      "start": 232.82,
+      "end": 233.12,
+      "word": "days",
+      "p": 1.0
+     },
+     {
+      "start": 233.12,
+      "end": 233.62,
+      "word": "aren't",
+      "p": 1.0
+     },
+     {
+      "start": 233.62,
+      "end": 233.82,
+      "word": "dropped",
+      "p": 1.0
+     },
+     {
+      "start": 233.82,
+      "end": 234.04,
+      "word": "on",
+      "p": 1.0
+     },
+     {
+      "start": 234.04,
+      "end": 234.22,
+      "word": "me.",
+      "p": 1.0
+     }
+    ]
+   },
+   {
+    "start": 234.7,
+    "end": 236.22,
+    "text": "They're the fruit of what I reached.",
+    "avg_logprob": -0.173,
+    "no_speech_prob": 0.179,
+    "words": [
+     {
+      "start": 234.7,
+      "end": 235.1,
+      "word": "They're",
+      "p": 1.0
+     },
+     {
+      "start": 235.1,
+      "end": 235.18,
+      "word": "the",
+      "p": 1.0
+     },
+     {
+      "start": 235.18,
+      "end": 235.5,
+      "word": "fruit",
+      "p": 1.0
+     },
+     {
+      "start": 235.5,
+      "end": 235.7,
+      "word": "of",
+      "p": 1.0
+     },
+     {
+      "start": 235.7,
+      "end": 235.82,
+      "word": "what",
+      "p": 1.0
+     },
+     {
+      "start": 235.82,
+      "end": 235.98,
+      "word": "I",
+      "p": 1.0
+     },
+     {
+      "start": 235.98,
+      "end": 236.22,
+      "word": "reached.",
+      "p": 1.0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "a": 496.0,
+  "b": 498.6,
+  "segments": [
+   {
+    "start": 494.5,
+    "end": 496.04,
+    "text": "Lifetime on lifetime as a creature.",
+    "avg_logprob": -0.194,
+    "no_speech_prob": 0.459,
+    "words": [
+     {
+      "start": 494.5,
+      "end": 494.76,
+      "word": "Lifetime",
+      "p": 0.74
+     },
+     {
+      "start": 494.76,
+      "end": 494.92,
+      "word": "on",
+      "p": 0.96
+     },
+     {
+      "start": 494.92,
+      "end": 495.22,
+      "word": "lifetime",
+      "p": 0.6
+     },
+     {
+      "start": 495.22,
+      "end": 495.66,
+      "word": "as",
+      "p": 0.9
+     },
+     {
+      "start": 495.66,
+      "end": 495.72,
+      "word": "a",
+      "p": 0.99
+     },
+     {
+      "start": 495.72,
+      "end": 496.04,
+      "word": "creature.",
+      "p": 0.99
+     }
+    ]
+   },
+   {
+    "start": 496.24,
+    "end": 499.66,
+    "text": "So most of those lives, I wasn't even a person.",
+    "avg_logprob": -0.194,
+    "no_speech_prob": 0.459,
+    "words": [
+     {
+      "start": 496.24,
+      "end": 496.56,
+      "word": "So",
+      "p": 0.97
+     },
+     {
+      "start": 496.56,
+      "end": 496.9,
+      "word": "most",
+      "p": 0.96
+     },
+     {
+      "start": 496.9,
+      "end": 497.06,
+      "word": "of",
+      "p": 1.0
+     },
+     {
+      "start": 497.06,
+      "end": 497.24,
+      "word": "those",
+      "p": 1.0
+     },
+     {
+      "start": 497.24,
+      "end": 497.62,
+      "word": "lives,",
+      "p": 1.0
+     },
+     {
+      "start": 497.86,
+      "end": 498.6,
+      "word": "I",
+      "p": 0.99
+     },
+     {
+      "start": 498.6,
+      "end": 499.02,
+      "word": "wasn't",
+      "p": 1.0
+     },
+     {
+      "start": 499.02,
+      "end": 499.2,
+      "word": "even",
+      "p": 1.0
+     },
+     {
+      "start": 499.2,
+      "end": 499.34,
+      "word": "a",
+      "p": 1.0
+     },
+     {
+      "start": 499.34,
+      "end": 499.66,
+      "word": "person.",
+      "p": 1.0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "a": 644.8,
+  "b": 647.6,
+  "segments": [
+   {
+    "start": 643.3,
+    "end": 644.78,
+    "text": "Well, we open next time.",
+    "avg_logprob": -0.295,
+    "no_speech_prob": 0.169,
+    "words": [
+     {
+      "start": 643.3,
+      "end": 643.78,
+      "word": "Well,",
+      "p": 0.83
+     },
+     {
+      "start": 643.8,
+      "end": 644.08,
+      "word": "we",
+      "p": 0.99
+     },
+     {
+      "start": 644.08,
+      "end": 644.32,
+      "word": "open",
+      "p": 1.0
+     },
+     {
+      "start": 644.32,
+      "end": 644.52,
+      "word": "next",
+      "p": 1.0
+     },
+     {
+      "start": 644.52,
+      "end": 644.78,
+      "word": "time.",
+      "p": 1.0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "a": 664.0,
+  "b": 669.4,
+  "segments": [
+   {
+    "start": 662.5,
+    "end": 663.98,
+    "text": "Keep us turning on the wheel.",
+    "avg_logprob": -0.317,
+    "no_speech_prob": 0.059,
+    "words": [
+     {
+      "start": 662.5,
+      "end": 662.72,
+      "word": "Keep",
+      "p": 0.44
+     },
+     {
+      "start": 662.72,
+      "end": 663.04,
+      "word": "us",
+      "p": 0.94
+     },
+     {
+      "start": 663.04,
+      "end": 663.4,
+      "word": "turning",
+      "p": 0.96
+     },
+     {
+      "start": 663.4,
+      "end": 663.62,
+      "word": "on",
+      "p": 1.0
+     },
+     {
+      "start": 663.62,
+      "end": 663.7,
+      "word": "the",
+      "p": 0.99
+     },
+     {
+      "start": 663.7,
+      "end": 663.98,
+      "word": "wheel.",
+      "p": 0.98
+     }
+    ]
+   },
+   {
+    "start": 664.1,
+    "end": 669.24,
+    "text": "Boliye, Mahavir Bhagwan ki jai, Achari Shri Vishudh Sagarji Maharaj ki jai.",
+    "avg_logprob": -0.317,
+    "no_speech_prob": 0.059,
+    "words": [
+     {
+      "start": 664.1,
+      "end": 664.6,
+      "word": "Boliye,",
+      "p": 0.73
+     },
+     {
+      "start": 664.62,
+      "end": 665.56,
+      "word": "Mahavir",
+      "p": 0.78
+     },
+     {
+      "start": 665.56,
+      "end": 665.96,
+      "word": "Bhagwan",
+      "p": 0.83
+     },
+     {
+      "start": 665.96,
+      "end": 666.12,
+      "word": "ki",
+      "p": 0.7
+     },
+     {
+      "start": 666.12,
+      "end": 666.38,
+      "word": "jai,",
+      "p": 0.72
+     },
+     {
+      "start": 666.46,
+      "end": 667.42,
+      "word": "Achari",
+      "p": 0.64
+     },
+     {
+      "start": 667.42,
+      "end": 667.62,
+      "word": "Shri",
+      "p": 0.68
+     },
+     {
+      "start": 667.62,
+      "end": 667.94,
+      "word": "Vishudh",
+      "p": 0.6
+     },
+     {
+      "start": 667.94,
+      "end": 668.4,
+      "word": "Sagarji",
+      "p": 0.78
+     },
+     {
+      "start": 668.4,
+      "end": 668.84,
+      "word": "Maharaj",
+      "p": 0.98
+     },
+     {
+      "start": 668.84,
+      "end": 668.98,
+      "word": "ki",
+      "p": 0.97
+     },
+     {
+      "start": 668.98,
+      "end": 669.24,
+      "word": "jai.",
+      "p": 0.97
+     }
+    ]
+   }
+  ]
+ }
+]

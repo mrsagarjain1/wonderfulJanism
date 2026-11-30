@@ -1,0 +1,475 @@
+{
+ "remove": [],
+ "add": [
+  {
+   "start": 21.32,
+   "end": 21.62,
+   "word": "Yes,"
+  },
+  {
+   "start": 21.62,
+   "end": 21.88,
+   "word": "Harry,"
+  },
+  {
+   "start": 22.06,
+   "end": 22.68,
+   "word": "and"
+  },
+  {
+   "start": 22.68,
+   "end": 23.0,
+   "word": "look"
+  },
+  {
+   "start": 23.0,
+   "end": 23.14,
+   "word": "how"
+  },
+  {
+   "start": 23.14,
+   "end": 23.44,
+   "word": "far"
+  },
+  {
+   "start": 23.44,
+   "end": 23.64,
+   "word": "we've"
+  },
+  {
+   "start": 23.64,
+   "end": 23.86,
+   "word": "walked"
+  },
+  {
+   "start": 23.86,
+   "end": 24.2,
+   "word": "already,"
+  },
+  {
+   "start": 24.32,
+   "end": 24.36,
+   "word": "you"
+  },
+  {
+   "start": 24.36,
+   "end": 24.5,
+   "word": "know."
+  },
+  {
+   "start": 25.3,
+   "end": 25.76,
+   "word": "We"
+  },
+  {
+   "start": 25.76,
+   "end": 26.08,
+   "word": "started"
+  },
+  {
+   "start": 26.08,
+   "end": 26.32,
+   "word": "with"
+  },
+  {
+   "start": 26.32,
+   "end": 26.48,
+   "word": "one"
+  },
+  {
+   "start": 26.48,
+   "end": 26.88,
+   "word": "question,"
+  },
+  {
+   "start": 83.44,
+   "end": 83.56,
+   "word": "And"
+  },
+  {
+   "start": 83.56,
+   "end": 83.72,
+   "word": "that"
+  },
+  {
+   "start": 83.72,
+   "end": 84.28,
+   "word": "secret's"
+  },
+  {
+   "start": 84.28,
+   "end": 84.4,
+   "word": "what"
+  },
+  {
+   "start": 84.4,
+   "end": 84.58,
+   "word": "we're"
+  },
+  {
+   "start": 84.58,
+   "end": 84.86,
+   "word": "after."
+  },
+  {
+   "start": 85.48,
+   "end": 85.94,
+   "word": "Who's"
+  },
+  {
+   "start": 85.94,
+   "end": 86.04,
+   "word": "the"
+  },
+  {
+   "start": 86.04,
+   "end": 86.4,
+   "word": "maker"
+  },
+  {
+   "start": 86.4,
+   "end": 86.6,
+   "word": "of"
+  },
+  {
+   "start": 86.6,
+   "end": 86.68,
+   "word": "the"
+  },
+  {
+   "start": 86.68,
+   "end": 86.9,
+   "word": "thing"
+  },
+  {
+   "start": 86.9,
+   "end": 87.18,
+   "word": "inside?"
+  },
+  {
+   "start": 105.12,
+   "end": 105.34,
+   "word": "That"
+  },
+  {
+   "start": 105.34,
+   "end": 105.7,
+   "word": "phrase"
+  },
+  {
+   "start": 105.7,
+   "end": 105.96,
+   "word": "is"
+  },
+  {
+   "start": 105.96,
+   "end": 106.16,
+   "word": "in"
+  },
+  {
+   "start": 106.16,
+   "end": 106.26,
+   "word": "our"
+  },
+  {
+   "start": 106.26,
+   "end": 106.58,
+   "word": "physics"
+  },
+  {
+   "start": 106.58,
+   "end": 106.92,
+   "word": "too."
+  },
+  {
+   "start": 133.98,
+   "end": 134.2,
+   "word": "And"
+  },
+  {
+   "start": 134.2,
+   "end": 134.36,
+   "word": "the"
+  },
+  {
+   "start": 134.36,
+   "end": 134.66,
+   "word": "ones"
+  },
+  {
+   "start": 134.66,
+   "end": 134.92,
+   "word": "who"
+  },
+  {
+   "start": 134.92,
+   "end": 135.34,
+   "word": "didn't"
+  },
+  {
+   "start": 135.34,
+   "end": 135.6,
+   "word": "come."
+  },
+  {
+   "start": 161.52,
+   "end": 162.12,
+   "word": "that's"
+  },
+  {
+   "start": 162.12,
+   "end": 162.22,
+   "word": "what"
+  },
+  {
+   "start": 162.22,
+   "end": 162.58,
+   "word": "people"
+  },
+  {
+   "start": 162.58,
+   "end": 162.96,
+   "word": "visit"
+  },
+  {
+   "start": 162.96,
+   "end": 163.22,
+   "word": "an"
+  },
+  {
+   "start": 163.22,
+   "end": 163.78,
+   "word": "astrologer"
+  },
+  {
+   "start": 163.78,
+   "end": 163.96,
+   "word": "for"
+  },
+  {
+   "start": 206.58,
+   "end": 206.78,
+   "word": "So"
+  },
+  {
+   "start": 206.78,
+   "end": 207.02,
+   "word": "I'm"
+  },
+  {
+   "start": 207.02,
+   "end": 207.3,
+   "word": "shopping"
+  },
+  {
+   "start": 207.3,
+   "end": 207.5,
+   "word": "for"
+  },
+  {
+   "start": 207.5,
+   "end": 207.6,
+   "word": "my"
+  },
+  {
+   "start": 207.6,
+   "end": 207.92,
+   "word": "life,"
+  },
+  {
+   "start": 207.92,
+   "end": 208.1,
+   "word": "really."
+  },
+  {
+   "start": 208.44,
+   "end": 208.84,
+   "word": "Every"
+  },
+  {
+   "start": 208.84,
+   "end": 209.08,
+   "word": "day."
+  },
+  {
+   "start": 231.96,
+   "end": 232.34,
+   "word": "So"
+  },
+  {
+   "start": 232.34,
+   "end": 232.54,
+   "word": "the"
+  },
+  {
+   "start": 232.54,
+   "end": 232.82,
+   "word": "hard"
+  },
+  {
+   "start": 232.82,
+   "end": 233.12,
+   "word": "days"
+  },
+  {
+   "start": 233.12,
+   "end": 233.62,
+   "word": "aren't"
+  },
+  {
+   "start": 233.62,
+   "end": 233.82,
+   "word": "dropped"
+  },
+  {
+   "start": 233.82,
+   "end": 234.04,
+   "word": "on"
+  },
+  {
+   "start": 234.04,
+   "end": 234.22,
+   "word": "me."
+  },
+  {
+   "start": 496.24,
+   "end": 496.56,
+   "word": "So"
+  },
+  {
+   "start": 496.56,
+   "end": 496.9,
+   "word": "most"
+  },
+  {
+   "start": 496.9,
+   "end": 497.06,
+   "word": "of"
+  },
+  {
+   "start": 497.06,
+   "end": 497.24,
+   "word": "those"
+  },
+  {
+   "start": 497.24,
+   "end": 497.62,
+   "word": "lives,"
+  },
+  {
+   "start": 644.96,
+   "end": 645.16,
+   "word": "Let"
+  },
+  {
+   "start": 645.16,
+   "end": 645.32,
+   "word": "me"
+  },
+  {
+   "start": 645.32,
+   "end": 645.54,
+   "word": "hold"
+  },
+  {
+   "start": 645.54,
+   "end": 645.66,
+   "word": "the"
+  },
+  {
+   "start": 645.66,
+   "end": 645.94,
+   "word": "heart"
+  },
+  {
+   "start": 645.94,
+   "end": 646.1,
+   "word": "of"
+  },
+  {
+   "start": 646.1,
+   "end": 646.22,
+   "word": "it"
+  },
+  {
+   "start": 646.22,
+   "end": 646.48,
+   "word": "before"
+  },
+  {
+   "start": 646.48,
+   "end": 646.7,
+   "word": "we"
+  },
+  {
+   "start": 646.7,
+   "end": 646.98,
+   "word": "close."
+  },
+  {
+   "start": 664.28,
+   "end": 664.72,
+   "word": "Boliye,"
+  },
+  {
+   "start": 665.18,
+   "end": 665.56,
+   "word": "Mahavir"
+  },
+  {
+   "start": 665.56,
+   "end": 665.96,
+   "word": "Bhagwan"
+  },
+  {
+   "start": 665.96,
+   "end": 666.12,
+   "word": "ki"
+  },
+  {
+   "start": 666.12,
+   "end": 666.48,
+   "word": "jai!"
+  },
+  {
+   "start": 667.08,
+   "end": 667.42,
+   "word": "Acharya"
+  },
+  {
+   "start": 667.42,
+   "end": 667.62,
+   "word": "Shri"
+  },
+  {
+   "start": 667.62,
+   "end": 667.94,
+   "word": "Vishuddh"
+  },
+  {
+   "start": 667.94,
+   "end": 668.2,
+   "word": "Sagar"
+  },
+  {
+   "start": 668.2,
+   "end": 668.4,
+   "word": "Ji"
+  },
+  {
+   "start": 668.4,
+   "end": 668.84,
+   "word": "Maharaj"
+  },
+  {
+   "start": 668.84,
+   "end": 668.98,
+   "word": "ki"
+  },
+  {
+   "start": 668.98,
+   "end": 669.34,
+   "word": "jai!"
+  }
+ ]
+}

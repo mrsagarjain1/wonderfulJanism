@@ -1,0 +1,110 @@
+=== 21.20-27.50  (clip 19.70-29.00, rms 0.1192, auto language en p=0.99)
+  forced English:
+    [  19.70-  21.22] lp=-0.267 nsp=0.16 | the whole wheel of it.
+       the(19.70-20.30,p0.48)  whole(20.30-20.58,p1.0)  wheel(20.58-20.88,p0.99)  of(20.88-21.04,p1.0)  it.(21.04-21.22,p1.0)
+    [  21.32-  24.50] lp=-0.267 nsp=0.16 | Yes, Harry, and look how far we've walked already, you know.
+       Yes,(21.32-21.62,p0.82)  Harry,(21.62-21.88,p0.99)  and(22.06-22.68,p0.99)  look(22.68-23.00,p1.0)  how(23.00-23.14,p1.0)  far(23.14-23.44,p1.0)  we've(23.44-23.64,p0.77)  walked(23.64-23.86,p1.0)  already,(23.86-24.20,p1.0)  you(24.32-24.36,p1.0)  know.(24.36-24.50,p1.0)
+    [  25.30-  28.02] lp=-0.267 nsp=0.16 | We started with one question, who made me?
+       We(25.30-25.76,p1.0)  started(25.76-26.08,p1.0)  with(26.08-26.32,p1.0)  one(26.32-26.48,p1.0)  question,(26.48-26.88,p1.0)  who(27.02-27.52,p0.98)  made(27.52-27.80,p1.0)  me?(27.80-28.02,p1.0)
+  auto language:
+    [  19.70-  21.22] lp=-0.267 | the whole wheel of it.
+    [  21.32-  24.50] lp=-0.267 | Yes, Harry, and look how far we've walked already, you know.
+    [  25.30-  28.02] lp=-0.267 | We started with one question, who made me?
+=== 83.20-87.60  (clip 81.70-89.10, rms 0.1204, auto language en p=0.90)
+  forced English:
+    [  81.70-  83.20] lp=-0.234 nsp=0.10 | Because nobody tells us it's secret.
+       Because(81.70-81.84,p0.48)  nobody(81.84-82.06,p0.99)  tells(82.06-82.44,p0.99)  us(82.44-82.70,p1.0)  it's(82.70-82.90,p0.72)  secret.(82.90-83.20,p0.96)
+    [  83.44-  84.86] lp=-0.234 nsp=0.10 | And that secret's what we're after.
+       And(83.44-83.56,p0.61)  that(83.56-83.72,p1.0)  secret's(83.72-84.28,p0.83)  what(84.28-84.40,p1.0)  we're(84.40-84.58,p0.99)  after.(84.58-84.86,p1.0)
+    [  85.48-  87.18] lp=-0.234 nsp=0.10 | Who's the maker of the thing inside?
+       Who's(85.48-85.94,p0.99)  the(85.94-86.04,p1.0)  maker(86.04-86.40,p1.0)  of(86.40-86.60,p1.0)  the(86.60-86.68,p1.0)  thing(86.68-86.90,p1.0)  inside?(86.90-87.18,p1.0)
+    [  87.54-  89.00] lp=-0.234 nsp=0.10 | So hold this first Gyan.
+       So(87.54-87.80,p0.99)  hold(87.80-88.18,p0.91)  this(88.18-88.38,p1.0)  first(88.38-88.68,p0.99)  Gyan.(88.68-89.00,p0.65)
+  auto language:
+    [  81.70-  83.20] lp=-0.234 | Because nobody tells us it's secret.
+    [  83.44-  84.86] lp=-0.234 | And that secret's what we're after.
+    [  85.48-  87.18] lp=-0.234 | Who's the maker of the thing inside?
+    [  87.54-  89.00] lp=-0.234 | So hold this first Gyan.
+=== 105.00-107.80  (clip 103.50-109.30, rms 0.0922, auto language en p=0.95)
+  forced English:
+    [ 103.50- 105.08] lp=-0.347 nsp=0.53 | Each of us turns his own.
+       Each(103.50-104.22,p0.78)  of(104.22-104.32,p1.0)  us(104.32-104.48,p1.0)  turns(104.48-104.70,p0.99)  his(104.70-104.86,p1.0)  own.(104.86-105.08,p0.92)
+    [ 105.12- 106.92] lp=-0.347 nsp=0.53 | That phrase is in our physics too.
+       That(105.12-105.34,p0.85)  phrase(105.34-105.70,p1.0)  is(105.70-105.96,p1.0)  in(105.96-106.16,p1.0)  our(106.16-106.26,p1.0)  physics(106.26-106.58,p0.98)  too.(106.58-106.92,p0.95)
+    [ 107.56- 109.28] lp=-0.347 nsp=0.53 | Every action has an equal...
+       Every(107.56-108.00,p1.0)  action(108.00-108.40,p1.0)  has(108.40-108.72,p1.0)  an(108.72-108.88,p1.0)  equal...(108.88-109.28,p0.8)
+  auto language:
+    [ 103.50- 105.08] lp=-0.347 | Each of us turns his own.
+    [ 105.12- 106.92] lp=-0.347 | That phrase is in our physics too.
+    [ 107.56- 109.28] lp=-0.347 | Every action has an equal...
+=== 133.80-136.00  (clip 132.30-137.50, rms 0.1256, auto language en p=0.64)
+  forced English:
+    [ 132.30- 133.82] lp=-0.336 nsp=0.15 | I did your feet right to this seat.
+       I(132.30-132.38,p0.3)  did(132.38-132.44,p0.39)  your(132.44-132.62,p0.99)  feet(132.62-132.88,p0.96)  right(132.88-133.14,p0.97)  to(133.14-133.34,p0.98)  this(133.34-133.52,p0.98)  seat.(133.52-133.82,p0.99)
+    [ 133.98- 135.60] lp=-0.336 nsp=0.15 | And the ones who didn't come.
+       And(133.98-134.20,p0.8)  the(134.20-134.36,p1.0)  ones(134.36-134.66,p1.0)  who(134.66-134.92,p1.0)  didn't(134.92-135.34,p1.0)  come.(135.34-135.60,p1.0)
+    [ 135.78- 137.40] lp=-0.336 nsp=0.15 | Ah, their bhaap pulled them.
+       Ah,(135.78-136.14,p0.66)  their(136.34-136.74,p0.82)  bhaap(136.74-137.14,p0.59)  pulled(137.14-137.30,p0.83)  them.(137.30-137.40,p0.83)
+  auto language:
+    [ 132.30- 133.82] lp=-0.336 | I did your feet right to this seat.
+    [ 133.98- 135.60] lp=-0.336 | And the ones who didn't come.
+    [ 135.78- 137.40] lp=-0.336 | Ah, their bhaap pulled them.
+=== 161.50-164.70  (clip 160.00-166.20, rms 0.0983, auto language en p=0.95)
+  forced English:
+    [ 160.00- 166.02] lp=-0.270 nsp=0.20 | only starts to turn on its own that's what people visit an astrologer for the chart the lucky
+       only(160.00-160.18,p0.13)  starts(160.18-160.38,p0.99)  to(160.38-160.64,p1.0)  turn(160.64-160.90,p1.0)  on(160.90-161.08,p1.0)  its(161.08-161.26,p0.98)  own(161.26-161.52,p1.0)  that's(161.52-162.12,p0.58)  what(162.12-162.22,p1.0)  people(162.22-162.58,p1.0)  visit(162.58-162.96,p1.0)  an(162.96-163.22,p1.0)  astrologer(163.22-163.78,p1.0)  for(163.78-163.96,p1.0)  the(163.96-164.78,p0.97)  chart(164.78-165.10,p1.0)  the(165.10-165.78,p0.98)  lucky(165.78-166.02,p0.99)
+  auto language:
+    [ 160.00- 166.02] lp=-0.270 | only starts to turn on its own that's what people visit an astrologer for the chart the lucky
+=== 206.50-209.40  (clip 205.00-210.90, rms 0.1036, auto language en p=0.99)
+  forced English:
+    [ 205.00- 206.46] lp=-0.231 nsp=0.05 | The hard days could hardly touch you.
+       The(205.00-205.10,p0.68)  hard(205.10-205.30,p0.98)  days(205.30-205.52,p1.0)  could(205.52-205.70,p1.0)  hardly(205.70-205.96,p1.0)  touch(205.96-206.24,p1.0)  you.(206.24-206.46,p1.0)
+    [ 206.58- 208.10] lp=-0.231 nsp=0.05 | So I'm shopping for my life, really.
+       So(206.58-206.78,p0.98)  I'm(206.78-207.02,p0.95)  shopping(207.02-207.30,p1.0)  for(207.30-207.50,p1.0)  my(207.50-207.60,p1.0)  life,(207.60-207.92,p1.0)  really.(207.92-208.10,p1.0)
+    [ 208.44- 209.08] lp=-0.231 nsp=0.05 | Every day.
+       Every(208.44-208.84,p0.99)  day.(208.84-209.08,p1.0)
+    [ 209.26- 209.94] lp=-0.231 nsp=0.05 | Every day.
+       Every(209.26-209.66,p0.99)  day.(209.66-209.94,p1.0)
+    [ 210.00- 210.88] lp=-0.231 nsp=0.05 | So which do you?
+       So(210.00-210.40,p1.0)  which(210.40-210.58,p1.0)  do(210.58-210.76,p1.0)  you?(210.76-210.88,p1.0)
+  auto language:
+    [ 205.00- 206.46] lp=-0.231 | The hard days could hardly touch you.
+    [ 206.58- 208.10] lp=-0.231 | So I'm shopping for my life, really.
+    [ 208.44- 209.08] lp=-0.231 | Every day.
+    [ 209.26- 209.94] lp=-0.231 | Every day.
+    [ 210.00- 210.88] lp=-0.231 | So which do you?
+=== 231.80-235.00  (clip 230.30-236.50, rms 0.1035, auto language en p=0.98)
+  forced English:
+    [ 230.30- 231.78] lp=-0.173 nsp=0.18 | Round and round, you see the circle.
+       Round(230.30-230.44,p0.48)  and(230.44-230.56,p1.0)  round,(230.56-230.76,p1.0)  you(230.88-231.26,p1.0)  see(231.26-231.40,p1.0)  the(231.40-231.52,p1.0)  circle.(231.52-231.78,p1.0)
+    [ 231.96- 234.22] lp=-0.173 nsp=0.18 | So the hard days aren't dropped on me.
+       So(231.96-232.34,p0.94)  the(232.34-232.54,p0.98)  hard(232.54-232.82,p1.0)  days(232.82-233.12,p1.0)  aren't(233.12-233.62,p1.0)  dropped(233.62-233.82,p1.0)  on(233.82-234.04,p1.0)  me.(234.04-234.22,p1.0)
+    [ 234.70- 236.22] lp=-0.173 nsp=0.18 | They're the fruit of what I reached.
+       They're(234.70-235.10,p1.0)  the(235.10-235.18,p1.0)  fruit(235.18-235.50,p1.0)  of(235.50-235.70,p1.0)  what(235.70-235.82,p1.0)  I(235.82-235.98,p1.0)  reached.(235.98-236.22,p1.0)
+  auto language:
+    [ 230.30- 231.78] lp=-0.173 | Round and round, you see the circle.
+    [ 231.96- 234.22] lp=-0.173 | So the hard days aren't dropped on me.
+    [ 234.70- 236.22] lp=-0.173 | They're the fruit of what I reached.
+=== 496.00-498.60  (clip 494.50-500.10, rms 0.0955, auto language en p=0.91)
+  forced English:
+    [ 494.50- 496.04] lp=-0.194 nsp=0.46 | Lifetime on lifetime as a creature.
+       Lifetime(494.50-494.76,p0.74)  on(494.76-494.92,p0.96)  lifetime(494.92-495.22,p0.6)  as(495.22-495.66,p0.9)  a(495.66-495.72,p0.99)  creature.(495.72-496.04,p0.99)
+    [ 496.24- 499.66] lp=-0.194 nsp=0.46 | So most of those lives, I wasn't even a person.
+       So(496.24-496.56,p0.97)  most(496.56-496.90,p0.96)  of(496.90-497.06,p1.0)  those(497.06-497.24,p1.0)  lives,(497.24-497.62,p1.0)  I(497.86-498.60,p0.99)  wasn't(498.60-499.02,p1.0)  even(499.02-499.20,p1.0)  a(499.20-499.34,p1.0)  person.(499.34-499.66,p1.0)
+  auto language:
+    [ 494.50- 496.04] lp=-0.194 | Lifetime on lifetime as a creature.
+    [ 496.24- 499.66] lp=-0.194 | So most of those lives, I wasn't even a person.
+=== 644.80-647.60  (clip 643.30-649.10, rms 0.1021, auto language en p=0.96)
+  forced English:
+    [ 643.30- 644.78] lp=-0.295 nsp=0.17 | Well, we open next time.
+       Well,(643.30-643.78,p0.83)  we(643.80-644.08,p0.99)  open(644.08-644.32,p1.0)  next(644.32-644.52,p1.0)  time.(644.52-644.78,p1.0)
+  auto language:
+    [ 643.30- 644.78] lp=-0.295 | Well, we open next time.
+=== 664.00-669.40  (clip 662.50-670.90, rms 0.1066, auto language hi p=0.81)
+  forced English:
+    [ 662.50- 663.98] lp=-0.317 nsp=0.06 | Keep us turning on the wheel.
+       Keep(662.50-662.72,p0.44)  us(662.72-663.04,p0.94)  turning(663.04-663.40,p0.96)  on(663.40-663.62,p1.0)  the(663.62-663.70,p0.99)  wheel.(663.70-663.98,p0.98)
+    [ 664.10- 669.24] lp=-0.317 nsp=0.06 | Boliye, Mahavir Bhagwan ki jai, Achari Shri Vishudh Sagarji Maharaj ki jai.
+       Boliye,(664.10-664.60,p0.73)  Mahavir(664.62-665.56,p0.78)  Bhagwan(665.56-665.96,p0.83)  ki(665.96-666.12,p0.7)  jai,(666.12-666.38,p0.72)  Achari(666.46-667.42,p0.64)  Shri(667.42-667.62,p0.68)  Vishudh(667.62-667.94,p0.6)  Sagarji(667.94-668.40,p0.78)  Maharaj(668.40-668.84,p0.98)  ki(668.84-668.98,p0.97)  jai.(668.98-669.24,p0.97)
+  auto language:
+    [ 664.68- 669.20] lp=-0.080 | बोलिये, महावीर भगवान की जै, आचारि श्री विशुद्ध सागर जी महाराज की जै

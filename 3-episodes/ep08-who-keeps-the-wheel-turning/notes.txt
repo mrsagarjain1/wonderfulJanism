@@ -21,8 +21,9 @@ FILES
 - script.txt .......... the script. One host, Harry, and Muniraj in the first person. Follows the whole talk in its own order and
                         keeps ALL of Muniraj's teaching (the user's instruction), adding nothing from outside the talk EXCEPT the
                         real-world science the user asked for (SCIENCE ADDED below), all spoken by Harry. check_script.py 0 FAIL,
-                        0 WARN. list_words.py clean. Not rendered.
-- audio\ .............. empty until the user renders it in VoiceStudio.
+                        0 WARN. list_words.py clean. Rendered in VoiceStudio since (ep08.mp3, 11:09) and the main video is built:
+                        see the "video" entry in the VERSION LOG.
+- audio\ .............. empty; the VoiceStudio render lives in C:\Users\user\Documents\philosphy\podcast\rahasya-eng\ep08\ep08.mp3.
 
 WHERE EACH SECTION COMES FROM (script order = talk order; only the crowd banter, the local/named asides, the day-and-month lines
 and word-for-word repetition are cut)
@@ -113,3 +114,40 @@ VERSION LOG
                and science are unchanged. Now about 1,889 words, about 12.2 minutes. check_script.py 0 FAIL, 0 WARN (40 contractions,
                0 formal forms, Muniraj avg 24.1); list_words.py clean. The pre-rewrite version is backed up in
                4-tools\_logs\ep08-script-predictation-*.txt. Not rendered.
+ video         the script was rendered in VoiceStudio (ep08.mp3, 669.38 s = 11:09, host Harry) and the main video was built from it:
+               ep08-inner-science-video.mp4, 1920x1080, 24 fps, 669.4 s, 92.8 MB, -18.0 LUFS (loudness range 4.7 LU), true peak -1.5
+               dBFS, mono AAC, file title tag "Who Keeps the Wheel Turning? | Inner Science Episode 8" (slide 1 reads the same; "The Inner
+               Science of Karma" is only the deck's file name). Main video only: the user joins his own intro and outro, so no -final
+               file exists. ep08-captions.srt is timed to the main video (add his intro length for YouTube). Full render 7.4 min
+               (h264_nvenc p7 cq19, AAC 192k). The render is shorter than the ~12.2 min estimate because it speaks faster (1,891 words
+               in 11:09), not because anything is missing: the audit heard 1,878 words against the script's 1,891 (match 97.4 percent),
+               0 lines left out, 1 line flagged (line 62, only because Whisper wrote "250" and "25,000" as digits), and no gap of 1.5 s
+               or more between lines. Whisper dropped nine quiet stretches (81 words, patched from re-probes, nothing needed
+               re-rendering) and cannot hear the Hindi sign-off, so its 13 words are hand-timed (94 patched words in all, see
+               build\make_asr_patch.py).
+               Picture "Jain Wisdom Podcast in Golden Light.png" (1670x942: Muniraj left, Harry right, a mic stand each, the golden Jain
+               emblem on the wall, bare wall between the stands, NO side table) and the 12-slide deck "The_Inner_Science_of_Karma.pptx"
+               (slides on screen 84 percent of the time). The talk takes slide 12 "Stepping Clear" before slides 10 and 11 and returns to
+               it at the close, so the slides run 1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 10, 11, 12 (SCENE_LINES in build\make_ep08_assets.py);
+               the studio picture shows between them (script lines 3-8, 22-24, 35-39 and the sign-off, line 88).
+               NAME PILLS RAISED: the user said the host and Jain monk names were hidden by YouTube's time bar. The pills are still
+               474x94, at x=48 and x=1398, but now sit at y=846 to 940 (ep07: y=980), so their bottom edge is 140 px (13 percent) above
+               the frame's bottom; YouTube's bar covers the bottom 10 percent of a 480 px tall player and 13 percent of a 360 px one.
+               Mocked at 360, 480 and 720 px player heights (4-tools\_logs\ep08-yt-mock.png). The XL captions are unchanged (centred at
+               (960,1005), 820 px cap) and sit under the pills. Waveform: the mic-stand poles measured x 857-881 and 1092-1115, so the
+               free lane is x 882-1091 (210 px, centre 986.5) on bare wall; 16 bars at an 8.5 px pitch (ep07: 9.5) in PANEL_BOX
+               (898,836,1075,908) / MASK_BOX (908,844,157,56), about 33 px above a two-line caption and 16 px clear of each pole. The slide
+               screens carry the compact copy at SLIDE_PANEL_BOX (44,972,184,1040). Slide ghost check: max pixel difference 0 on all 12
+               layouts (pills and panel included).
+               SLIDE FRAME: the exported slides are 1920x1080 but the picture inside is only 1920x1070.7 (rows 0-4 white, row 5 half
+               white, rows 1076-1079 white). ep08 crops rows 6-1075 (crop=1920:1070:0:6), so no white strip shows under the gold border.
+               The ep05-ep07 builds cropped 20 rows off the bottom instead and left a 4 px white strip at the top of the slide frame:
+               the finished ep06 and ep07 videos show it on every sampled slide frame (50 of 50 and 46 of 46), ep08 on none (0 of 36).
+               ep05's slides are white at the top by design, so there it shows only on the title slide. The slide logo was removed on
+               all 12 slides in five cases (build\remove_slide_logo.py): a translucent pill on slide 3, a pill that hides the lower third of
+               a ring ornament on slide 7, bare dark text on slides 1, 4-6 and 8-11, bare white text on slide 2, flat white on slide 12.
+               291 caption cues holding all 1,891 script words, 0 with two speakers, 0 shown early or late by more than 0.35 s, 0 blank
+               while the voice spoke; 21 cues have one or two words (7.2 percent; ep07 9.2). The new terms are spelled as in
+               ep08_align.TERMS (Siddha Shila, sangati, guru, narak, manushya, kashay). Scratch layout scripts still in build\:
+               _measure_positions.py, _mock_candidates.py, _mock_frames.py. Not committed: build\ and the captions file are new and
+               untracked.

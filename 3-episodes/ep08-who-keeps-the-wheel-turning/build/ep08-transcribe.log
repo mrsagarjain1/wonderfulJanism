@@ -1,0 +1,80 @@
+[audio] decoding C:\Users\user\Documents\philosphy\podcast\rahasya-eng\ep08\ep08.mp3
+[audio] 669.4 s (11:09)
+[plan] 73 pieces
+[model] loading large-v3 on cuda (float16)
+[model] ready
+[piece   1/73] 0:00-0:07  105 chars
+[piece   2/73] 0:07-0:16  146 chars
+[piece   3/73] 0:16-0:27   89 chars
+[piece   4/73] 0:27-0:34  126 chars
+[piece   5/73] 0:34-0:42   98 chars
+[piece   6/73] 0:42-0:51  103 chars
+[piece   7/73] 0:51-1:00  142 chars
+[piece   8/73] 1:00-1:10  151 chars
+[piece   9/73] 1:10-1:18  106 chars
+[piece  10/73] 1:18-1:27   71 chars
+[piece  11/73] 1:27-1:36  122 chars
+[piece  12/73] 1:36-1:47  108 chars
+[piece  13/73] 1:47-1:58  176 chars
+[piece  14/73] 1:58-2:08  179 chars
+[piece  15/73] 2:08-2:15   90 chars
+[piece  16/73] 2:15-2:24  128 chars
+[piece  17/73] 2:24-2:35  168 chars
+[piece  18/73] 2:35-2:44   90 chars
+[piece  19/73] 2:44-2:52  111 chars
+[piece  20/73] 2:52-3:01  122 chars
+[piece  21/73] 3:01-3:13  113 chars
+[piece  22/73] 3:13-3:20  123 chars
+[piece  23/73] 3:20-3:29  110 chars
+[piece  24/73] 3:29-3:37  114 chars
+[piece  25/73] 3:37-3:46  149 chars
+[piece  26/73] 3:46-3:54   97 chars
+[piece  27/73] 3:54-4:03  126 chars
+[piece  28/73] 4:03-4:12  131 chars
+[piece  29/73] 4:12-4:22  157 chars
+[piece  30/73] 4:22-4:33  165 chars
+[piece  31/73] 4:33-4:41   79 chars
+[piece  32/73] 4:41-4:51  130 chars
+[piece  33/73] 4:51-4:59  128 chars
+[piece  34/73] 4:59-5:07  123 chars
+[piece  35/73] 5:07-5:15  111 chars
+[piece  36/73] 5:15-5:25  139 chars
+[piece  37/73] 5:25-5:35  158 chars
+[piece  38/73] 5:35-5:43  120 chars
+[piece  39/73] 5:43-5:50  126 chars
+[piece  40/73] 5:50-6:00  168 chars
+[piece  41/73] 6:00-6:08   81 chars
+[piece  42/73] 6:08-6:17  139 chars
+[piece  43/73] 6:17-6:28  157 chars
+[piece  44/73] 6:28-6:38  151 chars
+[piece  45/73] 6:38-6:46  109 chars
+[piece  46/73] 6:46-6:56  125 chars
+[piece  47/73] 6:56-7:07  147 chars
+[piece  48/73] 7:07-7:17  174 chars
+[piece  49/73] 7:17-7:26  133 chars
+[piece  50/73] 7:26-7:35  117 chars
+[piece  51/73] 7:35-7:47  157 chars
+[piece  52/73] 7:47-7:55  107 chars
+[piece  53/73] 7:55-8:03  126 chars
+[piece  54/73] 8:03-8:10  103 chars
+[piece  55/73] 8:10-8:18   77 chars
+[piece  56/73] 8:18-8:29  159 chars
+[piece  57/73] 8:29-8:39  143 chars
+[piece  58/73] 8:39-8:48  123 chars
+[piece  59/73] 8:48-8:57  138 chars
+[piece  60/73] 8:57-9:05   84 chars
+[piece  61/73] 9:05-9:13  111 chars
+[piece  62/73] 9:13-9:24  159 chars
+[piece  63/73] 9:24-9:34  167 chars
+[piece  64/73] 9:34-9:45  132 chars
+[piece  65/73] 9:45-9:56  146 chars
+[piece  66/73] 9:56-10:04  116 chars
+[piece  67/73] 10:04-10:11  103 chars
+[piece  68/73] 10:11-10:23  160 chars
+[piece  69/73] 10:23-10:31  105 chars
+[piece  70/73] 10:31-10:38  102 chars
+[piece  71/73] 10:38-10:47  114 chars
+[piece  72/73] 10:47-10:57  158 chars
+[piece  73/73] 10:57-11:09  121 chars
+[done] 9147 characters, 72 s wall time (9.3x realtime)
+[EXIT ok]

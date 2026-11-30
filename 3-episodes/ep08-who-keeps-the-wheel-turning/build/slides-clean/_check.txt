@@ -1,0 +1,12 @@
+slide-01.png [text]: text, donor 295 px left (dy=0), ring mismatch 218
+slide-02.png [text-white]: text, donor 266 px left (dy=-1), ring mismatch 385
+slide-03.png [pill]: pill, band: shift s=206 dy=1 cost 322; corner: mirror dx=0 dy=-2 cost 335
+slide-04.png [text]: text, donor 263 px left (dy=1), ring mismatch 397
+slide-05.png [text]: text, donor 265 px left (dy=-1), ring mismatch 366
+slide-06.png [text]: text, donor 267 px left (dy=-1), ring mismatch 298
+slide-07.png [pill-ring]: pill+ring, rules donor 395 px left (dy=-1) cost 713, ring reflected about y=1021.5
+slide-08.png [text]: text, donor 266 px left (dy=-1), ring mismatch 280
+slide-09.png [text]: text, donor 265 px left (dy=1), ring mismatch 252
+slide-10.png [text]: text, donor 266 px left (dy=1), ring mismatch 241
+slide-11.png [text]: text, donor 263 px left (dy=-1), ring mismatch 234
+slide-12.png [white]: flat white [255.0, 255.0, 255.0], ring std 0.32

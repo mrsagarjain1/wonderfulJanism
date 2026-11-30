@@ -1,0 +1,77 @@
+[
+ {
+  "a": 644.96,
+  "b": 647.5,
+  "segments": [
+   {
+    "start": 644.96,
+    "end": 646.98,
+    "text": "Let me hold the heart of it before we close.",
+    "avg_logprob": -0.235,
+    "no_speech_prob": 0.022,
+    "words": [
+     {
+      "start": 644.96,
+      "end": 645.16,
+      "word": "Let",
+      "p": 0.87
+     },
+     {
+      "start": 645.16,
+      "end": 645.32,
+      "word": "me",
+      "p": 1.0
+     },
+     {
+      "start": 645.32,
+      "end": 645.54,
+      "word": "hold",
+      "p": 1.0
+     },
+     {
+      "start": 645.54,
+      "end": 645.66,
+      "word": "the",
+      "p": 1.0
+     },
+     {
+      "start": 645.66,
+      "end": 645.94,
+      "word": "heart",
+      "p": 0.99
+     },
+     {
+      "start": 645.94,
+      "end": 646.1,
+      "word": "of",
+      "p": 1.0
+     },
+     {
+      "start": 646.1,
+      "end": 646.22,
+      "word": "it",
+      "p": 1.0
+     },
+     {
+      "start": 646.22,
+      "end": 646.48,
+      "word": "before",
+      "p": 0.99
+     },
+     {
+      "start": 646.48,
+      "end": 646.7,
+      "word": "we",
+      "p": 1.0
+     },
+     {
+      "start": 646.7,
+      "end": 646.98,
+      "word": "close.",
+      "p": 1.0
+     }
+    ]
+   }
+  ]
+ }
+]

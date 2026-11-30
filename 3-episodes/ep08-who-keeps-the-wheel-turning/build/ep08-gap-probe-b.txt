@@ -1,0 +1,6 @@
+=== 644.60-647.80  (clip 644.60-647.80, rms 0.0842, auto language en p=0.98)
+  forced English:
+    [ 644.60- 646.98] lp=-0.110 nsp=0.52 | Let me hold the heart of it before we close.
+       Let(644.60-644.98,p0.55)  me(644.98-645.32,p1.0)  hold(645.32-645.52,p1.0)  the(645.52-645.68,p1.0)  heart(645.68-645.94,p1.0)  of(645.94-646.10,p1.0)  it(646.10-646.22,p1.0)  before(646.22-646.46,p1.0)  we(646.46-646.70,p1.0)  close.(646.70-646.98,p1.0)
+  auto language:
+    [ 644.60- 646.98] lp=-0.110 | Let me hold the heart of it before we close.
