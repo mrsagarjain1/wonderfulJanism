@@ -1,0 +1,7468 @@
+{
+ "ranges": [
+  {
+   "start": 0.0,
+   "end": 3686.28,
+   "blocks": []
+  }
+ ],
+ "pieces": [
+  {
+   "range": 1,
+   "start": 0.0,
+   "end": 10.56,
+   "segments": [
+    {
+     "start": 0.0,
+     "end": 7.0,
+     "text": "ओम् नमः सिदेव्या",
+     "avg_logprob": -0.25,
+     "no_speech_prob": 0.71,
+     "compression_ratio": 0.86
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 10.56,
+   "end": 22.0,
+   "segments": [
+    {
+     "start": 10.56,
+     "end": 20.56,
+     "text": "आम नमः सिदे ब्याहा",
+     "avg_logprob": -0.313,
+     "no_speech_prob": 0.812,
+     "compression_ratio": 0.91
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 22.0,
+   "end": 31.88,
+   "segments": [
+    {
+     "start": 22.0,
+     "end": 30.0,
+     "text": "मोक्षे मार्ग सिने तारम",
+     "avg_logprob": -0.221,
+     "no_speech_prob": 0.617,
+     "compression_ratio": 1.05
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 31.88,
+   "end": 41.06,
+   "segments": [
+    {
+     "start": 31.88,
+     "end": 40.76,
+     "text": "बित्तारं कर्म भू ब्रतां ज्यातारं",
+     "avg_logprob": -0.151,
+     "no_speech_prob": 0.631,
+     "compression_ratio": 1.38
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 41.06,
+   "end": 52.06,
+   "segments": [
+    {
+     "start": 41.06,
+     "end": 50.62,
+     "text": "विश्व तत्वानाम वन्दे तद गुण लबधाई",
+     "avg_logprob": -0.203,
+     "no_speech_prob": 0.667,
+     "compression_ratio": 1.22
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 52.06,
+   "end": 59.96,
+   "segments": [
+    {
+     "start": 52.06,
+     "end": 56.92,
+     "text": "वन्दे तद गुण लाब धाई",
+     "avg_logprob": -0.257,
+     "no_speech_prob": 0.04,
+     "compression_ratio": 0.96
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 59.96,
+   "end": 70.1,
+   "segments": [
+    {
+     "start": 59.96,
+     "end": 69.86,
+     "text": "इनमो अरिहंताणम् इनमो सिद्धाणम् इनमो आयिरियाणम्",
+     "avg_logprob": -0.202,
+     "no_speech_prob": 0.419,
+     "compression_ratio": 1.78
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 70.1,
+   "end": 79.98,
+   "segments": [
+    {
+     "start": 70.1,
+     "end": 78.58,
+     "text": "इडमो वज्जायाडम इडमो लोई सब साहूडम",
+     "avg_logprob": -0.16,
+     "no_speech_prob": 0.846,
+     "compression_ratio": 1.29
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 79.98,
+   "end": 90.64,
+   "segments": [
+    {
+     "start": 79.98,
+     "end": 83.84,
+     "text": "मुलियनन्तानन्त सिद्ध परमेश्टि भगवाने की",
+     "avg_logprob": -0.157,
+     "no_speech_prob": 0.771,
+     "compression_ratio": 1.3
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 90.64,
+   "end": 100.28,
+   "segments": [
+    {
+     "start": 90.64,
+     "end": 99.6,
+     "text": "देवादी देव एक हजर आठ आधिनात भगवाने की, देवादी देव एक हजर आठ चिंतामनी पारशनात भगवाने की,",
+     "avg_logprob": -0.08,
+     "no_speech_prob": 0.506,
+     "compression_ratio": 2.16
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 100.28,
+   "end": 107.9,
+   "segments": [
+    {
+     "start": 100.28,
+     "end": 107.7,
+     "text": "परंपूज्य आजर्बक्वन कुन्दु कुन्द देव की, परंपूज्य आजर्बक्वन उमास्वामी महमुनि राज की,",
+     "avg_logprob": -0.116,
+     "no_speech_prob": 0.804,
+     "compression_ratio": 2.1
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 107.9,
+   "end": 118.8,
+   "segments": [
+    {
+     "start": 107.9,
+     "end": 112.06,
+     "text": "परंपु जिया चर्वग्वन समंत भद्र स्वामी महा मुनिराज की",
+     "avg_logprob": -0.107,
+     "no_speech_prob": 0.815,
+     "compression_ratio": 2.08
+    },
+    {
+     "start": 112.06,
+     "end": 118.16,
+     "text": "परंपु जिराश्ट गरब गणाचार स्री 108 विराक सागर जी महा मुनिराज की",
+     "avg_logprob": -0.107,
+     "no_speech_prob": 0.815,
+     "compression_ratio": 2.08
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 118.8,
+   "end": 129.88,
+   "segments": [
+    {
+     "start": 118.8,
+     "end": 128.04,
+     "text": "परम्पूज अध्यात्मियोगी चर्यास्रमनिया चर्परवर स्री 108 विशुद्ध सागजी महमुनिराज की द्वादशांग जिन्वानी माता की",
+     "avg_logprob": -0.11,
+     "no_speech_prob": 0.622,
+     "compression_ratio": 1.87
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 129.88,
+   "end": 139.82,
+   "segments": [
+    {
+     "start": 129.88,
+     "end": 138.04,
+     "text": "विगत गुष्टि ना से",
+     "avg_logprob": -0.439,
+     "no_speech_prob": 0.234,
+     "compression_ratio": 0.9
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 139.82,
+   "end": 151.1,
+   "segments": [
+    {
+     "start": 139.82,
+     "end": 150.72,
+     "text": "हमने जगत के उन रहस्यों को समझने का प्रियास प्रारम किया था जिस जगत में मैं स्वयं भी रहा करता हूँ",
+     "avg_logprob": -0.059,
+     "no_speech_prob": 0.08,
+     "compression_ratio": 1.86
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 151.1,
+   "end": 161.3,
+   "segments": [
+    {
+     "start": 151.1,
+     "end": 154.98,
+     "text": "मेरे जीवन में जो कुछ घटित होता है",
+     "avg_logprob": -0.075,
+     "no_speech_prob": 0.173,
+     "compression_ratio": 1.75
+    },
+    {
+     "start": 154.98,
+     "end": 160.36,
+     "text": "यह विश्व में घटित होने वाले घटनाकरम से बिन्न नहीं है",
+     "avg_logprob": -0.075,
+     "no_speech_prob": 0.173,
+     "compression_ratio": 1.75
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 161.3,
+   "end": 171.08,
+   "segments": [
+    {
+     "start": 161.3,
+     "end": 171.06,
+     "text": "जो कुछ इस विश्व में दिखाई दे रहा है, इस लोक में दिखाई दे रहा है, इस संसार में दिखाई दे रहा है, यह मेरे साथ भी हुआ करता है।",
+     "avg_logprob": -0.041,
+     "no_speech_prob": 0.144,
+     "compression_ratio": 2.36
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 171.08,
+   "end": 182.34,
+   "segments": [
+    {
+     "start": 171.08,
+     "end": 182.16,
+     "text": "और यह प्रक्रिया हम समस्ते समस्ते यहां तक पहुँच गए थे कि इस संसार की सारी की सारी चक्रमई विवस्था",
+     "avg_logprob": -0.044,
+     "no_speech_prob": 0.024,
+     "compression_ratio": 1.91
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 182.34,
+   "end": 190.06,
+   "segments": [
+    {
+     "start": 182.34,
+     "end": 186.24,
+     "text": "किस प्रकार से संचालित हो सकती है",
+     "avg_logprob": -0.032,
+     "no_speech_prob": 0.158,
+     "compression_ratio": 1.69
+    },
+    {
+     "start": 186.24,
+     "end": 189.82,
+     "text": "इस बात को हमने बहुत अच्छे से विचार कर लिया",
+     "avg_logprob": -0.032,
+     "no_speech_prob": 0.158,
+     "compression_ratio": 1.69
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 190.06,
+   "end": 201.0,
+   "segments": [
+    {
+     "start": 190.06,
+     "end": 199.84,
+     "text": "कि मैंने चक्र तो लगाया है और चक्र में मैं पढ़ा हुआ हूँ लिकिन आखिर ये चक्र में गती कौन प्रदान करता है",
+     "avg_logprob": -0.053,
+     "no_speech_prob": 0.019,
+     "compression_ratio": 1.87
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 201.0,
+   "end": 210.66,
+   "segments": [
+    {
+     "start": 201.0,
+     "end": 210.04,
+     "text": "आपने एक लोग एक गीत जरूर सुना होगा जितनी चाबी भरी",
+     "avg_logprob": -0.099,
+     "no_speech_prob": 0.118,
+     "compression_ratio": 1.33
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 210.66,
+   "end": 220.82,
+   "segments": [
+    {
+     "start": 210.66,
+     "end": 220.52,
+     "text": "राम ने उतना चले खिलोना, क्या कोई ऐसा है जो मेरे इस ब्रह्मन में,",
+     "avg_logprob": -0.082,
+     "no_speech_prob": 0.202,
+     "compression_ratio": 1.49
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 220.82,
+   "end": 231.08,
+   "segments": [
+    {
+     "start": 220.82,
+     "end": 230.74,
+     "text": "चाबी भरने माला है कोई ऐसा तो होगा जो मेरे इस ब्रह्मण का कारण बन रहा होगा किसी ने तो पहले चाबी भरना प्रारम की होगी तो इस बात को हमने बहुत",
+     "avg_logprob": -0.056,
+     "no_speech_prob": 0.115,
+     "compression_ratio": 2.12
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 231.08,
+   "end": 242.54,
+   "segments": [
+    {
+     "start": 231.08,
+     "end": 241.52,
+     "text": "दिनों से समझ लिया है कि यहाँ परमात्मा भी वह स्वतंत्र है वह मेरे अंतरंग में चावी भड़ने वाला तो नहीं है",
+     "avg_logprob": -0.059,
+     "no_speech_prob": 0.016,
+     "compression_ratio": 1.76
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 242.54,
+   "end": 251.42,
+   "segments": [
+    {
+     "start": 242.54,
+     "end": 250.18,
+     "text": "परमात्मा जो है वह मुझे संचालित नहीं कर रहा है तो परमात्मा का ज्ञान भी मुझे संचालित नहीं कर रहा है",
+     "avg_logprob": -0.047,
+     "no_speech_prob": 0.087,
+     "compression_ratio": 2.22
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 251.42,
+   "end": 261.22,
+   "segments": [
+    {
+     "start": 251.42,
+     "end": 256.52,
+     "text": "केवली भगवान ने जैसा देखा वैसा मेरे साथ नहीं होता है",
+     "avg_logprob": -0.053,
+     "no_speech_prob": 0.151,
+     "compression_ratio": 1.77
+    },
+    {
+     "start": 256.52,
+     "end": 260.92,
+     "text": "बिल्कुल आप आज इस बात को बहुत अच्छे से समझ लेना",
+     "avg_logprob": -0.053,
+     "no_speech_prob": 0.151,
+     "compression_ratio": 1.77
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 261.22,
+   "end": 272.62,
+   "segments": [
+    {
+     "start": 261.22,
+     "end": 271.66,
+     "text": "केवली भगवान ने जैसा देखा है, वैसा मेरे साथ नहीं होता है, यदि केवली भगवान के ज्ञान में आने वाली वस्तु से मेरा परिणमन होगा.",
+     "avg_logprob": -0.043,
+     "no_speech_prob": 0.073,
+     "compression_ratio": 2.03
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 272.62,
+   "end": 283.02,
+   "segments": [
+    {
+     "start": 272.62,
+     "end": 277.54,
+     "text": "तो फिर भगवान मेरे कड़ता धरता हो जाएंगे",
+     "avg_logprob": -0.124,
+     "no_speech_prob": 0.055,
+     "compression_ratio": 2.25
+    },
+    {
+     "start": 277.54,
+     "end": 283.24,
+     "text": "भगवान मेरे कड़ता धरता हो जाएंगे इस जगत में करते हैं",
+     "avg_logprob": -0.124,
+     "no_speech_prob": 0.055,
+     "compression_ratio": 2.25
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 283.02,
+   "end": 292.36,
+   "segments": [
+    {
+     "start": 283.02,
+     "end": 292.16,
+     "text": "कण कण स्वतंतता की विवस्था नष्ट हो जाएगी अर्थात वे चहे स्वयम कहो आत्मा और ज्ञान दो भिन्न वस्तु नहीं है आत्मा",
+     "avg_logprob": -0.106,
+     "no_speech_prob": 0.183,
+     "compression_ratio": 1.9
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 292.36,
+   "end": 303.28,
+   "segments": [
+    {
+     "start": 292.36,
+     "end": 301.96,
+     "text": "और ज्ञान भिन्न वस्तु नहीं है यदि वह परमात्मा है और वह मेरा परिभ्रमण कराएं तो आप कहते हैं जगत का कर्तत्व उसके सिर्फ नहीं आता",
+     "avg_logprob": -0.102,
+     "no_speech_prob": 0.068,
+     "compression_ratio": 1.96
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 303.28,
+   "end": 313.8,
+   "segments": [
+    {
+     "start": 303.28,
+     "end": 313.0,
+     "text": "तो जो ज्यान युक्त आत्मा है, जो परमात्मा है, केवल ज्यान युक्त परमात्मा है, यदि उनके ज्यान से मेरा परिणमन मैं मानूंगा,",
+     "avg_logprob": -0.037,
+     "no_speech_prob": 0.049,
+     "compression_ratio": 2.27
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 313.8,
+   "end": 322.74,
+   "segments": [
+    {
+     "start": 313.8,
+     "end": 321.32,
+     "text": "उनके कारण मैं इस चक्र में हूँ तो फिर से वही आपत्ती आईगी जिस आपत्ती को अभी हमने देख लिया था",
+     "avg_logprob": -0.038,
+     "no_speech_prob": 0.019,
+     "compression_ratio": 1.72
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 322.74,
+   "end": 334.22,
+   "segments": [
+    {
+     "start": 322.74,
+     "end": 332.92,
+     "text": "फिर केबली भगवान के ज्ञान के परिणमन से यदि मेरिया परिणमन हो रहा है तो सारी कनकनक स्वतंतता की व्यवस्था नष्ट होती है",
+     "avg_logprob": -0.076,
+     "no_speech_prob": 0.002,
+     "compression_ratio": 2.01
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 334.22,
+   "end": 345.3,
+   "segments": [
+    {
+     "start": 334.22,
+     "end": 338.7,
+     "text": "जिनेंद भगवान के सो वचन बादित होते हैं",
+     "avg_logprob": -0.108,
+     "no_speech_prob": 0.251,
+     "compression_ratio": 2.16
+    },
+    {
+     "start": 338.7,
+     "end": 345.06,
+     "text": "जिनेंद भगवान स्वयं केवली का ग्यान जिन्होंने यह वचन कहा कि यह संसार की व्यवस्था स्वतंत है",
+     "avg_logprob": -0.108,
+     "no_speech_prob": 0.251,
+     "compression_ratio": 2.16
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 345.3,
+   "end": 352.88,
+   "segments": [
+    {
+     "start": 345.3,
+     "end": 349.62,
+     "text": "वे स्वेम इस वचन से बादित हो जाएंगे कि मैंने जो देखा वैसा ही होगा",
+     "avg_logprob": -0.047,
+     "no_speech_prob": 0.026,
+     "compression_ratio": 1.85
+    },
+    {
+     "start": 349.62,
+     "end": 352.14,
+     "text": "इसलिए वैसा तो नहीं होता है",
+     "avg_logprob": -0.047,
+     "no_speech_prob": 0.026,
+     "compression_ratio": 1.85
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 352.88,
+   "end": 361.36,
+   "segments": [
+    {
+     "start": 352.88,
+     "end": 358.56,
+     "text": "जैसा भगवान ने देखा है लेकिन जैसा होता है जैसा परमात्मा की ज्ञान में जरूर आता है",
+     "avg_logprob": -0.059,
+     "no_speech_prob": 0.015,
+     "compression_ratio": 1.8
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 361.36,
+   "end": 368.94,
+   "segments": [
+    {
+     "start": 361.36,
+     "end": 368.78,
+     "text": "ये सत्य अगर समझ में आ जाए तो बहुत सारे असुविदाएं और असमंजस की इस्ती नष्ट हो जाएगी",
+     "avg_logprob": -0.085,
+     "no_speech_prob": 0.024,
+     "compression_ratio": 1.58
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 368.94,
+   "end": 378.12,
+   "segments": [
+    {
+     "start": 368.94,
+     "end": 377.96,
+     "text": "ज्यानियों सब विद्मान हो सब समझदार हो बहुत अच्छे से समझना क्योंकि जो मैं अभी तक संसार में रुका हुआ हूँ",
+     "avg_logprob": -0.043,
+     "no_speech_prob": 0.302,
+     "compression_ratio": 1.85
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 378.12,
+   "end": 386.14,
+   "segments": [
+    {
+     "start": 378.12,
+     "end": 380.58,
+     "text": "उसका मूल कारण है मेरी अज्ञान दशा",
+     "avg_logprob": -0.075,
+     "no_speech_prob": 0.089,
+     "compression_ratio": 1.79
+    },
+    {
+     "start": 380.58,
+     "end": 386.0,
+     "text": "मैं अज्ञान दशा में सब कुछ किसी न किसी पर थोक देता था",
+     "avg_logprob": -0.075,
+     "no_speech_prob": 0.089,
+     "compression_ratio": 1.79
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 386.14,
+   "end": 396.26,
+   "segments": [
+    {
+     "start": 386.14,
+     "end": 394.88,
+     "text": "मैंने देखा था जब भी मेरे साथ कुछ बुरा होता है बगवान को ऐसे ही मन्जविल था केवली के ग्यान में ऐसे ही जलक रहा था",
+     "avg_logprob": -0.066,
+     "no_speech_prob": 0.069,
+     "compression_ratio": 1.88
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 396.26,
+   "end": 405.96,
+   "segments": [
+    {
+     "start": 396.26,
+     "end": 405.78,
+     "text": "यह क्या किया तुमने, यह गलती की भी, स्वयम ने की, और पूर्व में की थी, उसका फल भी तुम ही भोग रहे थे,",
+     "avg_logprob": -0.054,
+     "no_speech_prob": 0.059,
+     "compression_ratio": 1.79
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 405.96,
+   "end": 414.4,
+   "segments": [
+    {
+     "start": 405.96,
+     "end": 407.82,
+     "text": "और वर्तमान में फिर घलती कर रहे हो",
+     "avg_logprob": -0.083,
+     "no_speech_prob": 0.115,
+     "compression_ratio": 1.79
+    },
+    {
+     "start": 407.82,
+     "end": 410.06,
+     "text": "और सारा दोश दूसरों पर मड़ दायो",
+     "avg_logprob": -0.083,
+     "no_speech_prob": 0.115,
+     "compression_ratio": 1.79
+    },
+    {
+     "start": 410.06,
+     "end": 414.14,
+     "text": "दूसरों पर दोश मड़ना",
+     "avg_logprob": -0.083,
+     "no_speech_prob": 0.115,
+     "compression_ratio": 1.79
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 414.4,
+   "end": 422.56,
+   "segments": [
+    {
+     "start": 414.4,
+     "end": 422.44,
+     "text": "यह जगत की लीला, यही तो जगत का कारण है, संसार में रहने का कारण ही है परको दोशित करना, परको दोशित थेडाना,",
+     "avg_logprob": -0.076,
+     "no_speech_prob": 0.196,
+     "compression_ratio": 2.01
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 422.56,
+   "end": 432.66,
+   "segments": [
+    {
+     "start": 422.56,
+     "end": 432.44,
+     "text": "यदि मैंने देखा एक गिलास जो बीच मध्य में रख दिया था, मैंने जब पीके उस कांच के गिलास को रख दिया था, किसी और का पैर लगा था,",
+     "avg_logprob": -0.049,
+     "no_speech_prob": 0.192,
+     "compression_ratio": 1.99
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 432.66,
+   "end": 442.0,
+   "segments": [
+    {
+     "start": 432.66,
+     "end": 441.36,
+     "text": "तब मैंने कहा देखकर नहीं चलते हो क्या, आपके साथ होता है, जब एक कांच का गलास आपने",
+     "avg_logprob": -0.086,
+     "no_speech_prob": 0.203,
+     "compression_ratio": 1.55
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 442.0,
+   "end": 452.16,
+   "segments": [
+    {
+     "start": 442.0,
+     "end": 449.94,
+     "text": "पानी पिया और मध्य में रख दिया और कोई व्यक्ति उससे टकरा गया तो क्या कहते इतना बड़ा ग्लास नहीं दिखता है",
+     "avg_logprob": -0.077,
+     "no_speech_prob": 0.055,
+     "compression_ratio": 1.81
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 452.16,
+   "end": 460.16,
+   "segments": [
+    {
+     "start": 452.16,
+     "end": 458.16,
+     "text": "फिर दूसरी जगे मैं था जब दूसरे व्यक्ति ने ग्लास रखा था और मेरे से पैर लगा था।",
+     "avg_logprob": -0.069,
+     "no_speech_prob": 0.016,
+     "compression_ratio": 1.69
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 460.16,
+   "end": 469.24,
+   "segments": [
+    {
+     "start": 460.16,
+     "end": 467.76,
+     "text": "ये रखने की जगए है क्या, बीच रास्ते में रखते हैं, फिर भी दोस्त किसको दिया?",
+     "avg_logprob": -0.075,
+     "no_speech_prob": 0.011,
+     "compression_ratio": 1.56
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 469.24,
+   "end": 476.94,
+   "segments": [
+    {
+     "start": 469.24,
+     "end": 476.68,
+     "text": "पर को ही दिया ऐसे ही यदि मैं पर को ही दोश दूंगा पर को क्या आप तो भगवान को दोश देना नहीं छोड़ दे",
+     "avg_logprob": -0.049,
+     "no_speech_prob": 0.234,
+     "compression_ratio": 1.91
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 476.94,
+   "end": 486.52,
+   "segments": [
+    {
+     "start": 476.94,
+     "end": 486.34,
+     "text": "जब भी आपके साथ बुरा होता है तो कहते हो भगवान के ज्ञान में ऐसे ही जलका है जब आपको भोगों की ओर द्रिश्टी जा रही है आपको संसार बहुत अच्छा लग रहा है",
+     "avg_logprob": -0.049,
+     "no_speech_prob": 0.07,
+     "compression_ratio": 2.02
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 486.52,
+   "end": 494.04,
+   "segments": [
+    {
+     "start": 486.52,
+     "end": 491.54,
+     "text": "तो कहते हैं अभी भगवान के ज्ञान में मेरा केवल ज्ञान नहीं जलका, इसलिए मैं अभी मोक्षमार पर नहीं बढ़ता हूँ.",
+     "avg_logprob": -0.06,
+     "no_speech_prob": 0.066,
+     "compression_ratio": 1.83
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 494.04,
+   "end": 505.52,
+   "segments": [
+    {
+     "start": 494.04,
+     "end": 504.52,
+     "text": "भगवान सोवचन बादित नहीं होते, सोवचन बादित आप सब समझ सकते हैं, सोवचन बादित का अर्थ क्या होता है, सूरदास जैसा कारे करना",
+     "avg_logprob": -0.04,
+     "no_speech_prob": 0.012,
+     "compression_ratio": 2.1
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 505.52,
+   "end": 514.88,
+   "segments": [
+    {
+     "start": 505.52,
+     "end": 514.62,
+     "text": "सुरदास जी की कतस आपको पता है उसी डकाल पे बैठे और उसी को काटे जा रहे हैं ऐसे ही जो जो व्यक्ति",
+     "avg_logprob": -0.097,
+     "no_speech_prob": 0.33,
+     "compression_ratio": 1.78
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 514.88,
+   "end": 524.34,
+   "segments": [
+    {
+     "start": 514.88,
+     "end": 524.04,
+     "text": "भगवान पर यह आरोप लगाते हैं कि भगवान ने ऐसा मेरे साथ किया है भगवान के ज्ञान के कारण मेरा ऐसा हो रहा है वे बिचारे सूरदास",
+     "avg_logprob": -0.037,
+     "no_speech_prob": 0.135,
+     "compression_ratio": 2.04
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 524.34,
+   "end": 534.6,
+   "segments": [
+    {
+     "start": 524.34,
+     "end": 525.92,
+     "text": "सूरदास है",
+     "avg_logprob": -0.118,
+     "no_speech_prob": 0.169,
+     "compression_ratio": 1.98
+    },
+    {
+     "start": 525.92,
+     "end": 529.02,
+     "text": "महरत जी सूरदास है और कालीदास की कथा है",
+     "avg_logprob": -0.118,
+     "no_speech_prob": 0.169,
+     "compression_ratio": 1.98
+    },
+    {
+     "start": 529.02,
+     "end": 534.44,
+     "text": "सूरदास अर्था जिनकी नेत्र नहीं है उसी डगाल पे बैठे है",
+     "avg_logprob": -0.118,
+     "no_speech_prob": 0.169,
+     "compression_ratio": 1.98
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 534.6,
+   "end": 546.04,
+   "segments": [
+    {
+     "start": 534.6,
+     "end": 545.1,
+     "text": "और वे काट रहे हैं ऐसे ही उन अज्ञानियों के ज्ञान के नेत्र फूट चुके हैं जो पर को दोशित करके अपने जीवन को चलाते हैं",
+     "avg_logprob": -0.052,
+     "no_speech_prob": 0.007,
+     "compression_ratio": 1.95
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 546.04,
+   "end": 553.8,
+   "segments": [
+    {
+     "start": 546.04,
+     "end": 549.6,
+     "text": "आप लोगों ने दिक्षा क्यों नहीं ली",
+     "avg_logprob": -0.143,
+     "no_speech_prob": 0.048,
+     "compression_ratio": 1.24
+    },
+    {
+     "start": 549.6,
+     "end": 552.96,
+     "text": "यानि",
+     "avg_logprob": -0.143,
+     "no_speech_prob": 0.048,
+     "compression_ratio": 1.24
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 553.8,
+   "end": 564.8,
+   "segments": [
+    {
+     "start": 553.8,
+     "end": 564.2,
+     "text": "भगवान की ऐसे ही मन्जूर है न, काल को ऐसे ही मन्जूर है न, जब समय आएगा, तब हो जाएगी न, कई बार.",
+     "avg_logprob": -0.069,
+     "no_speech_prob": 0.008,
+     "compression_ratio": 1.89
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 564.8,
+   "end": 573.98,
+   "segments": [
+    {
+     "start": 564.8,
+     "end": 573.86,
+     "text": "कि हम कितने स्वतंत्र रूप से परिभ्रमण करते हैं और अपनी स्वतंत्रता में परिभ्रमण करते करते कितने अज्ञानी बन जाते हैं",
+     "avg_logprob": -0.053,
+     "no_speech_prob": 0.017,
+     "compression_ratio": 2.25
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 573.98,
+   "end": 582.48,
+   "segments": [
+    {
+     "start": 573.98,
+     "end": 580.98,
+     "text": "और यगि थोड़े भी ज्ञानी होते न, तो पुर्शार्थ करते और अपना यह चक्र स्वेम तोड़ने के लिए निकल पड़ते।",
+     "avg_logprob": -0.09,
+     "no_speech_prob": 0.015,
+     "compression_ratio": 1.71
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 582.48,
+   "end": 592.62,
+   "segments": [
+    {
+     "start": 582.48,
+     "end": 589.38,
+     "text": "कि इस संसार चक्र में देख रहा था संसार चक्र में कितनी बार में मनुष्य बन चुका कितनी बार में जिन कुलों",
+     "avg_logprob": -0.071,
+     "no_speech_prob": 0.186,
+     "compression_ratio": 2.22
+    },
+    {
+     "start": 589.38,
+     "end": 590.22,
+     "text": "जन्म ले चुका",
+     "avg_logprob": -0.082,
+     "no_speech_prob": 0.28,
+     "compression_ratio": 1.12
+    },
+    {
+     "start": 590.22,
+     "end": 592.32,
+     "text": "चार ही तो गतियां है",
+     "avg_logprob": -0.082,
+     "no_speech_prob": 0.28,
+     "compression_ratio": 1.12
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 592.62,
+   "end": 600.72,
+   "segments": [
+    {
+     "start": 592.62,
+     "end": 600.72,
+     "text": "है और अनंत भाव है कि चारी तो गतियां है अनंत भाव है और चार गतियों में घूमते-घूमते मैंने",
+     "avg_logprob": -0.102,
+     "no_speech_prob": 0.444,
+     "compression_ratio": 1.95
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 600.72,
+   "end": 610.86,
+   "segments": [
+    {
+     "start": 600.72,
+     "end": 609.5,
+     "text": "इस प्रांगण में भी कितनी बार उपस्तित हो चुका हूँ, पढ़ना चाहिए आपको संसार, हमने बहुत अच्छे से समझा था कल",
+     "avg_logprob": -0.052,
+     "no_speech_prob": 0.021,
+     "compression_ratio": 1.74
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 610.86,
+   "end": 621.56,
+   "segments": [
+    {
+     "start": 610.86,
+     "end": 620.1,
+     "text": "कि कैसे ये संसार चल रहा है चक्र है अब आज इस चक्र को गति कौन प्रदान करता है ये बात हमने प्रारम की है",
+     "avg_logprob": -0.051,
+     "no_speech_prob": 0.039,
+     "compression_ratio": 1.9
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 621.56,
+   "end": 632.34,
+   "segments": [
+    {
+     "start": 621.56,
+     "end": 631.18,
+     "text": "क्या भगवान? बहुत अच्छा है, जब हमारे साथ अच्छा होता है तो साथ भगवान मुझे याद नहीं आता, मैंने पुरशात किया था.",
+     "avg_logprob": -0.064,
+     "no_speech_prob": 0.013,
+     "compression_ratio": 1.82
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 632.34,
+   "end": 642.78,
+   "segments": [
+    {
+     "start": 632.34,
+     "end": 641.6,
+     "text": "मैं स्वाध्याय करता हूँ, मैं जानता हूँ, लेकिन जब हमारे साथ बुरा होता है, अत्वा हमारे मन में ही बुरे भाव आते हैं.",
+     "avg_logprob": -0.048,
+     "no_speech_prob": 0.069,
+     "compression_ratio": 1.99
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 642.78,
+   "end": 650.28,
+   "segments": [
+    {
+     "start": 642.78,
+     "end": 650.1,
+     "text": "हमारे मन में ही बुरे भाव आते हैं, तो यह भगवान ने किये न, जब हम उदास होते हैं, तो यह भगवान ने तुम्हें उदास बनाया न,",
+     "avg_logprob": -0.041,
+     "no_speech_prob": 0.119,
+     "compression_ratio": 2.06
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 650.28,
+   "end": 657.88,
+   "segments": [
+    {
+     "start": 650.28,
+     "end": 653.7,
+     "text": "एक बात विशेश ध्यान रख लेना",
+     "avg_logprob": -0.076,
+     "no_speech_prob": 0.023,
+     "compression_ratio": 1.56
+    },
+    {
+     "start": 653.7,
+     "end": 656.66,
+     "text": "भगवान और भगवान का ज्ञान अलग-अलग नहीं है",
+     "avg_logprob": -0.076,
+     "no_speech_prob": 0.023,
+     "compression_ratio": 1.56
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 657.88,
+   "end": 669.36,
+   "segments": [
+    {
+     "start": 657.88,
+     "end": 665.92,
+     "text": "नहीं तो जीव यही कर रहा है सब कुछ भोग रहा है और कहता है मैं यहाँ करता हूँ",
+     "avg_logprob": -0.085,
+     "no_speech_prob": 0.019,
+     "compression_ratio": 1.76
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 669.36,
+   "end": 679.18,
+   "segments": [
+    {
+     "start": 669.36,
+     "end": 679.32,
+     "text": "सब कुछ करे जा रहा है और सब कुछ किस पर थोप रहा है स्वयं पर न थोप करके वह थोप रहा है भगवान पर हो सकता है",
+     "avg_logprob": -0.129,
+     "no_speech_prob": 0.335,
+     "compression_ratio": 2.12
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 679.18,
+   "end": 688.0,
+   "segments": [
+    {
+     "start": 679.18,
+     "end": 687.94,
+     "text": "सब्सक्राइब कर दूसरे व्यक्ति पर अब समझो सरलता में मुझे समझना है क्योंकि यह विद्वान है",
+     "avg_logprob": -0.166,
+     "no_speech_prob": 0.674,
+     "compression_ratio": 1.72
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 688.0,
+   "end": 697.58,
+   "segments": [
+    {
+     "start": 688.0,
+     "end": 690.7,
+     "text": "मुझे लगता है वे समझ सकते हैं जो मैं बात कर रहा हूँ",
+     "avg_logprob": -0.083,
+     "no_speech_prob": 0.059,
+     "compression_ratio": 1.83
+    },
+    {
+     "start": 690.7,
+     "end": 693.24,
+     "text": "लेकिन यह विशे सामान्य लोगों के लिए है",
+     "avg_logprob": -0.083,
+     "no_speech_prob": 0.059,
+     "compression_ratio": 1.83
+    },
+    {
+     "start": 693.24,
+     "end": 695.76,
+     "text": "जगत ने क्या किया",
+     "avg_logprob": -0.083,
+     "no_speech_prob": 0.059,
+     "compression_ratio": 1.83
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 697.58,
+   "end": 706.52,
+   "segments": [
+    {
+     "start": 697.58,
+     "end": 705.72,
+     "text": "जो कुछ होता है मेरे साथ, मैं थोड़ी ना करता हूँ, आप लोग करते हैं क्या जो आपके साथ घटेत होता है?",
+     "avg_logprob": -0.066,
+     "no_speech_prob": 0.062,
+     "compression_ratio": 1.73
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 706.52,
+   "end": 716.24,
+   "segments": [
+    {
+     "start": 706.52,
+     "end": 715.72,
+     "text": "आप जिस नगर में जन्म लिये, यह आप जानमूच के जन्म लिये, जिस माता पिता के पास आप जन्मे हो,",
+     "avg_logprob": -0.066,
+     "no_speech_prob": 0.166,
+     "compression_ratio": 1.88
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 716.24,
+   "end": 727.72,
+   "segments": [
+    {
+     "start": 716.24,
+     "end": 727.38,
+     "text": "वो माता पिता को चुनने वाले कौन थे, वो छोटा सा बालक है, वो अपने पिता की घर में जन्मा है,",
+     "avg_logprob": -0.055,
+     "no_speech_prob": 0.096,
+     "compression_ratio": 1.72
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 727.72,
+   "end": 739.2,
+   "segments": [
+    {
+     "start": 727.72,
+     "end": 738.22,
+     "text": "तो पिता के घर में, इसी पिता के घर में जन्मा है, तो उसने चुना था न? नहीं चुना न? तो फिर किसने चुना था? चावी किसने भरी थी कि इस घर में आएगा ये?",
+     "avg_logprob": -0.043,
+     "no_speech_prob": 0.067,
+     "compression_ratio": 2.24
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 739.2,
+   "end": 747.86,
+   "segments": [
+    {
+     "start": 739.2,
+     "end": 747.52,
+     "text": "क्या नहीं सारे इतने बड़े बड़े वरिष्ट घ्यानी हो गए सब कुछ पढ़ डाला लेकिन",
+     "avg_logprob": -0.088,
+     "no_speech_prob": 0.402,
+     "compression_ratio": 1.52
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 747.86,
+   "end": 757.5,
+   "segments": [
+    {
+     "start": 747.86,
+     "end": 756.86,
+     "text": "कि मूल पर चूक ना हो जाए इस बात का ध्यान रखना कि चलिए आप बालक की नहीं बात करते मैं आपसे बात कर लेता हूं",
+     "avg_logprob": -0.097,
+     "no_speech_prob": 0.056,
+     "compression_ratio": 1.82
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 757.5,
+   "end": 766.26,
+   "segments": [
+    {
+     "start": 757.5,
+     "end": 765.88,
+     "text": "अभी तो आप पुर्शार्थ कर रहे हैं, इसका फल पराप्त कर रहे हैं, लेकिन पूर्व में आप जब जन्मे थे, तो लगपती घर में जन्मे,",
+     "avg_logprob": -0.045,
+     "no_speech_prob": 0.162,
+     "compression_ratio": 1.94
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 766.26,
+   "end": 774.98,
+   "segments": [
+    {
+     "start": 766.26,
+     "end": 773.5,
+     "text": "कि गरीब घर में जनमे, कि आपकी बुत्ती तेज चल रही है, कि कम चल रही है, इसका निधारन किसने किया था?",
+     "avg_logprob": -0.054,
+     "no_speech_prob": 0.018,
+     "compression_ratio": 1.76
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 774.98,
+   "end": 785.32,
+   "segments": [
+    {
+     "start": 774.98,
+     "end": 784.18,
+     "text": "यानि यो ये जितनी हलन चलन है ये सब कुछ हमारे संसार को बढ़ाने वाली है",
+     "avg_logprob": -0.075,
+     "no_speech_prob": 0.019,
+     "compression_ratio": 1.63
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 785.32,
+   "end": 794.9,
+   "segments": [
+    {
+     "start": 785.32,
+     "end": 795.08,
+     "text": "कि यह बस यह हलंचलन नहीं रोक पाते हम इसलिए तो हम हमेशा संचार में चलते रहते हैं वह चावी जब",
+     "avg_logprob": -0.115,
+     "no_speech_prob": 0.654,
+     "compression_ratio": 1.75
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 794.9,
+   "end": 806.3,
+   "segments": [
+    {
+     "start": 794.9,
+     "end": 801.26,
+     "text": "तक भरती जाएगी और वह भरने वाला कोई दूसरा नहीं है हम स्वयं चाबी भर रहे हैं और इस संसार में घूमे जा रहे हैं",
+     "avg_logprob": -0.322,
+     "no_speech_prob": 0.342,
+     "compression_ratio": 2.32
+    },
+    {
+     "start": 804.38,
+     "end": 805.14,
+     "text": "कर दो",
+     "avg_logprob": -0.322,
+     "no_speech_prob": 0.342,
+     "compression_ratio": 2.32
+    },
+    {
+     "start": 806.14,
+     "end": 806.84,
+     "text": "कर दो",
+     "avg_logprob": -0.322,
+     "no_speech_prob": 0.342,
+     "compression_ratio": 2.32
+    },
+    {
+     "start": 810.08,
+     "end": 810.78,
+     "text": "कर दो",
+     "avg_logprob": -0.322,
+     "no_speech_prob": 0.342,
+     "compression_ratio": 2.32
+    },
+    {
+     "start": 814.08,
+     "end": 814.58,
+     "text": "कर दो",
+     "avg_logprob": -0.322,
+     "no_speech_prob": 0.342,
+     "compression_ratio": 2.32
+    },
+    {
+     "start": 818.12,
+     "end": 818.62,
+     "text": "कर दो",
+     "avg_logprob": -0.322,
+     "no_speech_prob": 0.342,
+     "compression_ratio": 2.32
+    },
+    {
+     "start": 822.92,
+     "end": 823.42,
+     "text": "कर दो",
+     "avg_logprob": -0.322,
+     "no_speech_prob": 0.342,
+     "compression_ratio": 2.32
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 806.3,
+   "end": 813.98,
+   "segments": [
+    {
+     "start": 806.3,
+     "end": 813.02,
+     "text": "संसार की चावी ऐसे ही चलती है",
+     "avg_logprob": -0.074,
+     "no_speech_prob": 0.283,
+     "compression_ratio": 1.29
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 813.98,
+   "end": 822.18,
+   "segments": [
+    {
+     "start": 813.98,
+     "end": 821.82,
+     "text": "आपको दृष्टान दिखाई दे रहा है, करतत्व का भाव, और कहते हैं मैं करता नहीं हूँ, करता नहीं हूँ तो कौन कर रहा है?",
+     "avg_logprob": -0.072,
+     "no_speech_prob": 0.034,
+     "compression_ratio": 1.89
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 822.18,
+   "end": 833.14,
+   "segments": [
+    {
+     "start": 822.18,
+     "end": 826.2,
+     "text": "बिना करता पने कि तुम्हारा करता पना होता नहीं है",
+     "avg_logprob": -0.062,
+     "no_speech_prob": 0.059,
+     "compression_ratio": 2.04
+    },
+    {
+     "start": 826.2,
+     "end": 830.52,
+     "text": "और यदि ऐसा मान लो कि मैं करता नहीं हूँ",
+     "avg_logprob": -0.062,
+     "no_speech_prob": 0.059,
+     "compression_ratio": 2.04
+    },
+    {
+     "start": 830.52,
+     "end": 831.44,
+     "text": "मैं तो मात्र",
+     "avg_logprob": -0.062,
+     "no_speech_prob": 0.059,
+     "compression_ratio": 2.04
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 833.14,
+   "end": 844.54,
+   "segments": [
+    {
+     "start": 833.14,
+     "end": 842.9,
+     "text": "ग्याता दिश्टा हूँ ऐसा जो सोच रहे हैं और करे वही जा रहे हैं जो केवली के ज्ञान में आ रहा है भगवान जो करा रहा है बड़ा बड़ा",
+     "avg_logprob": -0.096,
+     "no_speech_prob": 0.055,
+     "compression_ratio": 2.01
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 844.54,
+   "end": 855.68,
+   "segments": [
+    {
+     "start": 844.54,
+     "end": 855.16,
+     "text": "नया सिद्धान्त एक नया दर्शन खड़ा हो जाएगा यदि ऐसा हो गया तो नया क्या होगा इस संसार में सब कुछ पुराना है",
+     "avg_logprob": -0.065,
+     "no_speech_prob": 0.106,
+     "compression_ratio": 1.86
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 855.68,
+   "end": 864.06,
+   "segments": [
+    {
+     "start": 855.68,
+     "end": 860.14,
+     "text": "फिर से वही चक्र होगा जिस सक्र में तुम जीते आये हो।",
+     "avg_logprob": -0.105,
+     "no_speech_prob": 0.01,
+     "compression_ratio": 1.7
+    },
+    {
+     "start": 860.14,
+     "end": 862.86,
+     "text": "चलते हैं आगे, क्योंकि मैंने कहा,",
+     "avg_logprob": -0.105,
+     "no_speech_prob": 0.01,
+     "compression_ratio": 1.7
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 864.06,
+   "end": 872.68,
+   "segments": [
+    {
+     "start": 864.06,
+     "end": 872.06,
+     "text": "मैंने आपके उपर उन विद्वानों के उपर प्रश्न चिन्न खड़े कर दिया, उन केवली भगवान, अरंत भगवान के ज्ञान पर मैंने प्रश्न खड़े कर दिये हैं।",
+     "avg_logprob": -0.06,
+     "no_speech_prob": 0.033,
+     "compression_ratio": 2.25
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 872.68,
+   "end": 881.68,
+   "segments": [
+    {
+     "start": 872.68,
+     "end": 875.92,
+     "text": "क्या केवली भगवान के ज्ञान से मेरा परिभ्रमण है?",
+     "avg_logprob": -0.111,
+     "no_speech_prob": 0.043,
+     "compression_ratio": 1.75
+    },
+    {
+     "start": 876.92,
+     "end": 879.24,
+     "text": "सारे विद्वानों तक खबर पहुँचवा देना,",
+     "avg_logprob": -0.111,
+     "no_speech_prob": 0.043,
+     "compression_ratio": 1.75
+    },
+    {
+     "start": 879.86,
+     "end": 881.4,
+     "text": "कि महराज जी ने नकार दिया,",
+     "avg_logprob": -0.111,
+     "no_speech_prob": 0.043,
+     "compression_ratio": 1.75
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 881.68,
+   "end": 890.94,
+   "segments": [
+    {
+     "start": 881.68,
+     "end": 886.4,
+     "text": "कि केवली भगवान जो जानते हैं उससे मेरा कुछ भी नहीं होता है",
+     "avg_logprob": -0.065,
+     "no_speech_prob": 0.012,
+     "compression_ratio": 1.63
+    },
+    {
+     "start": 886.4,
+     "end": 890.32,
+     "text": "है किसी में दम",
+     "avg_logprob": -0.065,
+     "no_speech_prob": 0.012,
+     "compression_ratio": 1.63
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 890.94,
+   "end": 898.5,
+   "segments": [
+    {
+     "start": 890.94,
+     "end": 897.14,
+     "text": "हो सकती है उसी में दम ऐसा बोलने की जो अरहंत के शासन में जीता हो जो अरहंत की मुद्धा को धारण करता हो",
+     "avg_logprob": -0.067,
+     "no_speech_prob": 0.076,
+     "compression_ratio": 1.86
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 898.5,
+   "end": 907.08,
+   "segments": [
+    {
+     "start": 898.5,
+     "end": 906.48,
+     "text": "कि बाकि कोई नहीं बोल पाएगा बाकि तो पुष्टि करेंगे कि मैं अपना जीवन किसलिए ऐसा जी रहा हूं",
+     "avg_logprob": -0.085,
+     "no_speech_prob": 0.118,
+     "compression_ratio": 1.74
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 907.08,
+   "end": 915.66,
+   "segments": [
+    {
+     "start": 907.08,
+     "end": 914.66,
+     "text": "मैंने अभी अभी आपको एक दस्तान दिया है आप जो क्रिया करते हैं उसका दोश हमेशा दूसरों पर थोप देते हैं",
+     "avg_logprob": -0.053,
+     "no_speech_prob": 0.05,
+     "compression_ratio": 1.85
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 915.66,
+   "end": 923.88,
+   "segments": [
+    {
+     "start": 915.66,
+     "end": 919.72,
+     "text": "अच्छी क्रिया का दोश अपने सर लेते हैं",
+     "avg_logprob": -0.066,
+     "no_speech_prob": 0.288,
+     "compression_ratio": 2.12
+    },
+    {
+     "start": 919.72,
+     "end": 920.84,
+     "text": "और बुरी क्रिया का दोश",
+     "avg_logprob": -0.066,
+     "no_speech_prob": 0.288,
+     "compression_ratio": 2.12
+    },
+    {
+     "start": 920.84,
+     "end": 923.3,
+     "text": "बुरी क्रिया का दोश",
+     "avg_logprob": -0.066,
+     "no_speech_prob": 0.288,
+     "compression_ratio": 2.12
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 923.88,
+   "end": 935.18,
+   "segments": [
+    {
+     "start": 923.88,
+     "end": 933.12,
+     "text": "पर पर थोपते हैं आपके संसार का कारण परमात्मा और आपके मोक्ष जाने का कारण स्वयं जगत परिणाम",
+     "avg_logprob": -0.094,
+     "no_speech_prob": 0.191,
+     "compression_ratio": 1.91
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 935.18,
+   "end": 945.14,
+   "segments": [
+    {
+     "start": 935.18,
+     "end": 938.08,
+     "text": "आप जब मुक्त जाएंगे किस से जाएंगे",
+     "avg_logprob": -0.137,
+     "no_speech_prob": 0.127,
+     "compression_ratio": 1.79
+    },
+    {
+     "start": 938.08,
+     "end": 940.56,
+     "text": "संजविया",
+     "avg_logprob": -0.137,
+     "no_speech_prob": 0.127,
+     "compression_ratio": 1.79
+    },
+    {
+     "start": 940.56,
+     "end": 944.66,
+     "text": "मुक्ति होगी तो भगवान देंगे कि आपका",
+     "avg_logprob": -0.137,
+     "no_speech_prob": 0.127,
+     "compression_ratio": 1.79
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 945.14,
+   "end": 956.18,
+   "segments": [
+    {
+     "start": 945.14,
+     "end": 954.44,
+     "text": "कि होता जगत स्वयं परिणाम है है तो जगत का जब परिणाम होगा तब आपने अपने ऊपर ले लिया कि मैं विशुद्धि बनाऊंगा",
+     "avg_logprob": -0.097,
+     "no_speech_prob": 0.189,
+     "compression_ratio": 1.91
+    },
+    {
+     "start": 954.44,
+     "end": 984.42,
+     "text": "मेरी आत्मा विशिद्धि बनाएगी, मेरी आत्मा विशिद्धि बनाएगी,",
+     "avg_logprob": -0.095,
+     "no_speech_prob": 0.75,
+     "compression_ratio": 1.99
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 956.18,
+   "end": 966.38,
+   "segments": [
+    {
+     "start": 956.18,
+     "end": 966.36,
+     "text": "में रत्नतय धर्म होगा, मैं कुछ करूँगा, तब जाके मेरी, मेरी आत्मा में परिणमन होगा, तब जाके मेरी मुक्ति होगी, अच्छे कामों में तुम अपना नाम लेते हो, और जब",
+     "avg_logprob": -0.056,
+     "no_speech_prob": 0.772,
+     "compression_ratio": 2.19
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 966.38,
+   "end": 975.14,
+   "segments": [
+    {
+     "start": 966.38,
+     "end": 973.64,
+     "text": "तुम्हारा संसार चल रहा है वह बुरा है बंद का कारण है तो तुमने सोप थोप दिया कि भगवान मेरे को परिणमन करा रहा है",
+     "avg_logprob": -0.06,
+     "no_speech_prob": 0.211,
+     "compression_ratio": 1.91
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 975.14,
+   "end": 984.96,
+   "segments": [
+    {
+     "start": 975.14,
+     "end": 984.18,
+     "text": "आप तो वही हो गए हैं जैसा वह कहानी वह गीत चलता है जितनी चाबी भरी राम ने",
+     "avg_logprob": -0.065,
+     "no_speech_prob": 0.089,
+     "compression_ratio": 1.66
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 984.96,
+   "end": 993.96,
+   "segments": [
+    {
+     "start": 984.96,
+     "end": 992.96,
+     "text": "उतना चले करो ना, फिर तो प्रश्न चिन बहुत सारे खड़े हो जाएंगे, इसलिए ऐसा तो नहीं है, जैसा मैं सोच रहा था।",
+     "avg_logprob": -0.063,
+     "no_speech_prob": 0.146,
+     "compression_ratio": 1.7
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 993.96,
+   "end": 1004.24,
+   "segments": [
+    {
+     "start": 993.96,
+     "end": 1004.14,
+     "text": "कि अब चलते हैं आगे आपके फिर कैसे होता है मैं बहुत अच्छे से सुनना सारी जंजटों के अ",
+     "avg_logprob": -0.194,
+     "no_speech_prob": 0.078,
+     "compression_ratio": 1.67
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1004.24,
+   "end": 1012.04,
+   "segments": [
+    {
+     "start": 1004.24,
+     "end": 1011.38,
+     "text": "कि आपको समाधान मिल जाएंगे कि आपका जीवन दुख में है आपका जीवन सुख में है",
+     "avg_logprob": -0.066,
+     "no_speech_prob": 0.011,
+     "compression_ratio": 1.82
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1012.04,
+   "end": 1023.4,
+   "segments": [
+    {
+     "start": 1012.04,
+     "end": 1022.7,
+     "text": "आप परिशान हैं, आप कुरूप हैं, आपका स्वर अच्छा नहीं है, आपकी बुद्धी अच्छी चल रही है कि नहीं चल रही है.",
+     "avg_logprob": -0.042,
+     "no_speech_prob": 0.006,
+     "compression_ratio": 1.97
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1023.4,
+   "end": 1032.0,
+   "segments": [
+    {
+     "start": 1023.4,
+     "end": 1026.1,
+     "text": "ये सब कौन निर्धारित कर रहा है",
+     "avg_logprob": -0.056,
+     "no_speech_prob": 0.027,
+     "compression_ratio": 1.7
+    },
+    {
+     "start": 1026.1,
+     "end": 1031.66,
+     "text": "बस यही प्रक्रिया आज से हम प्रारम कर रहे हैं",
+     "avg_logprob": -0.056,
+     "no_speech_prob": 0.027,
+     "compression_ratio": 1.7
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1032.0,
+   "end": 1042.54,
+   "segments": [
+    {
+     "start": 1032.0,
+     "end": 1042.14,
+     "text": "कि हम किस तरह से संसार में परिभ्रमन करते हैं, कल मैंने एक बात पर विशय छोड़ दिया था, हर क्रिया की प्रतिक्रिया होती है,",
+     "avg_logprob": -0.066,
+     "no_speech_prob": 0.024,
+     "compression_ratio": 1.9
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1042.54,
+   "end": 1053.4,
+   "segments": [
+    {
+     "start": 1042.54,
+     "end": 1052.98,
+     "text": "हर क्रिया की प्रतिक्रिया हुआ करती है और वह प्रतिक्रिया की फिर प्रतिक्रिया होती है वही प्रतिक्रिया फिर प्रतिक्रिया को देती है और यह ग्रम",
+     "avg_logprob": -0.02,
+     "no_speech_prob": 0.13,
+     "compression_ratio": 3.16
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1053.4,
+   "end": 1064.08,
+   "segments": [
+    {
+     "start": 1053.4,
+     "end": 1063.3,
+     "text": "कव से चला आ रहा है, तो अनंतकाल से चला आ रहा था, तो मैंने कहा कितने लोग अपनी अपनी इंदिया लेके आए हैं, कल यहाँ पर प्रश्न छोड़ा था, आप लोगों के पास इंदिया है?",
+     "avg_logprob": -0.053,
+     "no_speech_prob": 0.056,
+     "compression_ratio": 2.15
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1064.08,
+   "end": 1073.34,
+   "segments": [
+    {
+     "start": 1064.08,
+     "end": 1073.12,
+     "text": "संसार का ऐसा कोई व्यक्ति नहीं होगा जो चार प्राणों के बिना जीता हो, हर व्यक्ति के पास चार प्राण होते हैं, व्यक्ति अत्वा प्राणी के पास,",
+     "avg_logprob": -0.036,
+     "no_speech_prob": 0.097,
+     "compression_ratio": 2.27
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1073.34,
+   "end": 1084.7,
+   "segments": [
+    {
+     "start": 1073.34,
+     "end": 1084.52,
+     "text": "प्राण जो है वे चार होते हैं जगत में चार प्राण के अलावा कभी भी जीव नहीं दिखेगा जब भी प्राण की जब भी जीव की खोज करना हो चार चीजों की खोज कर लेना",
+     "avg_logprob": -0.039,
+     "no_speech_prob": 0.048,
+     "compression_ratio": 2.27
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1084.7,
+   "end": 1093.2,
+   "segments": [
+    {
+     "start": 1084.7,
+     "end": 1086.0,
+     "text": "इंद्रिये",
+     "avg_logprob": -0.099,
+     "no_speech_prob": 0.4,
+     "compression_ratio": 2.32
+    },
+    {
+     "start": 1086.0,
+     "end": 1089.52,
+     "text": "इंद्रियों में से कोई भी",
+     "avg_logprob": -0.099,
+     "no_speech_prob": 0.4,
+     "compression_ratio": 2.32
+    },
+    {
+     "start": 1089.52,
+     "end": 1091.58,
+     "text": "एक इंद्री भी हो सकती है पाँचों भी हो सकती है",
+     "avg_logprob": -0.099,
+     "no_speech_prob": 0.4,
+     "compression_ratio": 2.32
+    },
+    {
+     "start": 1091.58,
+     "end": 1092.62,
+     "text": "इंद्रिया कौन कौन सी है",
+     "avg_logprob": -0.099,
+     "no_speech_prob": 0.4,
+     "compression_ratio": 2.32
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1093.2,
+   "end": 1104.68,
+   "segments": [
+    {
+     "start": 1093.2,
+     "end": 1097.82,
+     "text": "इस परसन, रस्ना, ग्राण, चक्चू, शोत।",
+     "avg_logprob": -0.14,
+     "no_speech_prob": 0.631,
+     "compression_ratio": 1.98
+    },
+    {
+     "start": 1097.82,
+     "end": 1103.82,
+     "text": "इस परसन, रस्ना, ग्राण, चक्चू।",
+     "avg_logprob": -0.14,
+     "no_speech_prob": 0.631,
+     "compression_ratio": 1.98
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1104.68,
+   "end": 1113.22,
+   "segments": [
+    {
+     "start": 1104.68,
+     "end": 1105.76,
+     "text": "करना",
+     "avg_logprob": -0.119,
+     "no_speech_prob": 0.275,
+     "compression_ratio": 2.27
+    },
+    {
+     "start": 1105.76,
+     "end": 1107.14,
+     "text": "यह पाँचों इंद्रियों का क्रम है",
+     "avg_logprob": -0.119,
+     "no_speech_prob": 0.275,
+     "compression_ratio": 2.27
+    },
+    {
+     "start": 1107.14,
+     "end": 1109.74,
+     "text": "पाँचों इंद्रियों का क्रम है",
+     "avg_logprob": -0.119,
+     "no_speech_prob": 0.275,
+     "compression_ratio": 2.27
+    },
+    {
+     "start": 1109.74,
+     "end": 1112.84,
+     "text": "इन में से एक इंद्रिय जिसके पास भी होगी",
+     "avg_logprob": -0.119,
+     "no_speech_prob": 0.275,
+     "compression_ratio": 2.27
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1113.22,
+   "end": 1123.46,
+   "segments": [
+    {
+     "start": 1113.22,
+     "end": 1114.16,
+     "text": "वहाँ जीव होगा",
+     "avg_logprob": -0.122,
+     "no_speech_prob": 0.005,
+     "compression_ratio": 1.51
+    },
+    {
+     "start": 1114.16,
+     "end": 1116.0,
+     "text": "इंडिया",
+     "avg_logprob": -0.122,
+     "no_speech_prob": 0.005,
+     "compression_ratio": 1.51
+    },
+    {
+     "start": 1116.0,
+     "end": 1117.32,
+     "text": "दूसरी बात है",
+     "avg_logprob": -0.122,
+     "no_speech_prob": 0.005,
+     "compression_ratio": 1.51
+    },
+    {
+     "start": 1117.32,
+     "end": 1119.42,
+     "text": "आयू",
+     "avg_logprob": -0.122,
+     "no_speech_prob": 0.005,
+     "compression_ratio": 1.51
+    },
+    {
+     "start": 1119.42,
+     "end": 1122.62,
+     "text": "जीवन आयू का नाम ही है",
+     "avg_logprob": -0.122,
+     "no_speech_prob": 0.005,
+     "compression_ratio": 1.51
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1123.46,
+   "end": 1131.52,
+   "segments": [
+    {
+     "start": 1123.46,
+     "end": 1130.86,
+     "text": "किसी की कम है तो किसी की जादा है यह आयू देख लेना वनस्पती भी आपको दिख रही दे रही है थोड़े दिन",
+     "avg_logprob": -0.06,
+     "no_speech_prob": 0.157,
+     "compression_ratio": 1.84
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1131.52,
+   "end": 1141.96,
+   "segments": [
+    {
+     "start": 1131.52,
+     "end": 1133.98,
+     "text": "फलती फूलती है उसके बाद नष्ट हो जाती आयू",
+     "avg_logprob": -0.11,
+     "no_speech_prob": 0.018,
+     "compression_ratio": 1.55
+    },
+    {
+     "start": 1133.98,
+     "end": 1135.46,
+     "text": "तीसरी चीज़े",
+     "avg_logprob": -0.11,
+     "no_speech_prob": 0.018,
+     "compression_ratio": 1.55
+    },
+    {
+     "start": 1135.46,
+     "end": 1138.0,
+     "text": "बल",
+     "avg_logprob": -0.11,
+     "no_speech_prob": 0.018,
+     "compression_ratio": 1.55
+    },
+    {
+     "start": 1138.0,
+     "end": 1140.68,
+     "text": "मन बचन काए",
+     "avg_logprob": -0.11,
+     "no_speech_prob": 0.018,
+     "compression_ratio": 1.55
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1141.96,
+   "end": 1152.76,
+   "segments": [
+    {
+     "start": 1141.96,
+     "end": 1152.48,
+     "text": "हर प्राणी के पास में तीन बचन होंगे तीन बल होंगे हर प्राणी मेंसे एक ना एक बल किसी के पास होगा जैसे वनस्पती के पास में बचन बोलने की सकती नहीं है",
+     "avg_logprob": -0.061,
+     "no_speech_prob": 0.061,
+     "compression_ratio": 2.4
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1152.76,
+   "end": 1163.44,
+   "segments": [
+    {
+     "start": 1152.76,
+     "end": 1156.38,
+     "text": "मन भी नहीं है लेकिन कायबल जरूर है",
+     "avg_logprob": -0.072,
+     "no_speech_prob": 0.005,
+     "compression_ratio": 1.66
+    },
+    {
+     "start": 1156.38,
+     "end": 1161.92,
+     "text": "और इसके बाद चोथा प्राण है स्वाचो स्वास",
+     "avg_logprob": -0.072,
+     "no_speech_prob": 0.005,
+     "compression_ratio": 1.66
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1163.44,
+   "end": 1171.38,
+   "segments": [
+    {
+     "start": 1163.44,
+     "end": 1170.64,
+     "text": "क्या है चौथा प्राण स्वास चार चीजें जहां मिलेगी वहां जीवित व्यक्ति मिलेगा जीवित प्राणी मिलेगा",
+     "avg_logprob": -0.1,
+     "no_speech_prob": 0.03,
+     "compression_ratio": 2.02
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1171.38,
+   "end": 1181.88,
+   "segments": [
+    {
+     "start": 1171.38,
+     "end": 1181.9,
+     "text": "और जहाँ इसका भाव मिलेगा, वहाँ पर जीवन नहीं होगा, बस जगत में जितनी खोजे हो रही हैं, विज्ञानिकों की खोजे कर रहे हैं, जीव विज्ञान में जीव कर रहे हैं,",
+     "avg_logprob": -0.083,
+     "no_speech_prob": 0.043,
+     "compression_ratio": 2.27
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1181.88,
+   "end": 1189.82,
+   "segments": [
+    {
+     "start": 1181.88,
+     "end": 1189.44,
+     "text": "को खोजना चाहते हैं जब भी खोजने जाओ आपको ये चार चीजें खोज लेने चाहिए आप प्रत्वी में भी जीव",
+     "avg_logprob": -0.058,
+     "no_speech_prob": 0.684,
+     "compression_ratio": 1.76
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1189.82,
+   "end": 1199.52,
+   "segments": [
+    {
+     "start": 1189.82,
+     "end": 1198.1,
+     "text": "प्राप्त कर जाएंगे, आप अगनी में भी जीप खोज लेंगे, वायू में भी जीप खोज लेंगे, और",
+     "avg_logprob": -0.068,
+     "no_speech_prob": 0.083,
+     "compression_ratio": 1.9
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1199.52,
+   "end": 1209.66,
+   "segments": [
+    {
+     "start": 1199.52,
+     "end": 1201.6,
+     "text": "बनस्पती में भी जीव खोज लेंगे",
+     "avg_logprob": -0.083,
+     "no_speech_prob": 0.127,
+     "compression_ratio": 2.03
+    },
+    {
+     "start": 1201.6,
+     "end": 1203.9,
+     "text": "प्रत्वी, जल, वायू, बनस्पती, अगनी",
+     "avg_logprob": -0.083,
+     "no_speech_prob": 0.127,
+     "compression_ratio": 2.03
+    },
+    {
+     "start": 1203.9,
+     "end": 1206.18,
+     "text": "का एक जीव जो यह कहे गए हैं",
+     "avg_logprob": -0.083,
+     "no_speech_prob": 0.127,
+     "compression_ratio": 2.03
+    },
+    {
+     "start": 1206.18,
+     "end": 1208.3,
+     "text": "यह चार प्राण वहाँ दिखाई देते हैं",
+     "avg_logprob": -0.083,
+     "no_speech_prob": 0.127,
+     "compression_ratio": 2.03
+    },
+    {
+     "start": 1208.3,
+     "end": 1209.62,
+     "text": "इसलिए वह सारे जीव हैं",
+     "avg_logprob": -0.083,
+     "no_speech_prob": 0.127,
+     "compression_ratio": 2.03
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1209.66,
+   "end": 1218.42,
+   "segments": [
+    {
+     "start": 1209.66,
+     "end": 1217.5,
+     "text": "चलिए आप लोग जीव है ना, नहीं बता, आप लोग जी रहे हो,",
+     "avg_logprob": -0.111,
+     "no_speech_prob": 0.005,
+     "compression_ratio": 1.4
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1218.42,
+   "end": 1226.36,
+   "segments": [
+    {
+     "start": 1218.42,
+     "end": 1225.08,
+     "text": "जी रहे हो जीवित हो और मन सहेत भी हो और इंदियों सहेत भी हो पाँचों इंदियों लेके आयो न",
+     "avg_logprob": -0.095,
+     "no_speech_prob": 0.074,
+     "compression_ratio": 2.01
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1226.36,
+   "end": 1235.56,
+   "segments": [
+    {
+     "start": 1226.36,
+     "end": 1234.68,
+     "text": "मन आपके पास में, वचनों की प्रवत्ति आपके पास में, काई आपके पास है, तीनों बल आपके पास है, पाँचों इंदियां और मन आपके पास है,",
+     "avg_logprob": -0.057,
+     "no_speech_prob": 0.092,
+     "compression_ratio": 2.31
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1235.56,
+   "end": 1245.72,
+   "segments": [
+    {
+     "start": 1235.56,
+     "end": 1244.92,
+     "text": "स्वाचो स्वास आप ले ही रहे हो और आयू नहीं होती तो यहां नहीं होते यानि सारे के सारे प्राण आपके पास है",
+     "avg_logprob": -0.074,
+     "no_speech_prob": 0.024,
+     "compression_ratio": 2.06
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1245.72,
+   "end": 1255.5,
+   "segments": [
+    {
+     "start": 1245.72,
+     "end": 1253.02,
+     "text": "अब आप जो जो यहाँ पर पांच इंदी लेकर आए हैं, उनके कौन सी इंदी यहाँ काम नहीं कर रही है।",
+     "avg_logprob": -0.084,
+     "no_speech_prob": 0.007,
+     "compression_ratio": 1.71
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1255.5,
+   "end": 1263.0,
+   "segments": [
+    {
+     "start": 1255.5,
+     "end": 1257.84,
+     "text": "भाईया पांच इंदी लेके आया हुआ अपनी",
+     "avg_logprob": -0.171,
+     "no_speech_prob": 0.101,
+     "compression_ratio": 1.65
+    },
+    {
+     "start": 1257.84,
+     "end": 1261.18,
+     "text": "मुझे लगता है करण इंदी भूला है आप",
+     "avg_logprob": -0.171,
+     "no_speech_prob": 0.101,
+     "compression_ratio": 1.65
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1263.0,
+   "end": 1272.48,
+   "segments": [
+    {
+     "start": 1263.0,
+     "end": 1270.7,
+     "text": "कर्णिंदी से जिससे सुनाई देता है, सुनाई दे रहा है आपको, यदि सुनाई दे रहा है तो मैंने पूछा आप पांचों इंदियन लेके आए हैं,",
+     "avg_logprob": -0.123,
+     "no_speech_prob": 0.205,
+     "compression_ratio": 2.0
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1272.48,
+   "end": 1283.88,
+   "segments": [
+    {
+     "start": 1272.48,
+     "end": 1275.84,
+     "text": "पाँचों इंदियां क्यों काम नहीं करें मैं बताओं अभी आपको",
+     "avg_logprob": -0.111,
+     "no_speech_prob": 0.205,
+     "compression_ratio": 2.11
+    },
+    {
+     "start": 1275.84,
+     "end": 1278.68,
+     "text": "आपका मन कुछ और सोच रहा था",
+     "avg_logprob": -0.111,
+     "no_speech_prob": 0.205,
+     "compression_ratio": 2.11
+    },
+    {
+     "start": 1278.68,
+     "end": 1281.3,
+     "text": "इसलिए पाँचों इंदियां लेके आया हूँ",
+     "avg_logprob": -0.111,
+     "no_speech_prob": 0.205,
+     "compression_ratio": 2.11
+    },
+    {
+     "start": 1281.3,
+     "end": 1282.84,
+     "text": "जब मैंने यह प्रेशन किया तो आप",
+     "avg_logprob": -0.111,
+     "no_speech_prob": 0.205,
+     "compression_ratio": 2.11
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1283.88,
+   "end": 1293.24,
+   "segments": [
+    {
+     "start": 1283.88,
+     "end": 1291.78,
+     "text": "गुमसुम रह गए, क्यों मन की गती जरा तेज है, जब वह गतिमान होता है तो पांचे इंदियों पर ध्यानी नहीं जाता है",
+     "avg_logprob": -0.074,
+     "no_speech_prob": 0.064,
+     "compression_ratio": 1.83
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1293.24,
+   "end": 1303.94,
+   "segments": [
+    {
+     "start": 1293.24,
+     "end": 1302.86,
+     "text": "चले, आगे चले, क्या नहीं, वहीया मन है, शांत बैठा है, किती देर शांत बैठ सकता है मन?",
+     "avg_logprob": -0.136,
+     "no_speech_prob": 0.02,
+     "compression_ratio": 1.79
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1303.94,
+   "end": 1314.14,
+   "segments": [
+    {
+     "start": 1303.94,
+     "end": 1306.58,
+     "text": "मन कितनी देर शांत बैठ सकता है",
+     "avg_logprob": -0.093,
+     "no_speech_prob": 0.057,
+     "compression_ratio": 2.06
+    },
+    {
+     "start": 1306.58,
+     "end": 1308.36,
+     "text": "थोड़ी देर तो बिठाल लिया करो",
+     "avg_logprob": -0.093,
+     "no_speech_prob": 0.057,
+     "compression_ratio": 2.06
+    },
+    {
+     "start": 1308.36,
+     "end": 1309.58,
+     "text": "बैठ सकता है",
+     "avg_logprob": -0.093,
+     "no_speech_prob": 0.057,
+     "compression_ratio": 2.06
+    },
+    {
+     "start": 1309.58,
+     "end": 1311.9,
+     "text": "आज तक किसी का मन शांत बैठा",
+     "avg_logprob": -0.093,
+     "no_speech_prob": 0.057,
+     "compression_ratio": 2.06
+    },
+    {
+     "start": 1311.9,
+     "end": 1313.92,
+     "text": "मन की क्रिया होना",
+     "avg_logprob": -0.093,
+     "no_speech_prob": 0.057,
+     "compression_ratio": 2.06
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1314.14,
+   "end": 1323.9,
+   "segments": [
+    {
+     "start": 1314.14,
+     "end": 1320.14,
+     "text": "वश्णों की क्रिया होना और काय की क्रिया होना ये क्रियाएं कब से चल रही हैं?",
+     "avg_logprob": -0.136,
+     "no_speech_prob": 0.009,
+     "compression_ratio": 1.87
+    },
+    {
+     "start": 1321.32,
+     "end": 1323.9,
+     "text": "वे कब से आप जब बच्चमन में...",
+     "avg_logprob": -0.136,
+     "no_speech_prob": 0.009,
+     "compression_ratio": 1.87
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1323.9,
+   "end": 1335.36,
+   "segments": [
+    {
+     "start": 1323.9,
+     "end": 1335.12,
+     "text": "पैदा हुए थे या माह के गर्म में आए थे तब क्या तुम्हारे पास में स्वाचव नहीं हो रहा था क्या आपकी काई की चेष्टा नहीं हो रही थी हिलंडलन चलन नहीं हो रहा था और इतना ही नहीं",
+     "avg_logprob": -0.16,
+     "no_speech_prob": 0.365,
+     "compression_ratio": 2.39
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1335.36,
+   "end": 1343.64,
+   "segments": [
+    {
+     "start": 1335.36,
+     "end": 1338.54,
+     "text": "क्या तुम मन में विचार वहां भी चालू नहीं कर दिये थे",
+     "avg_logprob": -0.041,
+     "no_speech_prob": 0.138,
+     "compression_ratio": 1.93
+    },
+    {
+     "start": 1338.54,
+     "end": 1339.76,
+     "text": "और नहीं किये होते",
+     "avg_logprob": -0.041,
+     "no_speech_prob": 0.138,
+     "compression_ratio": 1.93
+    },
+    {
+     "start": 1339.76,
+     "end": 1343.34,
+     "text": "तो तुम्हें बूक आदी का जो वेदन कर रहे थे",
+     "avg_logprob": -0.041,
+     "no_speech_prob": 0.138,
+     "compression_ratio": 1.93
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1343.64,
+   "end": 1353.28,
+   "segments": [
+    {
+     "start": 1343.64,
+     "end": 1351.8,
+     "text": "कौन सी क्रिया चल रही थी तुम्हारी काय में होने वाली बहुत सारी चेस्टां है तो गर्व में ही तुम्हें दिखाई दे रही है उसके पहले का मैं नहीं बोल रहा हूँ अभी",
+     "avg_logprob": -0.052,
+     "no_speech_prob": 0.043,
+     "compression_ratio": 2.12
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1353.28,
+   "end": 1364.76,
+   "segments": [
+    {
+     "start": 1353.28,
+     "end": 1363.82,
+     "text": "चलें, आगे चलें, बईया पाँचो इंडिया लेके आये हो, इस संसार चक्र समझना इसकी चावी कौन भर रहा है, कैसी ये संसार चक्र बनता है, क्या कवी खिलोने में चावी खतम होगी या नहीं?",
+     "avg_logprob": -0.074,
+     "no_speech_prob": 0.077,
+     "compression_ratio": 2.18
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1364.76,
+   "end": 1374.92,
+   "segments": [
+    {
+     "start": 1364.76,
+     "end": 1367.22,
+     "text": "आपकी गाड़ियों में पेट्रोल कौन डलवाता है",
+     "avg_logprob": -0.109,
+     "no_speech_prob": 0.094,
+     "compression_ratio": 1.97
+    },
+    {
+     "start": 1367.22,
+     "end": 1369.84,
+     "text": "जो चलती ही जा रही है",
+     "avg_logprob": -0.109,
+     "no_speech_prob": 0.094,
+     "compression_ratio": 1.97
+    },
+    {
+     "start": 1369.84,
+     "end": 1370.82,
+     "text": "चलती ही जा रही है",
+     "avg_logprob": -0.109,
+     "no_speech_prob": 0.094,
+     "compression_ratio": 1.97
+    },
+    {
+     "start": 1370.82,
+     "end": 1373.68,
+     "text": "बंदी नहीं हो रही है",
+     "avg_logprob": -0.109,
+     "no_speech_prob": 0.094,
+     "compression_ratio": 1.97
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1374.92,
+   "end": 1385.08,
+   "segments": [
+    {
+     "start": 1374.92,
+     "end": 1384.3,
+     "text": "इधन दे जायो इधन भाईया बहुत सारे लोग बहुत दूर से आ रहे हैं शतरपुर से आ पाए तो जब गाड़ी चालू की थी तो इधन डलवाया था कि नहीं",
+     "avg_logprob": -0.061,
+     "no_speech_prob": 0.105,
+     "compression_ratio": 1.94
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1385.08,
+   "end": 1395.46,
+   "segments": [
+    {
+     "start": 1385.08,
+     "end": 1390.08,
+     "text": "और बहुत लंबी यात्रा करना है तो खातम होने से पहले दलवा लेते हो की नहीं।",
+     "avg_logprob": -0.106,
+     "no_speech_prob": 0.033,
+     "compression_ratio": 1.91
+    },
+    {
+     "start": 1390.74,
+     "end": 1395.08,
+     "text": "और आज तक मुझे नहीं लगता समझदार व्यक्ति के यहां।",
+     "avg_logprob": -0.106,
+     "no_speech_prob": 0.033,
+     "compression_ratio": 1.91
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1395.46,
+   "end": 1406.6,
+   "segments": [
+    {
+     "start": 1395.46,
+     "end": 1405.14,
+     "text": "कभी गाड़ी बीच में रुकी होगी, पहले ही से भरवा के रखता है, यानि सही है न, मा, आपके डिब्मों में आटा कभी खतम हुआ?",
+     "avg_logprob": -0.073,
+     "no_speech_prob": 0.053,
+     "compression_ratio": 1.75
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1406.6,
+   "end": 1417.78,
+   "segments": [
+    {
+     "start": 1406.6,
+     "end": 1417.24,
+     "text": "कल मैंने बात की थी, डियोड लगी रहती है, डियोड लगी रहती है, पहले ही खतम होने के पहले आप भरपूर व्यवस्था बना लेते हो, बस ज्यानी जैसे आप अपने",
+     "avg_logprob": -0.06,
+     "no_speech_prob": 0.138,
+     "compression_ratio": 2.12
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1417.78,
+   "end": 1429.26,
+   "segments": [
+    {
+     "start": 1417.78,
+     "end": 1428.04,
+     "text": "डीजल की व्यवस्था पहले बना लेते हो, पहले ही आप अपने भोजन पानी की व्यवस्था बना लेते हो, ऐसी मैं अपने संसार में चलने की चाबी स्वयम भरता रहता हूँ, और वैस्वयम",
+     "avg_logprob": -0.057,
+     "no_speech_prob": 0.231,
+     "compression_ratio": 2.27
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1429.26,
+   "end": 1439.22,
+   "segments": [
+    {
+     "start": 1429.26,
+     "end": 1431.94,
+     "text": "गतिमान करता रहता हूँ अपने संसार को",
+     "avg_logprob": -0.123,
+     "no_speech_prob": 0.063,
+     "compression_ratio": 1.61
+    },
+    {
+     "start": 1431.94,
+     "end": 1435.16,
+     "text": "इंदिया लेके आए हो",
+     "avg_logprob": -0.123,
+     "no_speech_prob": 0.063,
+     "compression_ratio": 1.61
+    },
+    {
+     "start": 1435.16,
+     "end": 1437.86,
+     "text": "कितने लोग लाए हैं",
+     "avg_logprob": -0.123,
+     "no_speech_prob": 0.063,
+     "compression_ratio": 1.61
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1439.22,
+   "end": 1448.26,
+   "segments": [
+    {
+     "start": 1439.22,
+     "end": 1441.08,
+     "text": "कुछ लोग लाए नहीं है",
+     "avg_logprob": -0.149,
+     "no_speech_prob": 0.123,
+     "compression_ratio": 1.67
+    },
+    {
+     "start": 1441.08,
+     "end": 1444.78,
+     "text": "इकाद नहीं लाए कि सारी छोड़ के आये वो",
+     "avg_logprob": -0.149,
+     "no_speech_prob": 0.123,
+     "compression_ratio": 1.67
+    },
+    {
+     "start": 1444.78,
+     "end": 1446.86,
+     "text": "बहीय लाए हो",
+     "avg_logprob": -0.149,
+     "no_speech_prob": 0.123,
+     "compression_ratio": 1.67
+    },
+    {
+     "start": 1446.86,
+     "end": 1447.44,
+     "text": "क्या नाम है",
+     "avg_logprob": -0.149,
+     "no_speech_prob": 0.123,
+     "compression_ratio": 1.67
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1448.26,
+   "end": 1456.44,
+   "segments": [
+    {
+     "start": 1448.26,
+     "end": 1454.78,
+     "text": "हाँ, शास्त्री अर्पन जी, सी अर्पन जी, शास्त्री भी है मैंने सुना यहाँ पर,",
+     "avg_logprob": -0.109,
+     "no_speech_prob": 0.24,
+     "compression_ratio": 1.81
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1456.44,
+   "end": 1465.7,
+   "segments": [
+    {
+     "start": 1456.44,
+     "end": 1459.74,
+     "text": "नहीं है यहाँ, शास्त्री एक, दो, तीन, चार,",
+     "avg_logprob": -0.157,
+     "no_speech_prob": 0.146,
+     "compression_ratio": 1.65
+    },
+    {
+     "start": 1460.52,
+     "end": 1464.26,
+     "text": "यानि, शास्त्री की विध्या अलग, और,",
+     "avg_logprob": -0.157,
+     "no_speech_prob": 0.146,
+     "compression_ratio": 1.65
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1465.7,
+   "end": 1474.58,
+   "segments": [
+    {
+     "start": 1465.7,
+     "end": 1474.38,
+     "text": "यह जो विध्या चल रही है, यह है तुम्हारे जीवन की विध्या, जो जिनेन भगबान की बताई होई है, तुमने सास्ति की होगी, पढ़ने के लिए की होगी,",
+     "avg_logprob": -0.056,
+     "no_speech_prob": 0.091,
+     "compression_ratio": 2.03
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1474.58,
+   "end": 1484.66,
+   "segments": [
+    {
+     "start": 1474.58,
+     "end": 1478.58,
+     "text": "या अपने पक्ष पंत की पुष्टी के लिए की होगी।",
+     "avg_logprob": -0.125,
+     "no_speech_prob": 0.01,
+     "compression_ratio": 1.81
+    },
+    {
+     "start": 1478.58,
+     "end": 1480.52,
+     "text": "लेकिन उसे बूल जाओ।",
+     "avg_logprob": -0.125,
+     "no_speech_prob": 0.01,
+     "compression_ratio": 1.81
+    },
+    {
+     "start": 1480.52,
+     "end": 1483.92,
+     "text": "और जिनेन भगवान के उस अनेकांतमई द्रश्टी को समझो।",
+     "avg_logprob": -0.125,
+     "no_speech_prob": 0.01,
+     "compression_ratio": 1.81
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1484.66,
+   "end": 1495.22,
+   "segments": [
+    {
+     "start": 1484.66,
+     "end": 1489.38,
+     "text": "उस संसार परिभ्रमन को समझो जिसका मूल कारण मैं ही हूँ",
+     "avg_logprob": -0.097,
+     "no_speech_prob": 0.021,
+     "compression_ratio": 1.74
+    },
+    {
+     "start": 1489.38,
+     "end": 1494.76,
+     "text": "पाँचो इंदिया लेके आए हो, मन लेके आए हो",
+     "avg_logprob": -0.097,
+     "no_speech_prob": 0.021,
+     "compression_ratio": 1.74
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1495.22,
+   "end": 1503.38,
+   "segments": [
+    {
+     "start": 1495.22,
+     "end": 1502.9,
+     "text": "कितने लोग पाँचों इंदियों से कोई भी काम नहीं ले रहे हैं, बिया, आख,",
+     "avg_logprob": -0.152,
+     "no_speech_prob": 0.032,
+     "compression_ratio": 1.51
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1503.38,
+   "end": 1514.36,
+   "segments": [
+    {
+     "start": 1503.38,
+     "end": 1513.46,
+     "text": "सिर देख रहे हो, क्या क्या नहीं देख रहे हो मुझे पता है, लग रहा है तुम कि यहाँ पर कुछ कर रहे हो, लेकिन गडबड तुम बहुत कुछ कर लेते हो बीच में.",
+     "avg_logprob": -0.048,
+     "no_speech_prob": 0.058,
+     "compression_ratio": 2.18
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1514.36,
+   "end": 1525.66,
+   "segments": [
+    {
+     "start": 1514.36,
+     "end": 1517.44,
+     "text": "कान तुम्हारे हमारे पास ही नहीं है",
+     "avg_logprob": -0.129,
+     "no_speech_prob": 0.04,
+     "compression_ratio": 1.7
+    },
+    {
+     "start": 1517.44,
+     "end": 1521.54,
+     "text": "और जगवी चले जा रहे हैं",
+     "avg_logprob": -0.129,
+     "no_speech_prob": 0.04,
+     "compression_ratio": 1.7
+    },
+    {
+     "start": 1521.54,
+     "end": 1523.2,
+     "text": "मिटर सिर क्यों खुजलाया",
+     "avg_logprob": -0.129,
+     "no_speech_prob": 0.04,
+     "compression_ratio": 1.7
+    },
+    {
+     "start": 1523.2,
+     "end": 1524.84,
+     "text": "हैपी",
+     "avg_logprob": -0.129,
+     "no_speech_prob": 0.04,
+     "compression_ratio": 1.7
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1525.66,
+   "end": 1536.3,
+   "segments": [
+    {
+     "start": 1525.66,
+     "end": 1534.66,
+     "text": "तुम्हें पता ही नहीं था कि तुमने सिर खुजला लिया है, अगर ये कैमरा तुम्हारे पास में होता न, कैमरा तुम्हारी तरफ होता, तुमने...",
+     "avg_logprob": -0.074,
+     "no_speech_prob": 0.226,
+     "compression_ratio": 2.15
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1536.3,
+   "end": 1545.6,
+   "segments": [
+    {
+     "start": 1536.3,
+     "end": 1544.58,
+     "text": "जरा सी आँख इधर से उधर की जपकाई इसमें आएगी की नहीं, याने एक छण तुम जो जो कर रहे हो,",
+     "avg_logprob": -0.102,
+     "no_speech_prob": 0.01,
+     "compression_ratio": 1.67
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1545.6,
+   "end": 1553.9,
+   "segments": [
+    {
+     "start": 1545.6,
+     "end": 1553.58,
+     "text": "एक एक छण जो जो कर रहे हैं, तुम्हें पता ही नहीं तुम क्या क्या कर रहे हो, आप हिल चुके हैं, आप सुन रहे हैं,",
+     "avg_logprob": -0.063,
+     "no_speech_prob": 0.074,
+     "compression_ratio": 2.0
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1553.9,
+   "end": 1564.28,
+   "segments": [
+    {
+     "start": 1553.9,
+     "end": 1563.8,
+     "text": "आप देख रहे हैं और यदि यहीं पे कोई गंध आ जाए तो सुन भी लोगे और अगर किसी का ज्वर चड़ाओ ना",
+     "avg_logprob": -0.075,
+     "no_speech_prob": 0.069,
+     "compression_ratio": 1.6
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1564.28,
+   "end": 1573.72,
+   "segments": [
+    {
+     "start": 1564.28,
+     "end": 1573.5,
+     "text": "तो स्वाद भी आता है, गला कड़वा हो रहा है, यहीं बैठा बैठा ले रहा होगा, और नहीं तो किसी से पूछो, अगर सर्दी हो गई हो तो,",
+     "avg_logprob": -0.052,
+     "no_speech_prob": 0.054,
+     "compression_ratio": 1.88
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1573.72,
+   "end": 1582.46,
+   "segments": [
+    {
+     "start": 1573.72,
+     "end": 1576.02,
+     "text": "नमक का स्वाथ तो नहीं ले रहा है",
+     "avg_logprob": -0.108,
+     "no_speech_prob": 0.09,
+     "compression_ratio": 1.8
+    },
+    {
+     "start": 1576.02,
+     "end": 1578.34,
+     "text": "नहीं समझ में आई",
+     "avg_logprob": -0.108,
+     "no_speech_prob": 0.09,
+     "compression_ratio": 1.8
+    },
+    {
+     "start": 1578.34,
+     "end": 1581.68,
+     "text": "यानि नहीं समझ में आई",
+     "avg_logprob": -0.108,
+     "no_speech_prob": 0.09,
+     "compression_ratio": 1.8
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1582.46,
+   "end": 1590.24,
+   "segments": [
+    {
+     "start": 1582.46,
+     "end": 1589.9,
+     "text": "अरे किसी के कंट में कफ हो जाए वो बालक के कंट में कफ हो जाए तो",
+     "avg_logprob": -0.075,
+     "no_speech_prob": 0.043,
+     "compression_ratio": 1.86
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1590.24,
+   "end": 1597.76,
+   "segments": [
+    {
+     "start": 1590.24,
+     "end": 1597.16,
+     "text": "स्वाद लेता है ना, काई का, नमक का, आपने लिया ना, आपने ही समझे, अरे,",
+     "avg_logprob": -0.099,
+     "no_speech_prob": 0.058,
+     "compression_ratio": 1.56
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1597.76,
+   "end": 1606.88,
+   "segments": [
+    {
+     "start": 1597.76,
+     "end": 1603.22,
+     "text": "अगर सर्दी हो जाये वे बालक घूम रहा है सर्दी हो जाये और आप बच्पन में ही पहुंचा उस बालक की क्यों देखें",
+     "avg_logprob": -0.065,
+     "no_speech_prob": 0.047,
+     "compression_ratio": 1.99
+    },
+    {
+     "start": 1603.22,
+     "end": 1605.82,
+     "text": "जब मा देख नहीं पाए",
+     "avg_logprob": -0.065,
+     "no_speech_prob": 0.047,
+     "compression_ratio": 1.99
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1606.88,
+   "end": 1618.26,
+   "segments": [
+    {
+     "start": 1606.88,
+     "end": 1617.7,
+     "text": "और आपका नल चालू हो जाए, तो उसका स्वाद कौन लेता है, कौन लेता है स्वाद, तो किसने लिया, इसलिए मैंने कहा कुछ लोग यहां बैठे बैठे स्वाद भी ले रहे हैं,",
+     "avg_logprob": -0.057,
+     "no_speech_prob": 0.058,
+     "compression_ratio": 2.07
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1618.26,
+   "end": 1629.02,
+   "segments": [
+    {
+     "start": 1618.26,
+     "end": 1628.58,
+     "text": "हो सकता है वै अपने मुख का अपनी चीज का बड़ा अच्छा मौसम है ठंडा भी है नीचे से आप लोग बड़े अच्छे पे बैठे हो गड़ना नहीं चाहिए",
+     "avg_logprob": -0.058,
+     "no_speech_prob": 0.123,
+     "compression_ratio": 1.96
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1629.02,
+   "end": 1637.68,
+   "segments": [
+    {
+     "start": 1629.02,
+     "end": 1637.02,
+     "text": "इस बात का द्यान रखे हो, आपको पता ही नहीं है, पाँचों इंदियां काम कर रही है, इसके साथ मन को तो भूली जाएगे।",
+     "avg_logprob": -0.098,
+     "no_speech_prob": 0.003,
+     "compression_ratio": 1.79
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1637.68,
+   "end": 1649.16,
+   "segments": [
+    {
+     "start": 1637.68,
+     "end": 1648.98,
+     "text": "वो तो सोता ही नहीं है, पाचो इंदियों को तो तुम थोड़ा सिथिल भी कर लेते हो, लेकिन मन को तो आज तक तुमने सिथिल नहीं किया, एक भी दिन ऐसा नहीं आया, कि तुमने मन पर थोड़ा सा भी",
+     "avg_logprob": -0.046,
+     "no_speech_prob": 0.321,
+     "compression_ratio": 2.33
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1649.16,
+   "end": 1660.24,
+   "segments": [
+    {
+     "start": 1649.16,
+     "end": 1652.56,
+     "text": "लगाम, लगाम ही लगा सकते थे",
+     "avg_logprob": -0.049,
+     "no_speech_prob": 0.004,
+     "compression_ratio": 2.16
+    },
+    {
+     "start": 1652.56,
+     "end": 1654.82,
+     "text": "लेकिन लगाम लगाने के भी चिंता नहीं थे",
+     "avg_logprob": -0.049,
+     "no_speech_prob": 0.004,
+     "compression_ratio": 2.16
+    },
+    {
+     "start": 1654.82,
+     "end": 1657.58,
+     "text": "और आज तक किसी ने लगाम लगा भी नहीं पाया",
+     "avg_logprob": -0.049,
+     "no_speech_prob": 0.004,
+     "compression_ratio": 2.16
+    },
+    {
+     "start": 1657.58,
+     "end": 1658.78,
+     "text": "संसारी जी",
+     "avg_logprob": -0.049,
+     "no_speech_prob": 0.004,
+     "compression_ratio": 2.16
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1660.24,
+   "end": 1669.9,
+   "segments": [
+    {
+     "start": 1660.24,
+     "end": 1666.12,
+     "text": "कि मैं आपको चक्र की बात कर रहा हूं यह सब कैसे चलेगा पांच इंदी सिर्फ प्रवत्ति कर रहे हो या नहीं",
+     "avg_logprob": -0.135,
+     "no_speech_prob": 0.078,
+     "compression_ratio": 2.18
+    },
+    {
+     "start": 1667.18,
+     "end": 1669.74,
+     "text": "कि कर रहे हो इसकी प्रतिक्रिया होगी की नहीं",
+     "avg_logprob": -0.135,
+     "no_speech_prob": 0.078,
+     "compression_ratio": 2.18
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1669.9,
+   "end": 1678.24,
+   "segments": [
+    {
+     "start": 1669.9,
+     "end": 1673.5,
+     "text": "आखिर ये प्रतिक्रिया मैं कर्म करता हूँ",
+     "avg_logprob": -0.083,
+     "no_speech_prob": 0.12,
+     "compression_ratio": 1.94
+    },
+    {
+     "start": 1673.5,
+     "end": 1675.4,
+     "text": "किस तरह से मैं कर्म करता हूँ देख लीजिए",
+     "avg_logprob": -0.083,
+     "no_speech_prob": 0.12,
+     "compression_ratio": 1.94
+    },
+    {
+     "start": 1675.4,
+     "end": 1677.26,
+     "text": "अब जो हम चल रहे हैं",
+     "avg_logprob": -0.083,
+     "no_speech_prob": 0.12,
+     "compression_ratio": 1.94
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1678.24,
+   "end": 1687.42,
+   "segments": [
+    {
+     "start": 1678.24,
+     "end": 1686.04,
+     "text": "ये हमारे जीवन में इस सब क्यों होता है मैं अपने जीवन को स्वेम गती दे रहा हूँ",
+     "avg_logprob": -0.062,
+     "no_speech_prob": 0.014,
+     "compression_ratio": 1.68
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1687.42,
+   "end": 1697.06,
+   "segments": [
+    {
+     "start": 1687.42,
+     "end": 1695.5,
+     "text": "सारा काम मेरे उपर है, मैं वर्तमान में कर्म कर रहा हूँ, उस कर्म का प्रतिफल मुझे भोगना पड़ेगा.",
+     "avg_logprob": -0.059,
+     "no_speech_prob": 0.02,
+     "compression_ratio": 1.72
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1697.06,
+   "end": 1706.16,
+   "segments": [
+    {
+     "start": 1697.06,
+     "end": 1704.86,
+     "text": "वह कर्म मैं कर रहा हूँ और उस कर्म का प्रतिफल, उस कर्म का प्रतिफल मुझे भोगना पड़ेगा कि नहीं?",
+     "avg_logprob": -0.051,
+     "no_speech_prob": 0.145,
+     "compression_ratio": 1.83
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1706.16,
+   "end": 1714.04,
+   "segments": [
+    {
+     "start": 1706.16,
+     "end": 1713.72,
+     "text": "इस ऐसी कुछ संसार है देखिए आप पांचों इंदिया है पांचों इंदियों के साथ में",
+     "avg_logprob": -0.146,
+     "no_speech_prob": 0.558,
+     "compression_ratio": 1.76
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1714.04,
+   "end": 1722.58,
+   "segments": [
+    {
+     "start": 1714.04,
+     "end": 1720.42,
+     "text": "जब पाँचो इंदियों का प्रयोग करते हो और उसकी पूर्ती नहीं होती पाँचो इंदियों के विश्यों में तो गुस्सा क्यों आती है?",
+     "avg_logprob": -0.049,
+     "no_speech_prob": 0.048,
+     "compression_ratio": 2.01
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1722.58,
+   "end": 1732.12,
+   "segments": [
+    {
+     "start": 1722.58,
+     "end": 1731.94,
+     "text": "अहंकार क्यों आता है जब चेहरा बहुत अच्छा होता है अहंकार आता है कि नहीं फिर माया चारी क्यों करते हो अपनी",
+     "avg_logprob": -0.05,
+     "no_speech_prob": 0.048,
+     "compression_ratio": 2.05
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1732.12,
+   "end": 1743.52,
+   "segments": [
+    {
+     "start": 1732.12,
+     "end": 1742.86,
+     "text": "पाँचो इन्रियों की पूर्ती ना हो, मन जहां ना लग रहा हो, तो मायाचारी कर लेता है आदमी, पता नहीं चलता, और लोब तो पाँचो इन्रियों के विश्यों को संग्रहित करने में ही लगा है,",
+     "avg_logprob": -0.059,
+     "no_speech_prob": 0.101,
+     "compression_ratio": 2.23
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1743.52,
+   "end": 1752.42,
+   "segments": [
+    {
+     "start": 1743.52,
+     "end": 1745.6,
+     "text": "लोब की प्रवत्ती क्यों दिख रही है",
+     "avg_logprob": -0.062,
+     "no_speech_prob": 0.048,
+     "compression_ratio": 2.12
+    },
+    {
+     "start": 1745.6,
+     "end": 1747.38,
+     "text": "पाँचों इंदियों के विशे में मिल जाए",
+     "avg_logprob": -0.062,
+     "no_speech_prob": 0.048,
+     "compression_ratio": 2.12
+    },
+    {
+     "start": 1747.38,
+     "end": 1749.66,
+     "text": "पाँचों इंदियों से चार कशाए",
+     "avg_logprob": -0.062,
+     "no_speech_prob": 0.048,
+     "compression_ratio": 2.12
+    },
+    {
+     "start": 1749.66,
+     "end": 1751.64,
+     "text": "जिसे मैंने अभी अभी कहा",
+     "avg_logprob": -0.062,
+     "no_speech_prob": 0.048,
+     "compression_ratio": 2.12
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1752.42,
+   "end": 1761.42,
+   "segments": [
+    {
+     "start": 1752.42,
+     "end": 1760.34,
+     "text": "पांच इंदियों का प्रतीफल क्रिया पर और क्रिया क्या होती है जब तुम पांच इंदियों के विश्यों को भोगते हो तो चार",
+     "avg_logprob": -0.066,
+     "no_speech_prob": 0.31,
+     "compression_ratio": 2.08
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1761.42,
+   "end": 1770.5,
+   "segments": [
+    {
+     "start": 1761.42,
+     "end": 1769.52,
+     "text": "क्रियाएं दिखाई देती हैं, जो क्रोध, मान, माया और लोब की रोप में हैं, मेरे अंदर में क्रोध आता है.",
+     "avg_logprob": -0.072,
+     "no_speech_prob": 0.079,
+     "compression_ratio": 1.81
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1770.5,
+   "end": 1779.9,
+   "segments": [
+    {
+     "start": 1770.5,
+     "end": 1778.98,
+     "text": "आप केबल क्रोध वो लाल आखे करने को ही समझते हैं और एक तरह का क्रोध होता है मा बुनक के बैठ जाना तिनक के बैठ जाना",
+     "avg_logprob": -0.096,
+     "no_speech_prob": 0.116,
+     "compression_ratio": 1.96
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1779.9,
+   "end": 1788.62,
+   "segments": [
+    {
+     "start": 1779.9,
+     "end": 1788.4,
+     "text": "यह भी क्रोध है, आपकी बात नहीं मनी, आप बोल नहीं पा रहे, सामने वाला बल्साली था, चुप हो गए, मौन ले लिया है,",
+     "avg_logprob": -0.064,
+     "no_speech_prob": 0.009,
+     "compression_ratio": 1.7
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1788.62,
+   "end": 1799.06,
+   "segments": [
+    {
+     "start": 1788.62,
+     "end": 1797.92,
+     "text": "भोजन नहीं कर रहे हैं, यह भी क्रोध है, कई लोग रोते हैं क्रोध में, यदि क्रोध आये, कुछ नहीं कर पा रहे हैं, तो उनके आखों में से आश्वा है, आप उन्हें सांत मत मानिये,",
+     "avg_logprob": -0.064,
+     "no_speech_prob": 0.037,
+     "compression_ratio": 2.3
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1799.06,
+   "end": 1806.56,
+   "segments": [
+    {
+     "start": 1799.06,
+     "end": 1805.04,
+     "text": "यह क्रोध कशाय है जो उसकी कशाय है वह उसे रुला रही है",
+     "avg_logprob": -0.085,
+     "no_speech_prob": 0.007,
+     "compression_ratio": 1.54
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1806.56,
+   "end": 1814.12,
+   "segments": [
+    {
+     "start": 1806.56,
+     "end": 1809.1,
+     "text": "कितने तरह के से अंदर कशाय होती है",
+     "avg_logprob": -0.09,
+     "no_speech_prob": 0.355,
+     "compression_ratio": 2.31
+    },
+    {
+     "start": 1809.1,
+     "end": 1811.2,
+     "text": "किसके कारण है पांच इंडियों के विशे",
+     "avg_logprob": -0.09,
+     "no_speech_prob": 0.355,
+     "compression_ratio": 2.31
+    },
+    {
+     "start": 1811.2,
+     "end": 1813.74,
+     "text": "पांच इंडियों के विशे के कारण कशाय करते हो",
+     "avg_logprob": -0.09,
+     "no_speech_prob": 0.355,
+     "compression_ratio": 2.31
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1814.12,
+   "end": 1825.22,
+   "segments": [
+    {
+     "start": 1814.12,
+     "end": 1824.74,
+     "text": "कशाय जब करते हो, तो हिंसा करते हो, जूट बोलते हो, चोरी करते हो, कुशील का सेवन करते हो, और परिग्रह का इखटा करते हो, ये पाँच पाप कैसे हुए?",
+     "avg_logprob": -0.046,
+     "no_speech_prob": 0.268,
+     "compression_ratio": 2.16
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1825.22,
+   "end": 1836.08,
+   "segments": [
+    {
+     "start": 1825.22,
+     "end": 1828.6,
+     "text": "चार कशायों ने पांच पाप कराए",
+     "avg_logprob": -0.089,
+     "no_speech_prob": 0.203,
+     "compression_ratio": 2.31
+    },
+    {
+     "start": 1828.6,
+     "end": 1830.36,
+     "text": "जब पांच पाप कर रहे थे",
+     "avg_logprob": -0.089,
+     "no_speech_prob": 0.203,
+     "compression_ratio": 2.31
+    },
+    {
+     "start": 1830.36,
+     "end": 1832.72,
+     "text": "इंदियों से कर रहे थे कि किसी और से कर रहे थे",
+     "avg_logprob": -0.089,
+     "no_speech_prob": 0.203,
+     "compression_ratio": 2.31
+    },
+    {
+     "start": 1832.72,
+     "end": 1835.52,
+     "text": "बिया",
+     "avg_logprob": -0.089,
+     "no_speech_prob": 0.203,
+     "compression_ratio": 2.31
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1836.08,
+   "end": 1847.56,
+   "segments": [
+    {
+     "start": 1836.08,
+     "end": 1847.12,
+     "text": "पाँच पाप कर रहे थे, किस से कर रहे थे, इंद्रियों से कर रहे थे, इन पाँचों पापों को करने पर फिर से तुम इंद्रियों पर पहुँच गए, फिर इंद्रियों की प्रवत्ती हुई.",
+     "avg_logprob": -0.048,
+     "no_speech_prob": 0.039,
+     "compression_ratio": 2.52
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1847.56,
+   "end": 1859.04,
+   "segments": [
+    {
+     "start": 1847.56,
+     "end": 1858.98,
+     "text": "फिर कशाय की, फिर पाँच पाप कीए, पाँच पाप में इंद्रियां प्रवत्त हुई, इंद्रियों से फिर आप कशाय कीए, कशाय से",
+     "avg_logprob": -0.103,
+     "no_speech_prob": 0.383,
+     "compression_ratio": 2.13
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1859.04,
+   "end": 1867.48,
+   "segments": [
+    {
+     "start": 1859.04,
+     "end": 1867.08,
+     "text": "फिर आपने पांच पाप किये पांच पापों से इंदियों की पूर्टी की और इंदियों की पूर्टी से फिर चार कशाए",
+     "avg_logprob": -0.048,
+     "no_speech_prob": 0.128,
+     "compression_ratio": 2.26
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1867.48,
+   "end": 1876.98,
+   "segments": [
+    {
+     "start": 1867.48,
+     "end": 1875.18,
+     "text": "फिर पांच पाप, फिर पांच इंदियों का भोग, बताओ ये चक्र कब से चल रहा है?",
+     "avg_logprob": -0.077,
+     "no_speech_prob": 0.016,
+     "compression_ratio": 1.65
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1876.98,
+   "end": 1886.58,
+   "segments": [
+    {
+     "start": 1876.98,
+     "end": 1881.52,
+     "text": "जगत का प्रतेक प्राणी इसी चक्र में फ़सा बैठा है",
+     "avg_logprob": -0.068,
+     "no_speech_prob": 0.207,
+     "compression_ratio": 1.73
+    },
+    {
+     "start": 1881.52,
+     "end": 1886.22,
+     "text": "इसके पीछे क्यों, कैसे ये चक्र चलता है",
+     "avg_logprob": -0.068,
+     "no_speech_prob": 0.207,
+     "compression_ratio": 1.73
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1886.58,
+   "end": 1897.96,
+   "segments": [
+    {
+     "start": 1886.58,
+     "end": 1896.64,
+     "text": "किस क्रिया का क्या प्रतिफल होता है, मन वचन काए, ये तीन क्रियाएं हमेशा हमेशा जीत करता है, उस इसे कहते है कर्म करना.",
+     "avg_logprob": -0.091,
+     "no_speech_prob": 0.018,
+     "compression_ratio": 2.0
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1897.96,
+   "end": 1907.4,
+   "segments": [
+    {
+     "start": 1897.96,
+     "end": 1900.2,
+     "text": "जब भी क्रिया होती है कोई कर्म होगा कि नहीं",
+     "avg_logprob": -0.086,
+     "no_speech_prob": 0.055,
+     "compression_ratio": 1.99
+    },
+    {
+     "start": 1900.2,
+     "end": 1904.06,
+     "text": "मैंने हाथ भी उपर नीचे किया है यह क्रिया हुई है",
+     "avg_logprob": -0.086,
+     "no_speech_prob": 0.055,
+     "compression_ratio": 1.99
+    },
+    {
+     "start": 1904.06,
+     "end": 1906.82,
+     "text": "इससे कर्म भी हुआ है",
+     "avg_logprob": -0.086,
+     "no_speech_prob": 0.055,
+     "compression_ratio": 1.99
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1907.4,
+   "end": 1915.38,
+   "segments": [
+    {
+     "start": 1907.4,
+     "end": 1915.06,
+     "text": "कोई भी क्रिया होती है, उसका कर्म होता है, मैं हमेशा जीवन में कर्म करता हूँ, कर्म करता हूँ, एक होता है कर्म करता हूँ.",
+     "avg_logprob": -0.045,
+     "no_speech_prob": 0.114,
+     "compression_ratio": 2.4
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1915.38,
+   "end": 1925.8,
+   "segments": [
+    {
+     "start": 1915.38,
+     "end": 1918.54,
+     "text": "और दूसरा होता है उस कर्म का फल भी मैं ही बोगता हूँ",
+     "avg_logprob": -0.067,
+     "no_speech_prob": 0.055,
+     "compression_ratio": 2.03
+    },
+    {
+     "start": 1918.54,
+     "end": 1921.3,
+     "text": "दूसरी चीज क्या हो गई",
+     "avg_logprob": -0.067,
+     "no_speech_prob": 0.055,
+     "compression_ratio": 2.03
+    },
+    {
+     "start": 1921.3,
+     "end": 1925.52,
+     "text": "जो क्रिया की है उसका प्रतिफल मिलेगा की नहीं",
+     "avg_logprob": -0.067,
+     "no_speech_prob": 0.055,
+     "compression_ratio": 2.03
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1925.8,
+   "end": 1934.28,
+   "segments": [
+    {
+     "start": 1925.8,
+     "end": 1933.42,
+     "text": "उसका काम है प्रतिक्रिया का काम है मेरे को कर्मों का फल देना तीसरी चीज है",
+     "avg_logprob": -0.081,
+     "no_speech_prob": 0.046,
+     "compression_ratio": 1.72
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1934.28,
+   "end": 1944.72,
+   "segments": [
+    {
+     "start": 1934.28,
+     "end": 1942.28,
+     "text": "मैं जब क्रिया करता हूँ ना, और प्रतिक्रिया भी करता हूँ, तो मेरे साथ कुछ कर्म आके बंध जाते हैं।",
+     "avg_logprob": -0.098,
+     "no_speech_prob": 0.001,
+     "compression_ratio": 1.97
+    },
+    {
+     "start": 1942.28,
+     "end": 1944.28,
+     "text": "यह तीसरा नाम का कर्म है।",
+     "avg_logprob": -0.098,
+     "no_speech_prob": 0.001,
+     "compression_ratio": 1.97
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1944.72,
+   "end": 1953.84,
+   "segments": [
+    {
+     "start": 1944.72,
+     "end": 1953.54,
+     "text": "कुछ कर्म मैं कर रहा हूँ, कुछ कर्म मैं भोग रहा हूँ और उन कर्मों को करते हुए भोगते हुए",
+     "avg_logprob": -0.039,
+     "no_speech_prob": 0.411,
+     "compression_ratio": 2.04
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1953.84,
+   "end": 1961.4,
+   "segments": [
+    {
+     "start": 1953.84,
+     "end": 1958.5,
+     "text": "फिर से जो क्रिया करता हूँ उनसे मेरे साथ में कर्मों का संचय हो जाता है",
+     "avg_logprob": -0.065,
+     "no_speech_prob": 0.014,
+     "compression_ratio": 1.69
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1961.4,
+   "end": 1969.1,
+   "segments": [
+    {
+     "start": 1961.4,
+     "end": 1967.78,
+     "text": "आपके घर में कितनी दन संपत्ती है, इसका निधारन भी आप खुद करके आए हैं।",
+     "avg_logprob": -0.107,
+     "no_speech_prob": 0.008,
+     "compression_ratio": 1.54
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1969.1,
+   "end": 1978.46,
+   "segments": [
+    {
+     "start": 1969.1,
+     "end": 1978.4,
+     "text": "कि यहां कोई किसान है बहुत सरलता से समझते कितने लोग यहां पर किसी ने किसानी नहीं किसान भी नहीं हो तो इतना तो जानते",
+     "avg_logprob": -0.083,
+     "no_speech_prob": 0.644,
+     "compression_ratio": 2.12
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1978.46,
+   "end": 1989.48,
+   "segments": [
+    {
+     "start": 1978.46,
+     "end": 1988.26,
+     "text": "अगर ग्यहूं की फसल अभी बोधी गई है, बोधी गई है ग्यहूं की फसल, अभी नहीं, अभी बोने वाले है, बुआई कब होगी?",
+     "avg_logprob": -0.092,
+     "no_speech_prob": 0.071,
+     "compression_ratio": 2.04
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1989.48,
+   "end": 1999.24,
+   "segments": [
+    {
+     "start": 1989.48,
+     "end": 1991.16,
+     "text": "नवंबर में बोहा ही होगी",
+     "avg_logprob": -0.114,
+     "no_speech_prob": 0.036,
+     "compression_ratio": 1.83
+    },
+    {
+     "start": 1991.16,
+     "end": 1995.2,
+     "text": "नवंबर में जब आप गेहों की फसल बोहेंगे",
+     "avg_logprob": -0.114,
+     "no_speech_prob": 0.036,
+     "compression_ratio": 1.83
+    },
+    {
+     "start": 1995.2,
+     "end": 1996.5,
+     "text": "तो काटेंगे कब",
+     "avg_logprob": -0.114,
+     "no_speech_prob": 0.036,
+     "compression_ratio": 1.83
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 1999.24,
+   "end": 2007.72,
+   "segments": [
+    {
+     "start": 1999.24,
+     "end": 2005.52,
+     "text": "चार महिने, एक सो बीस दिन, एक सो बीस दिन की फसल है, और बाज़रा यदि बोया तो?",
+     "avg_logprob": -0.09,
+     "no_speech_prob": 0.062,
+     "compression_ratio": 1.65
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2007.72,
+   "end": 2019.2,
+   "segments": [
+    {
+     "start": 2007.72,
+     "end": 2013.84,
+     "text": "कि नब्बे दिन तीन महीने में बाजदा आ जाता है और चार महीने में गहूं आता है",
+     "avg_logprob": -0.136,
+     "no_speech_prob": 0.181,
+     "compression_ratio": 2.24
+    },
+    {
+     "start": 2014.84,
+     "end": 2019.1,
+     "text": "कि जिस दिन तुम बो रहे थे उस दिन तुमने निर्धारित कर लिया था",
+     "avg_logprob": -0.136,
+     "no_speech_prob": 0.181,
+     "compression_ratio": 2.24
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2019.2,
+   "end": 2028.9,
+   "segments": [
+    {
+     "start": 2019.2,
+     "end": 2020.86,
+     "text": "कि फसल मैं कब काटूंगा",
+     "avg_logprob": -0.093,
+     "no_speech_prob": 0.034,
+     "compression_ratio": 1.58
+    },
+    {
+     "start": 2020.86,
+     "end": 2025.36,
+     "text": "यदि आज तुमने गेहों बोया है",
+     "avg_logprob": -0.093,
+     "no_speech_prob": 0.034,
+     "compression_ratio": 1.58
+    },
+    {
+     "start": 2025.36,
+     "end": 2027.02,
+     "text": "तो 120 दिन लगेंगे",
+     "avg_logprob": -0.093,
+     "no_speech_prob": 0.034,
+     "compression_ratio": 1.58
+    },
+    {
+     "start": 2027.02,
+     "end": 2028.64,
+     "text": "फल आने में",
+     "avg_logprob": -0.093,
+     "no_speech_prob": 0.034,
+     "compression_ratio": 1.58
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2028.9,
+   "end": 2036.72,
+   "segments": [
+    {
+     "start": 2028.9,
+     "end": 2036.5,
+     "text": "पकने में और यदि आम बोया है आज तो कितने दिन लगेंगे आज यदि आम बोया है",
+     "avg_logprob": -0.068,
+     "no_speech_prob": 0.204,
+     "compression_ratio": 1.78
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2036.72,
+   "end": 2044.46,
+   "segments": [
+    {
+     "start": 2036.72,
+     "end": 2039.5,
+     "text": "तो कितने दिन लगेंगे कि वह फल देना पर आरम करें",
+     "avg_logprob": -0.072,
+     "no_speech_prob": 0.031,
+     "compression_ratio": 1.81
+    },
+    {
+     "start": 2039.5,
+     "end": 2042.74,
+     "text": "तो आप कहोगे पास साल में मरज आम का फल आएगा",
+     "avg_logprob": -0.072,
+     "no_speech_prob": 0.031,
+     "compression_ratio": 1.81
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2044.46,
+   "end": 2053.64,
+   "segments": [
+    {
+     "start": 2044.46,
+     "end": 2049.84,
+     "text": "जिस दिन तुम कर्म करते हो उस दिन निर्धारित हो जाता है कि इसका फल कब मिलेगा",
+     "avg_logprob": -0.047,
+     "no_speech_prob": 0.032,
+     "compression_ratio": 1.93
+    },
+    {
+     "start": 2049.84,
+     "end": 2052.82,
+     "text": "कौन सा बीज बोया जा रहा है",
+     "avg_logprob": -0.047,
+     "no_speech_prob": 0.032,
+     "compression_ratio": 1.93
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2053.64,
+   "end": 2064.12,
+   "segments": [
+    {
+     "start": 2053.64,
+     "end": 2063.94,
+     "text": "अच्छा है कि बुरा है यह सब तुम जिस दिन कर्म करते हो उस दिन निर्धारत हो जाता है कि तुमारा भाविष्य कैसा होगा तुमारी कुंडली कैसी होगी",
+     "avg_logprob": -0.052,
+     "no_speech_prob": 0.124,
+     "compression_ratio": 2.16
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2064.12,
+   "end": 2075.16,
+   "segments": [
+    {
+     "start": 2064.12,
+     "end": 2065.62,
+     "text": "तुम्हारे किरेन अक्षत्र कैसे होंगे",
+     "avg_logprob": -0.126,
+     "no_speech_prob": 0.275,
+     "compression_ratio": 1.74
+    },
+    {
+     "start": 2065.62,
+     "end": 2068.2,
+     "text": "जिस व्यक्ति ने",
+     "avg_logprob": -0.126,
+     "no_speech_prob": 0.275,
+     "compression_ratio": 1.74
+    },
+    {
+     "start": 2068.2,
+     "end": 2070.36,
+     "text": "आज यहाँ पर बीच बोया है",
+     "avg_logprob": -0.126,
+     "no_speech_prob": 0.275,
+     "compression_ratio": 1.74
+    },
+    {
+     "start": 2070.36,
+     "end": 2072.44,
+     "text": "वह चार महिने बाद",
+     "avg_logprob": -0.126,
+     "no_speech_prob": 0.275,
+     "compression_ratio": 1.74
+    },
+    {
+     "start": 2072.44,
+     "end": 2073.4,
+     "text": "रोय नहीं",
+     "avg_logprob": -0.126,
+     "no_speech_prob": 0.275,
+     "compression_ratio": 1.74
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2075.16,
+   "end": 2084.26,
+   "segments": [
+    {
+     "start": 2075.16,
+     "end": 2076.76,
+     "text": "कि मुझे ये पल क्यों मिला",
+     "avg_logprob": -0.066,
+     "no_speech_prob": 0.117,
+     "compression_ratio": 2.13
+    },
+    {
+     "start": 2076.76,
+     "end": 2078.34,
+     "text": "कांटे बो दिये हैं",
+     "avg_logprob": -0.066,
+     "no_speech_prob": 0.117,
+     "compression_ratio": 2.13
+    },
+    {
+     "start": 2078.34,
+     "end": 2080.54,
+     "text": "घर के सामने कांटे डाल दिये हैं",
+     "avg_logprob": -0.066,
+     "no_speech_prob": 0.117,
+     "compression_ratio": 2.13
+    },
+    {
+     "start": 2080.54,
+     "end": 2081.96,
+     "text": "कांटे आने में समय लग रहा है",
+     "avg_logprob": -0.066,
+     "no_speech_prob": 0.117,
+     "compression_ratio": 2.13
+    },
+    {
+     "start": 2081.96,
+     "end": 2084.08,
+     "text": "अभी दबा हुआ है तुम आराम से जी रहे हो",
+     "avg_logprob": -0.066,
+     "no_speech_prob": 0.117,
+     "compression_ratio": 2.13
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2084.26,
+   "end": 2092.16,
+   "segments": [
+    {
+     "start": 2084.26,
+     "end": 2090.62,
+     "text": "लेकिन बीज तो तुमने डाल दिये हैं, वह बीज जब अंकुरित होते हैं, जब फल देते हैं, फिर जीवर होता है.",
+     "avg_logprob": -0.061,
+     "no_speech_prob": 0.057,
+     "compression_ratio": 1.83
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2092.16,
+   "end": 2103.52,
+   "segments": [
+    {
+     "start": 2092.16,
+     "end": 2103.08,
+     "text": "यह कर्म की विवस्ता, यह संसार चक्र की विवस्ता, इसमें कौन कारण है, तो आपके खुद के कर्म, अर्थात आपकी मन वचन काय से होने वाली प्रवत्ती.",
+     "avg_logprob": -0.061,
+     "no_speech_prob": 0.068,
+     "compression_ratio": 2.06
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2103.52,
+   "end": 2112.06,
+   "segments": [
+    {
+     "start": 2103.52,
+     "end": 2106.58,
+     "text": "ये है संसार का सबसे बड़ा रहस",
+     "avg_logprob": -0.101,
+     "no_speech_prob": 0.146,
+     "compression_ratio": 1.88
+    },
+    {
+     "start": 2106.58,
+     "end": 2111.88,
+     "text": "हम कैसे कर्म कर रहे हैं और कैसे इनसे बंद रहे हैं",
+     "avg_logprob": -0.101,
+     "no_speech_prob": 0.146,
+     "compression_ratio": 1.88
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2112.06,
+   "end": 2123.26,
+   "segments": [
+    {
+     "start": 2112.06,
+     "end": 2118.52,
+     "text": "यह यदि जीब समझ जाए तो सहद अपने संसार के इस चक्र को रोकने का थोड़ा पुरुशार्थ कर पाए।",
+     "avg_logprob": -0.075,
+     "no_speech_prob": 0.021,
+     "compression_ratio": 1.99
+    },
+    {
+     "start": 2118.52,
+     "end": 2122.52,
+     "text": "कितनी सावधानी बरतना चाहिए जब मैं वर्तमान के कर्म करता हूँ।",
+     "avg_logprob": -0.075,
+     "no_speech_prob": 0.021,
+     "compression_ratio": 1.99
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2123.26,
+   "end": 2132.42,
+   "segments": [
+    {
+     "start": 2123.26,
+     "end": 2132.08,
+     "text": "कि बहुत सारे लोग बिना बीज मां वह बीज लेना गहूं के गहूं के बीज लिए आपने और उसमें बहुत सारे",
+     "avg_logprob": -0.088,
+     "no_speech_prob": 0.343,
+     "compression_ratio": 1.92
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2132.42,
+   "end": 2143.08,
+   "segments": [
+    {
+     "start": 2132.42,
+     "end": 2142.42,
+     "text": "अन्य बीज भी मिला दिये, अन्य बीज मिला दिये और गेहु आपने बो दिया, बताओ, अन्य बीज जितने होंगे वे आएंगे की नहीं आएंगे।",
+     "avg_logprob": -0.067,
+     "no_speech_prob": 0.035,
+     "compression_ratio": 2.13
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2143.08,
+   "end": 2151.78,
+   "segments": [
+    {
+     "start": 2143.08,
+     "end": 2152.02,
+     "text": "जब वे फल देंगे तो तुम गेहूं काट पाओगे क्या, ऐसे ही मैं धर्म करते हुए, धर्म के शुब कर्म करते हुए भी मैं कुछ प्राणाना करता हूँ,",
+     "avg_logprob": -0.152,
+     "no_speech_prob": 0.292,
+     "compression_ratio": 2.02
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2151.78,
+   "end": 2160.5,
+   "segments": [
+    {
+     "start": 2151.78,
+     "end": 2160.36,
+     "text": "पाप के बीच बोता जाता हूँ और बीच वह बीच में से उग आते हैं तब मैं रोता हूँ कि मैं तो बहुत अच्छा धर्म कर रहा था लेकिन मेरा",
+     "avg_logprob": -0.044,
+     "no_speech_prob": 0.744,
+     "compression_ratio": 1.98
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2160.5,
+   "end": 2171.86,
+   "segments": [
+    {
+     "start": 2160.5,
+     "end": 2170.04,
+     "text": "फल विपरीत क्यों हुआ, अरे तुमने जब धर्म किया था न, उसके बीच-बीच में वो भी बीच बोय थे, जो पाप रूप भूत थे, फल किसको मिला?",
+     "avg_logprob": -0.066,
+     "no_speech_prob": 0.19,
+     "compression_ratio": 1.77
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2171.86,
+   "end": 2182.84,
+   "segments": [
+    {
+     "start": 2171.86,
+     "end": 2175.96,
+     "text": "120 दिन की फसल कब आएगी",
+     "avg_logprob": -0.111,
+     "no_speech_prob": 0.222,
+     "compression_ratio": 1.72
+    },
+    {
+     "start": 2175.96,
+     "end": 2181.38,
+     "text": "अरे 120 दिन की फसल 120 दिन बाद ही आएगी न",
+     "avg_logprob": -0.111,
+     "no_speech_prob": 0.222,
+     "compression_ratio": 1.72
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2182.84,
+   "end": 2192.06,
+   "segments": [
+    {
+     "start": 2182.84,
+     "end": 2192.08,
+     "text": "है और 90 दिन वाली फसल 90 दिन में आएगी कि हर फसल जब बोई जाती है तब निर्धारित हो जाता है",
+     "avg_logprob": -0.125,
+     "no_speech_prob": 0.039,
+     "compression_ratio": 1.64
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2192.06,
+   "end": 2202.0,
+   "segments": [
+    {
+     "start": 2192.06,
+     "end": 2201.8,
+     "text": "कि कितना अच्छा दाना आएगा कितने दिन बाद आएगा बस कर्म की विवस्ता भी ऐसे ही है जब तुम कर्म करते हो उस दिन निर्धारित हो जाता है",
+     "avg_logprob": -0.033,
+     "no_speech_prob": 0.357,
+     "compression_ratio": 2.1
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2202.0,
+   "end": 2212.2,
+   "segments": [
+    {
+     "start": 2202.0,
+     "end": 2211.46,
+     "text": "कि जब इसका फल आएगा, तो कितना शक्तिमान होगा, मदोर होगा कि कटू होगा, कितने वर्स बाद मिलना प्रारंब होगा.",
+     "avg_logprob": -0.062,
+     "no_speech_prob": 0.143,
+     "compression_ratio": 1.85
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2212.2,
+   "end": 2221.94,
+   "segments": [
+    {
+     "start": 2212.2,
+     "end": 2220.68,
+     "text": "कितने वर्स बाद मिलना पर आरम होगा और ये यदि विवस्ता आप नहीं समझ पा रहे हैं इसलिए आप परिशान होते हैं",
+     "avg_logprob": -0.043,
+     "no_speech_prob": 0.022,
+     "compression_ratio": 1.77
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2221.94,
+   "end": 2231.84,
+   "segments": [
+    {
+     "start": 2221.94,
+     "end": 2230.94,
+     "text": "आप लोग नहीं होते, मैं आपको बता देता हूँ कैसे आप परिशान हैं, हम तो बहुत अच्छा कर रहे हैं, हमारे साथ कुछ अच्छा ही नहीं हो रहा है।",
+     "avg_logprob": -0.051,
+     "no_speech_prob": 0.018,
+     "compression_ratio": 2.02
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2231.84,
+   "end": 2241.26,
+   "segments": [
+    {
+     "start": 2231.84,
+     "end": 2240.9,
+     "text": "वे तो पापी पाप किये जा रहे है, उनकी तो बिल्डिंग के बिल्डिंग खची जा रही है, वे तो करोड़ोपती बन गए, वे तो पाप किये जा रहे है, बिटा ध्यान रखो",
+     "avg_logprob": -0.051,
+     "no_speech_prob": 0.053,
+     "compression_ratio": 2.34
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2241.26,
+   "end": 2252.58,
+   "segments": [
+    {
+     "start": 2241.26,
+     "end": 2244.86,
+     "text": "वे फसल काट रहे हैं पुरानी और बो रहे हैं कुछ और",
+     "avg_logprob": -0.031,
+     "no_speech_prob": 0.11,
+     "compression_ratio": 2.12
+    },
+    {
+     "start": 2244.86,
+     "end": 2250.42,
+     "text": "तुम अभी बो रहे हो पहले भी तुमने कुछ अच्छा नहीं बोया था",
+     "avg_logprob": -0.031,
+     "no_speech_prob": 0.11,
+     "compression_ratio": 2.12
+    },
+    {
+     "start": 2250.42,
+     "end": 2252.22,
+     "text": "इसलिए काटने नहीं मिल रही है",
+     "avg_logprob": -0.031,
+     "no_speech_prob": 0.11,
+     "compression_ratio": 2.12
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2252.58,
+   "end": 2260.96,
+   "segments": [
+    {
+     "start": 2252.58,
+     "end": 2260.06,
+     "text": "वै काट रहा है पुन्य की फशल और वो रहा है पाप की फशल और पाप का फल पुन्य भूत कभी नहीं होता",
+     "avg_logprob": -0.044,
+     "no_speech_prob": 0.027,
+     "compression_ratio": 1.99
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2260.96,
+   "end": 2269.94,
+   "segments": [
+    {
+     "start": 2260.96,
+     "end": 2269.38,
+     "text": "इसलिए आप जो सोच रहे थे कि मैं धर्म कर रहा हूँ और मेरे जीवन में कुछ अच्छा नहीं हो रहा, अरे तुमने अभी धर्म चालू करना प्रारम किया, अभी फसल बोई है,",
+     "avg_logprob": -0.042,
+     "no_speech_prob": 0.201,
+     "compression_ratio": 1.94
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2269.94,
+   "end": 2278.22,
+   "segments": [
+    {
+     "start": 2269.94,
+     "end": 2276.14,
+     "text": "कितनी फसल कितना अच्छा बेजे और कितने दिन बाद फल देगा ये निधारित कौन करेगा बगवान",
+     "avg_logprob": -0.092,
+     "no_speech_prob": 0.109,
+     "compression_ratio": 1.81
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2278.22,
+   "end": 2289.36,
+   "segments": [
+    {
+     "start": 2278.22,
+     "end": 2287.46,
+     "text": "कौन कर रहा है निर्धारे, मेरे संसार में, मेरे साथ में जो भी घटित हो रहा है, ये सब मेरे मन वचन की क्रियाओं दोरा बोए गए बीज हैं",
+     "avg_logprob": -0.068,
+     "no_speech_prob": 0.086,
+     "compression_ratio": 1.97
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2289.36,
+   "end": 2298.0,
+   "segments": [
+    {
+     "start": 2289.36,
+     "end": 2293.78,
+     "text": "कई लोग पाप करते छुपके",
+     "avg_logprob": -0.162,
+     "no_speech_prob": 0.057,
+     "compression_ratio": 1.35
+    },
+    {
+     "start": 2293.78,
+     "end": 2297.72,
+     "text": "भीया बीज तो वो ही दिया है",
+     "avg_logprob": -0.162,
+     "no_speech_prob": 0.057,
+     "compression_ratio": 1.35
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2298.0,
+   "end": 2309.48,
+   "segments": [
+    {
+     "start": 2298.0,
+     "end": 2308.76,
+     "text": "कर्म तो बंध हो ही गया है, चाहे आप छुप के करो, अंधेरे में करो, दिखा के करो, वह सारी क्रियाएं, जिस भी माध्यम से की जाती हैं, वह फल देंगी देंगी.",
+     "avg_logprob": -0.051,
+     "no_speech_prob": 0.005,
+     "compression_ratio": 2.03
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2309.48,
+   "end": 2320.1,
+   "segments": [
+    {
+     "start": 2309.48,
+     "end": 2319.66,
+     "text": "इसलिए फिर आप क्यों रोते हो कि अभी देना चाहिए अभी मिलना चाहिए फल देखना यानि आपका एक बड़ा",
+     "avg_logprob": -0.056,
+     "no_speech_prob": 0.323,
+     "compression_ratio": 1.76
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2320.1,
+   "end": 2327.72,
+   "segments": [
+    {
+     "start": 2320.1,
+     "end": 2327.66,
+     "text": "जगत की एक लीला है हर व्यक्ति जो नव योवक हैं जो वैज्ञानिक दृष्टि कौन में जा रहे हैं पास्चास संस्कृति वाले हैं",
+     "avg_logprob": -0.118,
+     "no_speech_prob": 0.618,
+     "compression_ratio": 1.87
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2327.72,
+   "end": 2337.76,
+   "segments": [
+    {
+     "start": 2327.72,
+     "end": 2337.58,
+     "text": "ये नरक वरक की चीज़ें हम नहीं समझते हैं, बाद की चीज़ें मृत्यु के बाद क्यों फल पिलता है, इसी भव में इसी का मिलना चाहिए, पूर्व का नहीं मिलना चाहिए, ये व्यक्ति कह रहे हैं,",
+     "avg_logprob": -0.053,
+     "no_speech_prob": 0.143,
+     "compression_ratio": 2.29
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2337.76,
+   "end": 2345.32,
+   "segments": [
+    {
+     "start": 2337.76,
+     "end": 2344.56,
+     "text": "ये व्यक्ति कह रहे हैं कि अभी बीज बोया ना आज ही फसल निकाल के बताओ",
+     "avg_logprob": -0.069,
+     "no_speech_prob": 0.049,
+     "compression_ratio": 1.57
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2345.32,
+   "end": 2353.04,
+   "segments": [
+    {
+     "start": 2345.32,
+     "end": 2347.32,
+     "text": "तो तो हम मानें कि कर्म अर्म होते हैं।",
+     "avg_logprob": -0.154,
+     "no_speech_prob": 0.01,
+     "compression_ratio": 1.63
+    },
+    {
+     "start": 2348.96,
+     "end": 2352.32,
+     "text": "हैपी ने एक गुटली उठाई आम की।",
+     "avg_logprob": -0.154,
+     "no_speech_prob": 0.01,
+     "compression_ratio": 1.63
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2353.04,
+   "end": 2363.24,
+   "segments": [
+    {
+     "start": 2353.04,
+     "end": 2361.02,
+     "text": "ये बोल रहा है कि गुटली उठाई गुटली को बोई देते हैं और यदि गुटली में दम है तो अभी उख के बताए",
+     "avg_logprob": -0.056,
+     "no_speech_prob": 0.077,
+     "compression_ratio": 1.82
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2363.24,
+   "end": 2372.44,
+   "segments": [
+    {
+     "start": 2363.24,
+     "end": 2369.42,
+     "text": "है और यदि यह व्यवस्ता सही है कर्मों की तो यह अभी ओके बताया मैं पुछले पिछला वाला कुछ भी नहीं",
+     "avg_logprob": -0.118,
+     "no_speech_prob": 0.175,
+     "compression_ratio": 1.78
+    },
+    {
+     "start": 2369.42,
+     "end": 2371.3,
+     "text": "पांच साल वांच साल का मैं नहीं मानता",
+     "avg_logprob": -0.219,
+     "no_speech_prob": 0.568,
+     "compression_ratio": 1.44
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2372.44,
+   "end": 2380.1,
+   "segments": [
+    {
+     "start": 2372.44,
+     "end": 2379.78,
+     "text": "तुम तो ये बताओ, गुठली अभी बो रहा हूँ तो अभी फल मिलना चाहिए, सत्य न, ऐसे ही जो लोग ये बोलते हैं,",
+     "avg_logprob": -0.083,
+     "no_speech_prob": 0.137,
+     "compression_ratio": 1.69
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2380.1,
+   "end": 2388.44,
+   "segments": [
+    {
+     "start": 2380.1,
+     "end": 2388.04,
+     "text": "कि पुराने जीवन का फल बाद में क्यों और अभी के कर्मों का फल बाद में क्यों अरे ग्यानी",
+     "avg_logprob": -0.064,
+     "no_speech_prob": 0.13,
+     "compression_ratio": 1.93
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2388.44,
+   "end": 2398.64,
+   "segments": [
+    {
+     "start": 2388.44,
+     "end": 2393.94,
+     "text": "फल तो नियम से मिलेगा जैसी तुम्हारी क्रियाएं होंगी वैसी।",
+     "avg_logprob": -0.071,
+     "no_speech_prob": 0.063,
+     "compression_ratio": 1.83
+    },
+    {
+     "start": 2393.94,
+     "end": 2397.94,
+     "text": "तुम ये कह के नकार तो सकते हो कि गुठली नहीं उगेगी।",
+     "avg_logprob": -0.071,
+     "no_speech_prob": 0.063,
+     "compression_ratio": 1.83
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2398.64,
+   "end": 2406.26,
+   "segments": [
+    {
+     "start": 2398.64,
+     "end": 2406.04,
+     "text": "तुम दो साल देख लिये, तीन साल देख लिये, चार साल देख लिये, तुमने अपने पडोसी को पाप करते भर जीवन परियंत देख लिया,",
+     "avg_logprob": -0.031,
+     "no_speech_prob": 0.218,
+     "compression_ratio": 2.19
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2406.26,
+   "end": 2415.7,
+   "segments": [
+    {
+     "start": 2406.26,
+     "end": 2415.44,
+     "text": "और उसका पुण्य के फल को तोड़ते देख लिया, तुम्हें लगी नहीं रहा कि ये पाप के बीज कभी फल देते हैं, तुम भी पाप में प्रवत्त हो गए, जबकि हो ये रहा था.",
+     "avg_logprob": -0.052,
+     "no_speech_prob": 0.195,
+     "compression_ratio": 1.96
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2415.7,
+   "end": 2426.78,
+   "segments": [
+    {
+     "start": 2415.7,
+     "end": 2425.1,
+     "text": "तुम वो या दूसरा वो है, काटना तो उसको खुद को पड़ेंगे, आपके जीवन में सुक दुक क्यों आए, आपकी कुंडली मैं बता रहा हूँ अब,",
+     "avg_logprob": -0.098,
+     "no_speech_prob": 0.087,
+     "compression_ratio": 1.78
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2426.78,
+   "end": 2438.12,
+   "segments": [
+    {
+     "start": 2426.78,
+     "end": 2436.62,
+     "text": "आपकी कुंडली बता रहा हूँ, आपकी कुंडली में ये सब क्यों हो रहा है? समझ में आया? बीज किसने बोई थे? और अभी बीज अच्छे बो रहे हो कि बोरे बो रहे हो?",
+     "avg_logprob": -0.052,
+     "no_speech_prob": 0.063,
+     "compression_ratio": 2.18
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2438.12,
+   "end": 2447.42,
+   "segments": [
+    {
+     "start": 2438.12,
+     "end": 2447.16,
+     "text": "जितने ग्यानी बैठें बिटा समझ लो ये कर्म आश्रो की प्रक्रिया जिसे जैन सिद्धान्त में कर्म आश्रो की प्रक्रिया कही गई है",
+     "avg_logprob": -0.07,
+     "no_speech_prob": 0.161,
+     "compression_ratio": 2.13
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2447.42,
+   "end": 2455.42,
+   "segments": [
+    {
+     "start": 2447.42,
+     "end": 2454.64,
+     "text": "यह आश्रव की प्रक्रिया को घड़ने वाला कोई ईश्वर, कोई परमात्मा, कोई भगवान या केवली भगवान नहीं है,",
+     "avg_logprob": -0.11,
+     "no_speech_prob": 0.146,
+     "compression_ratio": 1.86
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2455.42,
+   "end": 2464.24,
+   "segments": [
+    {
+     "start": 2455.42,
+     "end": 2457.66,
+     "text": "कर्म को रोपने वाले और कर्म का",
+     "avg_logprob": -0.106,
+     "no_speech_prob": 0.012,
+     "compression_ratio": 1.87
+    },
+    {
+     "start": 2457.66,
+     "end": 2459.66,
+     "text": "बीजा रोपन करने वाले हम स्वयम हैं",
+     "avg_logprob": -0.106,
+     "no_speech_prob": 0.012,
+     "compression_ratio": 1.87
+    },
+    {
+     "start": 2459.66,
+     "end": 2463.36,
+     "text": "बड़ी समस्या हो गई है",
+     "avg_logprob": -0.106,
+     "no_speech_prob": 0.012,
+     "compression_ratio": 1.87
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2464.24,
+   "end": 2474.38,
+   "segments": [
+    {
+     "start": 2464.24,
+     "end": 2474.1,
+     "text": "अब तो चावी भरते ही जा रहे हैं, भरते ही जा रहे हैं, भरते ही जा रहे हैं, और सोच रहे हैं कभी कोई आएगा, और मेरे कर्मों को मेरे से प्रतक कर देगा, कोई ऐसा नहीं होगा.",
+     "avg_logprob": -0.041,
+     "no_speech_prob": 0.088,
+     "compression_ratio": 2.52
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2474.38,
+   "end": 2483.12,
+   "segments": [
+    {
+     "start": 2474.38,
+     "end": 2476.78,
+     "text": "जो तुम्हें तुम अरे कर्मों से दूर कर पाएगा",
+     "avg_logprob": -0.099,
+     "no_speech_prob": 0.029,
+     "compression_ratio": 1.86
+    },
+    {
+     "start": 2476.78,
+     "end": 2478.52,
+     "text": "चावी भरना रोग दो",
+     "avg_logprob": -0.099,
+     "no_speech_prob": 0.029,
+     "compression_ratio": 1.86
+    },
+    {
+     "start": 2478.52,
+     "end": 2482.24,
+     "text": "चावी भरना रोग दो",
+     "avg_logprob": -0.099,
+     "no_speech_prob": 0.029,
+     "compression_ratio": 1.86
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2483.12,
+   "end": 2492.48,
+   "segments": [
+    {
+     "start": 2483.12,
+     "end": 2492.3,
+     "text": "बस जादा देर वह खिलोना नहीं चलेगा अर्थात वह खिलोने की ये संसार में चलने की प्रक्रिया बंद हो जाएगी",
+     "avg_logprob": -0.037,
+     "no_speech_prob": 0.047,
+     "compression_ratio": 1.82
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2492.48,
+   "end": 2502.72,
+   "segments": [
+    {
+     "start": 2492.48,
+     "end": 2502.56,
+     "text": "और वह ऐसे मुक्त जीव जो होते हैं उन्होंने यही किया कि अपने मन वचन काय की क्रियाओं को रोक दिया और जो जो रोक दिये वही परमात्मा बन गए",
+     "avg_logprob": -0.045,
+     "no_speech_prob": 0.135,
+     "compression_ratio": 2.06
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2502.72,
+   "end": 2513.76,
+   "segments": [
+    {
+     "start": 2502.72,
+     "end": 2512.48,
+     "text": "और संसार चक्र से पार हो गए हैं अब जिस जिसको अपने जीवन से समस्या हो",
+     "avg_logprob": -0.123,
+     "no_speech_prob": 0.033,
+     "compression_ratio": 1.65
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2513.76,
+   "end": 2524.54,
+   "segments": [
+    {
+     "start": 2513.76,
+     "end": 2517.86,
+     "text": "जिन जिनको कुंडलियां दिखाने जाना हो कि ये क्यों हो रहा है",
+     "avg_logprob": -0.079,
+     "no_speech_prob": 0.11,
+     "compression_ratio": 2.29
+    },
+    {
+     "start": 2517.86,
+     "end": 2523.76,
+     "text": "ये क्यों हो रहा है किसी से कुंडली दिखाने नहीं जाना पड़ेगी",
+     "avg_logprob": -0.079,
+     "no_speech_prob": 0.11,
+     "compression_ratio": 2.29
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2524.54,
+   "end": 2535.24,
+   "segments": [
+    {
+     "start": 2524.54,
+     "end": 2533.74,
+     "text": "मैंने ही बोया था अपनी खेती मेरे हाँ फल वो ही आए है क्या अब इने सड़े फलों को भूगने की",
+     "avg_logprob": -0.076,
+     "no_speech_prob": 0.062,
+     "compression_ratio": 1.68
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2535.24,
+   "end": 2542.76,
+   "segments": [
+    {
+     "start": 2535.24,
+     "end": 2540.36,
+     "text": "मजबूरी भी मेरे हाथ में, क्या मुझे ऐसा भोगना ही पड़ेगा?",
+     "avg_logprob": -0.089,
+     "no_speech_prob": 0.181,
+     "compression_ratio": 1.35
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2542.76,
+   "end": 2552.12,
+   "segments": [
+    {
+     "start": 2542.76,
+     "end": 2551.14,
+     "text": "आप सब तो ऐसे सांत बैठे हैं, कुछ समझ में आ रहा है, क्या समझ में आ रहा है, ये तो समझ में आ रहा है, अभी पिछला क्या समझ में आया है,",
+     "avg_logprob": -0.061,
+     "no_speech_prob": 0.076,
+     "compression_ratio": 2.38
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2552.12,
+   "end": 2560.18,
+   "segments": [
+    {
+     "start": 2552.12,
+     "end": 2559.98,
+     "text": "कुछ समझ में आया, ये जिसे हम जिन आगम में कर्म बंद की प्रक्रिया कहते हैं,",
+     "avg_logprob": -0.115,
+     "no_speech_prob": 0.353,
+     "compression_ratio": 1.63
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2560.18,
+   "end": 2570.16,
+   "segments": [
+    {
+     "start": 2560.18,
+     "end": 2568.6,
+     "text": "कर्मबंद की प्रक्रिया स्वता से नहीं होती है। इसका बीजा रोपण मैं स्वयं करता हूँ अपने ही मनवचन काय के दौरा।",
+     "avg_logprob": -0.096,
+     "no_speech_prob": 0.012,
+     "compression_ratio": 1.83
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2570.16,
+   "end": 2581.6,
+   "segments": [
+    {
+     "start": 2570.16,
+     "end": 2581.38,
+     "text": "और मन वचन काय पर मैं नियंत्रन नहीं कर रहा हूँ, यह स्वैमेद पर किया रुकने वाली नहीं है, इसलिए यह वैराग्य का पत हो, सैयम का पत हो, धर्म का पत हो,",
+     "avg_logprob": -0.064,
+     "no_speech_prob": 0.04,
+     "compression_ratio": 2.11
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2581.6,
+   "end": 2590.6,
+   "segments": [
+    {
+     "start": 2581.6,
+     "end": 2583.6,
+     "text": "ये क्यों अपनाया जाता है",
+     "avg_logprob": -0.059,
+     "no_speech_prob": 0.02,
+     "compression_ratio": 1.9
+    },
+    {
+     "start": 2583.6,
+     "end": 2585.66,
+     "text": "क्या इससे",
+     "avg_logprob": -0.059,
+     "no_speech_prob": 0.02,
+     "compression_ratio": 1.9
+    },
+    {
+     "start": 2585.66,
+     "end": 2587.42,
+     "text": "मेरे पुराने फलों में",
+     "avg_logprob": -0.059,
+     "no_speech_prob": 0.02,
+     "compression_ratio": 1.9
+    },
+    {
+     "start": 2587.42,
+     "end": 2588.68,
+     "text": "कोई अंतर आएगा क्या",
+     "avg_logprob": -0.059,
+     "no_speech_prob": 0.02,
+     "compression_ratio": 1.9
+    },
+    {
+     "start": 2588.68,
+     "end": 2590.42,
+     "text": "इस बात को भी समझना है अपन को",
+     "avg_logprob": -0.059,
+     "no_speech_prob": 0.02,
+     "compression_ratio": 1.9
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2590.6,
+   "end": 2598.62,
+   "segments": [
+    {
+     "start": 2590.6,
+     "end": 2598.34,
+     "text": "बहुत अच्छे से ये प्रक्रिया समझेंगे कि जो हमने फल वो हैं अगर वे खटे हैं तो क्या खटे ही भोगना मेरे लिए",
+     "avg_logprob": -0.032,
+     "no_speech_prob": 0.188,
+     "compression_ratio": 1.83
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2598.62,
+   "end": 2609.7,
+   "segments": [
+    {
+     "start": 2598.62,
+     "end": 2603.14,
+     "text": "जरूरी हो जाएगा कि कुछ मैं परिवर्तन कर सकता हूँ",
+     "avg_logprob": -0.059,
+     "no_speech_prob": 0.268,
+     "compression_ratio": 2.07
+    },
+    {
+     "start": 2603.14,
+     "end": 2606.86,
+     "text": "क्या मेरे जीवन में कुछ ऐसा भी मैं कर सकता हूँ",
+     "avg_logprob": -0.059,
+     "no_speech_prob": 0.268,
+     "compression_ratio": 2.07
+    },
+    {
+     "start": 2606.86,
+     "end": 2609.24,
+     "text": "जिससे कि ये जो मैंने कर लिया है पुराना",
+     "avg_logprob": -0.059,
+     "no_speech_prob": 0.268,
+     "compression_ratio": 2.07
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2609.7,
+   "end": 2618.36,
+   "segments": [
+    {
+     "start": 2609.7,
+     "end": 2612.42,
+     "text": "वह कुछ परिवर्तित हो जाए",
+     "avg_logprob": -0.086,
+     "no_speech_prob": 0.286,
+     "compression_ratio": 1.55
+    },
+    {
+     "start": 2612.42,
+     "end": 2618.0,
+     "text": "बिल्कुल जिसे आप कहते न लोगों को हाथ दिखा की कुंडली",
+     "avg_logprob": -0.086,
+     "no_speech_prob": 0.286,
+     "compression_ratio": 1.55
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2618.36,
+   "end": 2629.34,
+   "segments": [
+    {
+     "start": 2618.36,
+     "end": 2629.08,
+     "text": "कोई उपाय बता दो, वो उपाय कैसे काम करता है, यदि ये समझना है, तो आपको यह कर्म सिद्धान्त की प्रक्रियाओं से जुड़ना पड़ेगा, इस रहस मैं जीवन को",
+     "avg_logprob": -0.051,
+     "no_speech_prob": 0.272,
+     "compression_ratio": 1.97
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2629.34,
+   "end": 2637.68,
+   "segments": [
+    {
+     "start": 2629.34,
+     "end": 2632.14,
+     "text": "जो जी रहे हो इस रहस्यों को समझना है",
+     "avg_logprob": -0.053,
+     "no_speech_prob": 0.032,
+     "compression_ratio": 1.92
+    },
+    {
+     "start": 2632.14,
+     "end": 2635.1,
+     "text": "तो यह सारा का सारा जो अभी हम समझ रहे हैं",
+     "avg_logprob": -0.053,
+     "no_speech_prob": 0.032,
+     "compression_ratio": 1.92
+    },
+    {
+     "start": 2635.1,
+     "end": 2636.06,
+     "text": "इसको समझना पड़ेगा",
+     "avg_logprob": -0.053,
+     "no_speech_prob": 0.032,
+     "compression_ratio": 1.92
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2637.68,
+   "end": 2646.58,
+   "segments": [
+    {
+     "start": 2637.68,
+     "end": 2645.2,
+     "text": "कौन चला रहा है, चावी कौन भर रहा है, कोई दूसरा भरने आएगा क्या, यानि,",
+     "avg_logprob": -0.112,
+     "no_speech_prob": 0.087,
+     "compression_ratio": 1.53
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2646.58,
+   "end": 2658.02,
+   "segments": [
+    {
+     "start": 2646.58,
+     "end": 2652.04,
+     "text": "आपके जीवन की प्रतेक इस्थिती की जिम्मिदारी किसकी है?",
+     "avg_logprob": -0.076,
+     "no_speech_prob": 0.01,
+     "compression_ratio": 1.91
+    },
+    {
+     "start": 2652.9,
+     "end": 2656.94,
+     "text": "वर्तमान के ही नहीं कुछ चीज़ें होती हैं, बहुत पुराने रोग होते हैं.",
+     "avg_logprob": -0.076,
+     "no_speech_prob": 0.01,
+     "compression_ratio": 1.91
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2658.02,
+   "end": 2666.26,
+   "segments": [
+    {
+     "start": 2658.02,
+     "end": 2665.02,
+     "text": "एक दश्टान से और समझने का पुरशार्थ करते हैं, आप रोज भोजन करते हैं।",
+     "avg_logprob": -0.105,
+     "no_speech_prob": 0.032,
+     "compression_ratio": 1.58
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2666.26,
+   "end": 2677.74,
+   "segments": [
+    {
+     "start": 2666.26,
+     "end": 2677.26,
+     "text": "रोज भोजन करने के पस्चात उस भोजन को सुबह छोड़के आ जाते हैं लेकिन वे भोजन भी आप छोड़ते दिखते हैं लेकिन छोड़ते नहीं है",
+     "avg_logprob": -0.054,
+     "no_speech_prob": 0.014,
+     "compression_ratio": 2.14
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2677.74,
+   "end": 2688.52,
+   "segments": [
+    {
+     "start": 2677.74,
+     "end": 2681.8,
+     "text": "वह साथ धातुओं में परिवर्जित होता है",
+     "avg_logprob": -0.136,
+     "no_speech_prob": 0.203,
+     "compression_ratio": 1.79
+    },
+    {
+     "start": 2681.8,
+     "end": 2685.16,
+     "text": "आपने एक बाटी खाई",
+     "avg_logprob": -0.136,
+     "no_speech_prob": 0.203,
+     "compression_ratio": 1.79
+    },
+    {
+     "start": 2685.16,
+     "end": 2686.9,
+     "text": "आप बाटी वाले नहीं हैं",
+     "avg_logprob": -0.136,
+     "no_speech_prob": 0.203,
+     "compression_ratio": 1.79
+    },
+    {
+     "start": 2686.9,
+     "end": 2687.72,
+     "text": "आप लुचई वाले हैं",
+     "avg_logprob": -0.136,
+     "no_speech_prob": 0.203,
+     "compression_ratio": 1.79
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2688.52,
+   "end": 2697.84,
+   "segments": [
+    {
+     "start": 2688.52,
+     "end": 2691.06,
+     "text": "बाटी राजस्थानी लोगों की",
+     "avg_logprob": -0.098,
+     "no_speech_prob": 0.246,
+     "compression_ratio": 2.06
+    },
+    {
+     "start": 2691.06,
+     "end": 2693.66,
+     "text": "तो आप बुंदिल खंडी लोगे हैं",
+     "avg_logprob": -0.098,
+     "no_speech_prob": 0.246,
+     "compression_ratio": 2.06
+    },
+    {
+     "start": 2693.66,
+     "end": 2694.6,
+     "text": "तो आपने पुड़ी खाई",
+     "avg_logprob": -0.098,
+     "no_speech_prob": 0.246,
+     "compression_ratio": 2.06
+    },
+    {
+     "start": 2694.6,
+     "end": 2697.42,
+     "text": "बाटी नहीं खाई होगी कल पुड़ी खाई होगी से तू",
+     "avg_logprob": -0.098,
+     "no_speech_prob": 0.246,
+     "compression_ratio": 2.06
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2697.84,
+   "end": 2707.16,
+   "segments": [
+    {
+     "start": 2697.84,
+     "end": 2706.08,
+     "text": "लुचई खाई होगी जरूर और अरहर की दाल खाई होगी अरहर की दाल और लुचई खाने वाले थोड़ा समल के जिये",
+     "avg_logprob": -0.062,
+     "no_speech_prob": 0.014,
+     "compression_ratio": 2.04
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2707.16,
+   "end": 2716.4,
+   "segments": [
+    {
+     "start": 2707.16,
+     "end": 2715.98,
+     "text": "जितने हाट अटेक आ रहे हैं तुम खाई जाओ खूब चिकनाई और जब उसका असर दिखता है",
+     "avg_logprob": -0.09,
+     "no_speech_prob": 0.42,
+     "compression_ratio": 1.57
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2716.4,
+   "end": 2727.34,
+   "segments": [
+    {
+     "start": 2716.4,
+     "end": 2725.4,
+     "text": "तो कहते है क्यों हो गया, फिर कहते है बहिया आज से नहीं खा रहे तुम, तुम तो बच्चपन से ले लगे हो बिल्कुल।",
+     "avg_logprob": -0.079,
+     "no_speech_prob": 0.077,
+     "compression_ratio": 1.87
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2727.34,
+   "end": 2736.86,
+   "segments": [
+    {
+     "start": 2727.34,
+     "end": 2736.54,
+     "text": "लुचाई, पहले तो डालडा की चलती थी, सत्य न, आपकी बंदेलगंड की बात कर रहा हूँ, मैं अलग से नहीं, और सुबह, साम,",
+     "avg_logprob": -0.093,
+     "no_speech_prob": 0.051,
+     "compression_ratio": 1.72
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2736.86,
+   "end": 2747.28,
+   "segments": [
+    {
+     "start": 2736.86,
+     "end": 2739.18,
+     "text": "नास्ता, दुफैर, सम्मे",
+     "avg_logprob": -0.194,
+     "no_speech_prob": 0.182,
+     "compression_ratio": 1.7
+    },
+    {
+     "start": 2739.18,
+     "end": 2741.36,
+     "text": "मायावीन भाई, क्या चलता था",
+     "avg_logprob": -0.194,
+     "no_speech_prob": 0.182,
+     "compression_ratio": 1.7
+    },
+    {
+     "start": 2741.36,
+     "end": 2743.64,
+     "text": "उसका असर जब बड़े होके दिखता है",
+     "avg_logprob": -0.194,
+     "no_speech_prob": 0.182,
+     "compression_ratio": 1.7
+    },
+    {
+     "start": 2743.64,
+     "end": 2744.88,
+     "text": "तो आदमी रोता है",
+     "avg_logprob": -0.194,
+     "no_speech_prob": 0.182,
+     "compression_ratio": 1.7
+    },
+    {
+     "start": 2744.88,
+     "end": 2745.8,
+     "text": "कि अरे",
+     "avg_logprob": -0.194,
+     "no_speech_prob": 0.182,
+     "compression_ratio": 1.7
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2747.28,
+   "end": 2757.0,
+   "segments": [
+    {
+     "start": 2747.28,
+     "end": 2754.24,
+     "text": "कि डॉक्टर के पास हांत पकड़वाने गए अच्छा व्याद दोगा ना सिप्रसादी अच्छा व्याद होगा वह बता देगा",
+     "avg_logprob": -0.125,
+     "no_speech_prob": 0.533,
+     "compression_ratio": 2.22
+    },
+    {
+     "start": 2754.24,
+     "end": 2757.18,
+     "text": "बच्चमन में क्या-क्या गड़बड़ की थी अच्छे व्याद से हांत मत",
+     "avg_logprob": -0.125,
+     "no_speech_prob": 0.533,
+     "compression_ratio": 2.22
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2757.0,
+   "end": 2764.58,
+   "segments": [
+    {
+     "start": 2757.0,
+     "end": 2758.96,
+     "text": "पकड़वाना, नहीं तो वो यह भी बता देगा कि",
+     "avg_logprob": -0.083,
+     "no_speech_prob": 0.465,
+     "compression_ratio": 1.69
+    },
+    {
+     "start": 2758.96,
+     "end": 2760.86,
+     "text": "तुमने कौन से दिन कौन सी वस्तु खाई थी",
+     "avg_logprob": -0.083,
+     "no_speech_prob": 0.465,
+     "compression_ratio": 1.69
+    },
+    {
+     "start": 2760.86,
+     "end": 2764.0,
+     "text": "आप तो सोच रहे थे मैं",
+     "avg_logprob": -0.083,
+     "no_speech_prob": 0.465,
+     "compression_ratio": 1.69
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2764.58,
+   "end": 2774.32,
+   "segments": [
+    {
+     "start": 2764.58,
+     "end": 2773.94,
+     "text": "खा के निकाल के आ गया, पिटा ये जो भोजन है, यही तो तुमारी बुद्धी बनाता है, यही तो भोजन रक्त बनता है, यही तो भोजन तुमारे",
+     "avg_logprob": -0.057,
+     "no_speech_prob": 0.368,
+     "compression_ratio": 2.17
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2774.32,
+   "end": 2784.62,
+   "segments": [
+    {
+     "start": 2774.32,
+     "end": 2784.48,
+     "text": "चहरे की रंगत बनता है, यही तो भाहरा भोजन तुम्हारे हड्डी बनता है, यही मास बनता है, यही पीप बनता है, यही रक्त बनता है, और इतना ही नहीं, वीर भी इसी से बनता है.",
+     "avg_logprob": -0.057,
+     "no_speech_prob": 0.255,
+     "compression_ratio": 2.46
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2784.62,
+   "end": 2796.02,
+   "segments": [
+    {
+     "start": 2784.62,
+     "end": 2786.6,
+     "text": "आज खाया",
+     "avg_logprob": -0.084,
+     "no_speech_prob": 0.021,
+     "compression_ratio": 1.75
+    },
+    {
+     "start": 2786.6,
+     "end": 2789.16,
+     "text": "अंतिम धातु बनेगी वीर",
+     "avg_logprob": -0.084,
+     "no_speech_prob": 0.021,
+     "compression_ratio": 1.75
+    },
+    {
+     "start": 2789.16,
+     "end": 2790.06,
+     "text": "साथ दिन बाद",
+     "avg_logprob": -0.084,
+     "no_speech_prob": 0.021,
+     "compression_ratio": 1.75
+    },
+    {
+     "start": 2790.06,
+     "end": 2792.38,
+     "text": "आज का भोजन वीर में बदलेगा कब",
+     "avg_logprob": -0.084,
+     "no_speech_prob": 0.021,
+     "compression_ratio": 1.75
+    },
+    {
+     "start": 2792.38,
+     "end": 2795.0,
+     "text": "किसी वैद से पूछना यहां बैठा हो तो",
+     "avg_logprob": -0.084,
+     "no_speech_prob": 0.021,
+     "compression_ratio": 1.75
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2796.02,
+   "end": 2806.64,
+   "segments": [
+    {
+     "start": 2796.02,
+     "end": 2804.82,
+     "text": "इसलिए कहते हैं भीया जो भोजन खाया ना एक बार खाया है वह भोजन अब तुम्हारे जीवन परियंत साथ में रहेगा",
+     "avg_logprob": -0.067,
+     "no_speech_prob": 0.021,
+     "compression_ratio": 1.77
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2806.64,
+   "end": 2814.64,
+   "segments": [
+    {
+     "start": 2806.64,
+     "end": 2813.78,
+     "text": "आपने एक ग्रास गड़वड़ खाया है, अशुद्ध खाया है, वह अशुद्धता के संसकार,",
+     "avg_logprob": -0.08,
+     "no_speech_prob": 0.159,
+     "compression_ratio": 1.63
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2814.64,
+   "end": 2822.66,
+   "segments": [
+    {
+     "start": 2814.64,
+     "end": 2822.32,
+     "text": "आपके रक्त में, मास में, पीब में, हड्डी में, वीर में, वो सब रहेंगे, क्यों?",
+     "avg_logprob": -0.125,
+     "no_speech_prob": 0.007,
+     "compression_ratio": 1.74
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2822.66,
+   "end": 2832.34,
+   "segments": [
+    {
+     "start": 2822.66,
+     "end": 2832.16,
+     "text": "ये किस से बने, सातो धातुया किस से बन रही थी, पानी भी पिया न, तो पानी से ये क्या होता है, इसलिए कितना ध्यान रखना होता है,",
+     "avg_logprob": -0.085,
+     "no_speech_prob": 0.111,
+     "compression_ratio": 2.19
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2832.34,
+   "end": 2842.22,
+   "segments": [
+    {
+     "start": 2832.34,
+     "end": 2835.56,
+     "text": "कि हम भोजन भी करते हैं तो कितना शुद्ध करना पड़ता है",
+     "avg_logprob": -0.039,
+     "no_speech_prob": 0.273,
+     "compression_ratio": 1.98
+    },
+    {
+     "start": 2835.56,
+     "end": 2842.1,
+     "text": "जितने अशुद्ध भोजन कर रहे हो उसका फल आज किसी दिन दिखाई दे इतने ही नहीं",
+     "avg_logprob": -0.039,
+     "no_speech_prob": 0.273,
+     "compression_ratio": 1.98
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2842.22,
+   "end": 2851.12,
+   "segments": [
+    {
+     "start": 2842.22,
+     "end": 2849.86,
+     "text": "लेकिन क्या पूरे जीवन परियंत के लिए तुम्हारे शरीर में प्रभाइत नहीं हो गया, इसलिए कहते हैं, जैसा खाओ अन्न.",
+     "avg_logprob": -0.088,
+     "no_speech_prob": 0.04,
+     "compression_ratio": 1.73
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2851.12,
+   "end": 2861.46,
+   "segments": [
+    {
+     "start": 2851.12,
+     "end": 2860.24,
+     "text": "वैसा होबे मन और जैसा पियो पानी पीना कहीं वैसे शाहेगड का पानी खारा",
+     "avg_logprob": -0.115,
+     "no_speech_prob": 0.05,
+     "compression_ratio": 1.62
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2861.46,
+   "end": 2871.38,
+   "segments": [
+    {
+     "start": 2861.46,
+     "end": 2870.5,
+     "text": "जादा है खारा बोली बोली में अंतर क्यों आ जाता है यही से 10 क्लोमीटर आगे चले जाना",
+     "avg_logprob": -0.109,
+     "no_speech_prob": 0.048,
+     "compression_ratio": 1.63
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2871.38,
+   "end": 2881.52,
+   "segments": [
+    {
+     "start": 2871.38,
+     "end": 2879.8,
+     "text": "कंठ बदल जाएंगे, क्यों कंठ बदल गए, पानी जैसा है छेत्र का, उससे कंठ में भी परिवर्तन आ गया है.",
+     "avg_logprob": -0.074,
+     "no_speech_prob": 0.004,
+     "compression_ratio": 1.67
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2881.52,
+   "end": 2890.66,
+   "segments": [
+    {
+     "start": 2881.52,
+     "end": 2889.9,
+     "text": "जैसा भोजन तुम करते हो भरत छित में, भारत देश में, मद्ध प्रदेश में, बुंदेल कंड में उसका भोजन का स्वाद",
+     "avg_logprob": -0.058,
+     "no_speech_prob": 0.177,
+     "compression_ratio": 1.96
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2890.66,
+   "end": 2901.04,
+   "segments": [
+    {
+     "start": 2890.66,
+     "end": 2900.66,
+     "text": "और उसके भोजन से बनने वाला जो परिणमन है, वह तुम्हारे धार्मिक भावनाओं को रखे हुए सुरक्षित, और यदि यही सारा कुछ पासचाते हो गया,",
+     "avg_logprob": -0.041,
+     "no_speech_prob": 0.147,
+     "compression_ratio": 1.81
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2901.04,
+   "end": 2909.4,
+   "segments": [
+    {
+     "start": 2901.04,
+     "end": 2905.42,
+     "text": "तो यही भोजन तुम्हारे मन को खिनने करने का कारण बन जाता है।",
+     "avg_logprob": -0.073,
+     "no_speech_prob": 0.014,
+     "compression_ratio": 2.09
+    },
+    {
+     "start": 2905.42,
+     "end": 2909.1,
+     "text": "यह बच्चों के मन क्यों नहीं समल रहे, सुद्ध नहीं अशुद्ध भोजन चल रहे।",
+     "avg_logprob": -0.073,
+     "no_speech_prob": 0.014,
+     "compression_ratio": 2.09
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2909.4,
+   "end": 2919.92,
+   "segments": [
+    {
+     "start": 2909.4,
+     "end": 2918.34,
+     "text": "बात समझ में आ रही है भोजन किया जिस दिन भोजन किया अरहर की दाल काई ना मिटा अरहर की दाल गरिष्ट होती गरिष्ट",
+     "avg_logprob": -0.045,
+     "no_speech_prob": 0.055,
+     "compression_ratio": 2.04
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2919.92,
+   "end": 2928.1,
+   "segments": [
+    {
+     "start": 2919.92,
+     "end": 2926.68,
+     "text": "पर की दाल वीर वर्दक कही गई है वीर वर्दक कही गई है आज खाई थी बनेगा वीर",
+     "avg_logprob": -0.127,
+     "no_speech_prob": 0.034,
+     "compression_ratio": 1.92
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2928.1,
+   "end": 2937.32,
+   "segments": [
+    {
+     "start": 2928.1,
+     "end": 2931.92,
+     "text": "लेकिन कितने दिन बाद वो कब तक रहेगा तुम्हारे साथ",
+     "avg_logprob": -0.075,
+     "no_speech_prob": 0.117,
+     "compression_ratio": 1.66
+    },
+    {
+     "start": 2931.92,
+     "end": 2936.98,
+     "text": "ऐसे ही जो मैं क्रियाएं अभी कर वैठा हूँ",
+     "avg_logprob": -0.075,
+     "no_speech_prob": 0.117,
+     "compression_ratio": 1.66
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2937.32,
+   "end": 2944.94,
+   "segments": [
+    {
+     "start": 2937.32,
+     "end": 2944.12,
+     "text": "चाहे मैं आवेश में आके करता हूँ, चाहे मैं सामन्जस ना बिठा पाऊं इसलिए करता हूँ, या",
+     "avg_logprob": -0.075,
+     "no_speech_prob": 0.078,
+     "compression_ratio": 1.77
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2944.94,
+   "end": 2953.64,
+   "segments": [
+    {
+     "start": 2944.94,
+     "end": 2953.42,
+     "text": "तातकालिक प्रतिक्रिया करता हूँ थोड़ी सी प्रतिक्रिया मेरे भवों भवों के लिए वहे मेरे साथ बन जाती है",
+     "avg_logprob": -0.045,
+     "no_speech_prob": 0.177,
+     "compression_ratio": 1.95
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2953.64,
+   "end": 2962.76,
+   "segments": [
+    {
+     "start": 2953.64,
+     "end": 2956.82,
+     "text": "जैसे कि एक छोटे से पानी की बूंद भी",
+     "avg_logprob": -0.077,
+     "no_speech_prob": 0.008,
+     "compression_ratio": 1.7
+    },
+    {
+     "start": 2956.82,
+     "end": 2959.8,
+     "text": "मेरे जीवन में आज तक सरीर से प्रतक नहीं हुई",
+     "avg_logprob": -0.077,
+     "no_speech_prob": 0.008,
+     "compression_ratio": 1.7
+    },
+    {
+     "start": 2959.8,
+     "end": 2961.7,
+     "text": "आपको पता है",
+     "avg_logprob": -0.077,
+     "no_speech_prob": 0.008,
+     "compression_ratio": 1.7
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2962.76,
+   "end": 2973.56,
+   "segments": [
+    {
+     "start": 2962.76,
+     "end": 2967.76,
+     "text": "आप जो भोजन किये हैं, आज तक आपके सरीज से प्रतक नहीं हुआ वह भोजन।",
+     "avg_logprob": -0.08,
+     "no_speech_prob": 0.026,
+     "compression_ratio": 1.8
+    },
+    {
+     "start": 2968.76,
+     "end": 2972.76,
+     "text": "भोजन कर रहे थे, इसलिए तो बढ़ रहे थे।",
+     "avg_logprob": -0.08,
+     "no_speech_prob": 0.026,
+     "compression_ratio": 1.8
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2973.56,
+   "end": 2981.28,
+   "segments": [
+    {
+     "start": 2973.56,
+     "end": 2979.8,
+     "text": "बोजन कर रहे थे, इसलिए तो बढ़ रहे थे, बोजन करना छोड़ देते, बढ़ पाते क्या?",
+     "avg_logprob": -0.068,
+     "no_speech_prob": 0.517,
+     "compression_ratio": 1.68
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2981.28,
+   "end": 2992.74,
+   "segments": [
+    {
+     "start": 2981.28,
+     "end": 2992.4,
+     "text": "किस से बढ़ रहे थे, यो भोजन पानी चल रहा था, उसी से हट्टी, प्रा, मास, रक्त, आदी सब बन रहा था, और आप जो भी कर रहे थे, ये एक दिन का भोजन यदि गरवर लिया है,",
+     "avg_logprob": -0.062,
+     "no_speech_prob": 0.126,
+     "compression_ratio": 2.02
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 2992.74,
+   "end": 3002.48,
+   "segments": [
+    {
+     "start": 2992.74,
+     "end": 3002.22,
+     "text": "अब वह उसका विकार यदि तुम्हें भविष्य में दिखाई दे, तो तुम फिर व्याकल होते हो कि मैंने तो कुछ नहीं किया था.",
+     "avg_logprob": -0.071,
+     "no_speech_prob": 0.148,
+     "compression_ratio": 1.8
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3002.48,
+   "end": 3013.96,
+   "segments": [
+    {
+     "start": 3002.48,
+     "end": 3013.56,
+     "text": "एक दिन तो किया था ना, इसलिए जिन साशन में बहुत अच्छा किया कि रक्त दान जैसे दानों को करवाया ही नहीं गया.",
+     "avg_logprob": -0.069,
+     "no_speech_prob": 0.023,
+     "compression_ratio": 1.79
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3013.96,
+   "end": 3022.54,
+   "segments": [
+    {
+     "start": 3013.96,
+     "end": 3018.08,
+     "text": "किस व्यक्ति ने क्या क्या खाया है",
+     "avg_logprob": -0.109,
+     "no_speech_prob": 0.037,
+     "compression_ratio": 1.69
+    },
+    {
+     "start": 3018.08,
+     "end": 3021.28,
+     "text": "अभक्ष खाके आया है",
+     "avg_logprob": -0.109,
+     "no_speech_prob": 0.037,
+     "compression_ratio": 1.69
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3022.54,
+   "end": 3030.14,
+   "segments": [
+    {
+     "start": 3022.54,
+     "end": 3028.68,
+     "text": "मास आदि के पिंड़ों को खाया है, वैसा वो उसके रक्त में दोड़ रहा है, कहते ना खून के संस्कार,",
+     "avg_logprob": -0.124,
+     "no_speech_prob": 0.093,
+     "compression_ratio": 1.72
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3030.14,
+   "end": 3039.52,
+   "segments": [
+    {
+     "start": 3030.14,
+     "end": 3039.32,
+     "text": "रक्त के संस्कार और अब एक का खून दूसरे में चला गया अब तुम जीवन भर उन संस्कारों से ग्रसित रहोगे",
+     "avg_logprob": -0.078,
+     "no_speech_prob": 0.167,
+     "compression_ratio": 1.78
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3039.52,
+   "end": 3051.0,
+   "segments": [
+    {
+     "start": 3039.52,
+     "end": 3048.82,
+     "text": "जो संसकार का खून तुम्हारे रक्त में दौड़ने लग गया है, इसलिए ये सारी चीजें हम समझ नहीं पाते,",
+     "avg_logprob": -0.102,
+     "no_speech_prob": 0.087,
+     "compression_ratio": 1.61
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3051.0,
+   "end": 3058.94,
+   "segments": [],
+   "silent": true
+  },
+  {
+   "range": 1,
+   "start": 3058.94,
+   "end": 3068.84,
+   "segments": [],
+   "silent": true
+  },
+  {
+   "range": 1,
+   "start": 3068.84,
+   "end": 3076.52,
+   "segments": [],
+   "silent": true
+  },
+  {
+   "range": 1,
+   "start": 3076.52,
+   "end": 3086.04,
+   "segments": [
+    {
+     "start": 3076.52,
+     "end": 3086.12,
+     "text": "कि मैंने एक दिन का रक्त का लिया पर पूरे जीवन रहेगा इसलिए जब मैंने हम मना करते हैं याद",
+     "avg_logprob": -0.481,
+     "no_speech_prob": 0.866,
+     "compression_ratio": 2.07
+    },
+    {
+     "start": 3089.12,
+     "end": 3090.62,
+     "text": "कर दो",
+     "avg_logprob": -0.481,
+     "no_speech_prob": 0.866,
+     "compression_ratio": 2.07
+    },
+    {
+     "start": 3092.62,
+     "end": 3093.62,
+     "text": "कर दो",
+     "avg_logprob": -0.481,
+     "no_speech_prob": 0.866,
+     "compression_ratio": 2.07
+    },
+    {
+     "start": 3096.62,
+     "end": 3097.62,
+     "text": "कर दो",
+     "avg_logprob": -0.481,
+     "no_speech_prob": 0.866,
+     "compression_ratio": 2.07
+    },
+    {
+     "start": 3102.62,
+     "end": 3103.62,
+     "text": "कर दो",
+     "avg_logprob": -0.481,
+     "no_speech_prob": 0.866,
+     "compression_ratio": 2.07
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3086.04,
+   "end": 3095.02,
+   "segments": [
+    {
+     "start": 3086.04,
+     "end": 3095.04,
+     "text": "यह चीज कर लेते हैं, हम अपने बाबों को जानमूचकर भी कभी सही नहीं करते हैं। हम नियंत्रण चाहते हैं लेकिन नियंत्र नहीं हो पाते हैं।",
+     "avg_logprob": -0.147,
+     "no_speech_prob": 0.136,
+     "compression_ratio": 2.15
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3095.02,
+   "end": 3105.16,
+   "segments": [
+    {
+     "start": 3095.02,
+     "end": 3104.98,
+     "text": "भोजन अवश्य करती है जिसलिए हमारे दिवन में, भोजन हमारे मन के नियंत्रण तो हो जाता है, इसलिए बहुत आवश्यक होता है, जैसे भोजन को नियंत्रण करके,",
+     "avg_logprob": -0.156,
+     "no_speech_prob": 0.261,
+     "compression_ratio": 2.13
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3105.16,
+   "end": 3114.5,
+   "segments": [
+    {
+     "start": 3105.16,
+     "end": 3114.66,
+     "text": "आप अपने स्वास्थ को नियंतित रख सकते हैं, अपने वाविश्य को स्वस्थ रख सकते हैं, ऐसे यानि वर्तमान की भर मन पचन काई की करते हैं।",
+     "avg_logprob": -0.17,
+     "no_speech_prob": 0.515,
+     "compression_ratio": 2.12
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3114.5,
+   "end": 3124.86,
+   "segments": [
+    {
+     "start": 3114.5,
+     "end": 3121.86,
+     "text": "क्रिया को यदि आप स्वस्थ रखते हैं तो भाविष्य आपका स्वस्थ है यही निर्धारत करेगा कि तुम्हें भाविष्य करेगा",
+     "avg_logprob": -0.106,
+     "no_speech_prob": 0.123,
+     "compression_ratio": 1.99
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3124.86,
+   "end": 3135.14,
+   "segments": [
+    {
+     "start": 3124.86,
+     "end": 3135.1,
+     "text": "यह पविश फल जानना रहता है ना सबको, किसी से पूछने में जाओ, तुम तो पुराना जितना खाता है, वो तो भूँने ही पड़ेगा।",
+     "avg_logprob": -0.112,
+     "no_speech_prob": 0.236,
+     "compression_ratio": 1.84
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3135.14,
+   "end": 3144.0,
+   "segments": [
+    {
+     "start": 3135.14,
+     "end": 3143.5,
+     "text": "लेकिन अच्छा करने लग जाओ अच्छा लाभ लेना हो तो वर्तमान में अच्छा कार्य करने लग जाओ",
+     "avg_logprob": -0.097,
+     "no_speech_prob": 0.127,
+     "compression_ratio": 1.96
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3144.0,
+   "end": 3152.44,
+   "segments": [
+    {
+     "start": 3144.0,
+     "end": 3151.7,
+     "text": "पुराना अगर बहुत खराब है, पुराना यदि बहुत खराब है, तो मैं थोड़े दिन बाद",
+     "avg_logprob": -0.054,
+     "no_speech_prob": 0.336,
+     "compression_ratio": 1.84
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3152.44,
+   "end": 3160.3,
+   "segments": [
+    {
+     "start": 3152.44,
+     "end": 3160.06,
+     "text": "वह भी अच्छे के तले दब जाएगा और वह अच्छा दिखाई देने लगेगा",
+     "avg_logprob": -0.069,
+     "no_speech_prob": 0.769,
+     "compression_ratio": 1.47
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3160.3,
+   "end": 3170.7,
+   "segments": [
+    {
+     "start": 3160.3,
+     "end": 3170.54,
+     "text": "पुराना अपने आप नहीं ठो जाएगा, लेकिन इतना धैर है आपके पास कहाँ है, पुराना तो पाप ही पाप किया, पता नहीं किन-किन परियायों में किस-किस से बहर धारण किये,",
+     "avg_logprob": -0.062,
+     "no_speech_prob": 0.073,
+     "compression_ratio": 2.11
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3170.7,
+   "end": 3180.62,
+   "segments": [
+    {
+     "start": 3170.7,
+     "end": 3179.4,
+     "text": "किस-किस को क्रोध किया मायाचारी की पांच पाप कि आप लोग तो नहीं करते होंगे आप लोग पांच पाप तो नहीं करते ना कोई",
+     "avg_logprob": -0.125,
+     "no_speech_prob": 0.175,
+     "compression_ratio": 2.2
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3180.62,
+   "end": 3188.64,
+   "segments": [
+    {
+     "start": 3180.62,
+     "end": 3188.44,
+     "text": "इस संसार में कौन पांच पाप नहीं करता हिंसा जूट चोरी कुशील परिग्रह मनिश्य को मनिश्य मार देना इसका नाम हिंसा नहीं है",
+     "avg_logprob": -0.078,
+     "no_speech_prob": 0.119,
+     "compression_ratio": 1.98
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3188.64,
+   "end": 3196.58,
+   "segments": [
+    {
+     "start": 3188.64,
+     "end": 3196.26,
+     "text": "मैं तीन प्रकार की हिंसा अगर जिन धर्म से बोलूं तो काई की हिंसा मात तुम सोच रहे हो कि एक इंसान को मार देने से",
+     "avg_logprob": -0.058,
+     "no_speech_prob": 0.246,
+     "compression_ratio": 1.9
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3196.58,
+   "end": 3207.7,
+   "segments": [
+    {
+     "start": 3196.58,
+     "end": 3207.46,
+     "text": "हिंसा होती है, नी नी तुमने तो मुग पसू को भी मारा है तो वह भी हिंसा है, तो कहते हम पसू को भी नहीं मारते, तो गाय की रक्षा, गौ रक्षा के लिए गौ सालाईं खोली है, लेकिन क्या तुमने",
+     "avg_logprob": -0.118,
+     "no_speech_prob": 0.712,
+     "compression_ratio": 2.38
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3207.7,
+   "end": 3217.8,
+   "segments": [
+    {
+     "start": 3207.7,
+     "end": 3216.08,
+     "text": "उन मुर्गी मचली जैसे जीवों की रक्षा की है इतने ही नहीं तुमने तो लगाया मास्किटो",
+     "avg_logprob": -0.097,
+     "no_speech_prob": 0.08,
+     "compression_ratio": 1.63
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3217.8,
+   "end": 3228.38,
+   "segments": [
+    {
+     "start": 3217.8,
+     "end": 3226.94,
+     "text": "चीटियां उस पे पैर रखते चले जा रहे हो, इसकी क्रियाओं का प्रतीफल कौन भुकतेगा, कोई दूसरा?",
+     "avg_logprob": -0.087,
+     "no_speech_prob": 0.084,
+     "compression_ratio": 1.63
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3228.38,
+   "end": 3238.26,
+   "segments": [
+    {
+     "start": 3228.38,
+     "end": 3237.56,
+     "text": "उनका ऐसा ही, वो हमारे लिए खाने के लिए ही बने थे, ऐसे लोग कहते हैं, कि ये जीप तो हमारे लिए खाने के लिए, बिल्कुल खाने के लिए बने है, चक्र है चक्र बिटा, अभी वह खाएगा.",
+     "avg_logprob": -0.079,
+     "no_speech_prob": 0.098,
+     "compression_ratio": 2.36
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3238.26,
+   "end": 3249.5,
+   "segments": [
+    {
+     "start": 3238.26,
+     "end": 3241.26,
+     "text": "फिर तुम खाए जाओगे।",
+     "avg_logprob": -0.131,
+     "no_speech_prob": 0.052,
+     "compression_ratio": 2.04
+    },
+    {
+     "start": 3241.26,
+     "end": 3245.2,
+     "text": "फिर मत रोना कि हम दुर्बल क्यों मने।",
+     "avg_logprob": -0.131,
+     "no_speech_prob": 0.052,
+     "compression_ratio": 2.04
+    },
+    {
+     "start": 3245.2,
+     "end": 3249.48,
+     "text": "सबल दुर्बल को खाता है, वही वही दुर्बल सबल हो जाता है।",
+     "avg_logprob": -0.131,
+     "no_speech_prob": 0.052,
+     "compression_ratio": 2.04
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3249.5,
+   "end": 3260.6,
+   "segments": [
+    {
+     "start": 3249.5,
+     "end": 3254.5,
+     "text": "तो यह सबल था वह दुर्वल होकर फिर सबल के दौरा खाया जाता है",
+     "avg_logprob": -0.067,
+     "no_speech_prob": 0.029,
+     "compression_ratio": 1.94
+    },
+    {
+     "start": 3254.5,
+     "end": 3260.24,
+     "text": "यही चक्र हमेशा से चल रहा है और इस चक्र में यदि कोई कारण है",
+     "avg_logprob": -0.067,
+     "no_speech_prob": 0.029,
+     "compression_ratio": 1.94
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3260.6,
+   "end": 3271.08,
+   "segments": [
+    {
+     "start": 3260.6,
+     "end": 3263.78,
+     "text": "तो उसमें मेरे मन बचन का एक क्रियाएं है",
+     "avg_logprob": -0.081,
+     "no_speech_prob": 0.065,
+     "compression_ratio": 1.99
+    },
+    {
+     "start": 3263.78,
+     "end": 3266.16,
+     "text": "भोजन से समझ में आ रही है बात",
+     "avg_logprob": -0.081,
+     "no_speech_prob": 0.065,
+     "compression_ratio": 1.99
+    },
+    {
+     "start": 3266.16,
+     "end": 3269.28,
+     "text": "आपको लग रहा था कि मैं आज भोजन कर रहा हूँ",
+     "avg_logprob": -0.081,
+     "no_speech_prob": 0.065,
+     "compression_ratio": 1.99
+    },
+    {
+     "start": 3269.28,
+     "end": 3270.86,
+     "text": "लेकिन उस दिन आपने",
+     "avg_logprob": -0.081,
+     "no_speech_prob": 0.065,
+     "compression_ratio": 1.99
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3271.08,
+   "end": 3278.58,
+   "segments": [
+    {
+     "start": 3271.08,
+     "end": 3276.32,
+     "text": "अगर वै दाल खाई है, मूंग की दाल खाओगे विटा, तो स्वस्त रहोगे।",
+     "avg_logprob": -0.106,
+     "no_speech_prob": 0.017,
+     "compression_ratio": 1.49
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3278.58,
+   "end": 3290.04,
+   "segments": [
+    {
+     "start": 3278.58,
+     "end": 3289.14,
+     "text": "रोज बड़े, रोज ठडूले, रोज उररदा की दाल, इतनी पक्की होती है कि दिवालें तूटती नहीं है.",
+     "avg_logprob": -0.126,
+     "no_speech_prob": 0.025,
+     "compression_ratio": 1.7
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3290.04,
+   "end": 3299.94,
+   "segments": [
+    {
+     "start": 3290.04,
+     "end": 3299.52,
+     "text": "कि उर्दों के दाल नाली जाती थी पता है गुड़ उरद दाल आदि से दीवालें बनती थी चूना यह इतनी मजबूत होती थी",
+     "avg_logprob": -0.155,
+     "no_speech_prob": 0.153,
+     "compression_ratio": 1.85
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3299.94,
+   "end": 3311.42,
+   "segments": [
+    {
+     "start": 3299.94,
+     "end": 3311.12,
+     "text": "की तोड़ी नहीं तोड़े जाती थी, बिटा जब भोजन में इतना गरिष्ट लोगे, इतना गरिष्ट लोगे, और गरिष्टी गरिष्ट लेते जाओगे, तो तुम्हारे अंदर जो रोगों की दिवाल है, वह बड़ी हो जाती है.",
+     "avg_logprob": -0.039,
+     "no_speech_prob": 0.163,
+     "compression_ratio": 2.35
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3311.42,
+   "end": 3320.18,
+   "segments": [
+    {
+     "start": 3311.42,
+     "end": 3319.72,
+     "text": "फिर तूटते भी नहीं तूटती है, ऐसे ही मैं कर्मों को किये जा रहा हूँ, किये जा रहा हूँ, पांचों पापों को अंधा दुन्द किये जा रहा हूँ.",
+     "avg_logprob": -0.074,
+     "no_speech_prob": 0.076,
+     "compression_ratio": 2.26
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3320.18,
+   "end": 3330.86,
+   "segments": [
+    {
+     "start": 3320.18,
+     "end": 3321.68,
+     "text": "हिंसा भी लोगों को",
+     "avg_logprob": -0.083,
+     "no_speech_prob": 0.1,
+     "compression_ratio": 2.05
+    },
+    {
+     "start": 3321.68,
+     "end": 3323.98,
+     "text": "मास के पिंड भी खाय जा रहे हैं",
+     "avg_logprob": -0.083,
+     "no_speech_prob": 0.1,
+     "compression_ratio": 2.05
+    },
+    {
+     "start": 3323.98,
+     "end": 3325.46,
+     "text": "इसका जब पल भोगते हैं",
+     "avg_logprob": -0.083,
+     "no_speech_prob": 0.1,
+     "compression_ratio": 2.05
+    },
+    {
+     "start": 3325.46,
+     "end": 3326.78,
+     "text": "तो कहते हैं हम नहीं भोगेंगे",
+     "avg_logprob": -0.083,
+     "no_speech_prob": 0.1,
+     "compression_ratio": 2.05
+    },
+    {
+     "start": 3326.78,
+     "end": 3328.16,
+     "text": "अरे बीज किसने भोया",
+     "avg_logprob": -0.083,
+     "no_speech_prob": 0.1,
+     "compression_ratio": 2.05
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3330.86,
+   "end": 3338.92,
+   "segments": [
+    {
+     "start": 3330.86,
+     "end": 3338.02,
+     "text": "बीच किसने बोया, नरक में मत जाना आप लोग, नरक किस-किस को जाना है, होता ही नहीं है महराज, मत मानो.",
+     "avg_logprob": -0.068,
+     "no_speech_prob": 0.019,
+     "compression_ratio": 1.81
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3338.92,
+   "end": 3348.56,
+   "segments": [
+    {
+     "start": 3338.92,
+     "end": 3347.96,
+     "text": "नहीं जानो तो यहां नरक जैसे जीवन जीने वालों को तो देख लिया करो ये इसको तो देखते हो पशु को देख लेना एक आदिन सौन को खजिया कुट्टे को",
+     "avg_logprob": -0.08,
+     "no_speech_prob": 0.376,
+     "compression_ratio": 2.05
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3348.56,
+   "end": 3358.48,
+   "segments": [
+    {
+     "start": 3348.56,
+     "end": 3358.46,
+     "text": "खजिया कुट्टे को देखना किसी दिन। परिशान रहता है खुजलाते खुजलाते। दो कदम चलता नहीं है कि मक्खियां भिन मिनाती हैं।",
+     "avg_logprob": -0.104,
+     "no_speech_prob": 0.113,
+     "compression_ratio": 1.92
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3358.48,
+   "end": 3367.04,
+   "segments": [
+    {
+     "start": 3358.48,
+     "end": 3366.96,
+     "text": "इल्लियां पड़ रही हैं अभी मैं एक गाई को देख आया उस गाई के पैर में हो गया होगा एकसिडेंट पैर तूटा हुआ है पैर कठा हुआ है",
+     "avg_logprob": -0.067,
+     "no_speech_prob": 0.142,
+     "compression_ratio": 2.01
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3367.04,
+   "end": 3377.9,
+   "segments": [
+    {
+     "start": 3367.04,
+     "end": 3369.82,
+     "text": "उस पे मक्खियां भेनक रही हैं और तीन पैर से चली जा रही है",
+     "avg_logprob": -0.168,
+     "no_speech_prob": 0.114,
+     "compression_ratio": 2.33
+    },
+    {
+     "start": 3369.82,
+     "end": 3373.72,
+     "text": "बैह भी अपने कर्मों का फल ही भोग रही है",
+     "avg_logprob": -0.168,
+     "no_speech_prob": 0.114,
+     "compression_ratio": 2.33
+    },
+    {
+     "start": 3373.72,
+     "end": 3376.92,
+     "text": "और तुम भी ऐसे अनर्थ किये जा रहे हो",
+     "avg_logprob": -0.168,
+     "no_speech_prob": 0.114,
+     "compression_ratio": 2.33
+    },
+    {
+     "start": 3376.92,
+     "end": 3378.06,
+     "text": "कितनों की प्राप्तियां भेनक रही है",
+     "avg_logprob": -0.168,
+     "no_speech_prob": 0.114,
+     "compression_ratio": 2.33
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3377.9,
+   "end": 3389.38,
+   "segments": [
+    {
+     "start": 3377.9,
+     "end": 3389.12,
+     "text": "पैर तुम खा गए हो, कितनों को चबा गए हो, जब उसका फल मिलता है, तब उस त्रियंच जैसे, उस स्वान जैसे, खुजली कुट्टी के जैसे यदि घूमता है जीव.",
+     "avg_logprob": -0.051,
+     "no_speech_prob": 0.244,
+     "compression_ratio": 1.94
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3389.38,
+   "end": 3398.08,
+   "segments": [
+    {
+     "start": 3389.38,
+     "end": 3397.3,
+     "text": "तब उसे याद आता है कि मैंने कुछ किया था लेकिन फिर याद करने लाइक कुछ नहीं रहता फिर तो चीवन ऐसा ही निकल जाता है",
+     "avg_logprob": -0.032,
+     "no_speech_prob": 0.047,
+     "compression_ratio": 1.92
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3398.08,
+   "end": 3409.28,
+   "segments": [
+    {
+     "start": 3398.08,
+     "end": 3409.42,
+     "text": "बात समझ में आ रही है, मैंने कर्म किये, कर्म का फल मुझे मिलता है, फिर मैं भोगता हूँ, फिर कर्म करता हूँ, उसका फिर फल भोगता हूँ, और उसमें फिर मेरी आशक्या भोगता हूँ.",
+     "avg_logprob": -0.086,
+     "no_speech_prob": 0.351,
+     "compression_ratio": 2.36
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3409.28,
+   "end": 3418.56,
+   "segments": [
+    {
+     "start": 3409.28,
+     "end": 3415.92,
+     "text": "मेरा मोह, मेरी अज्ञान दसा, फिर से वही कर्म कराती है, जिससे मेरा संसार चक्र चलता है.",
+     "avg_logprob": -0.083,
+     "no_speech_prob": 0.229,
+     "compression_ratio": 1.66
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3418.56,
+   "end": 3428.18,
+   "segments": [
+    {
+     "start": 3418.56,
+     "end": 3419.44,
+     "text": "क्या क्या बोला मैंने",
+     "avg_logprob": -0.091,
+     "no_speech_prob": 0.033,
+     "compression_ratio": 2.05
+    },
+    {
+     "start": 3419.44,
+     "end": 3421.98,
+     "text": "मैं जानता ही नहीं हूँ",
+     "avg_logprob": -0.091,
+     "no_speech_prob": 0.033,
+     "compression_ratio": 2.05
+    },
+    {
+     "start": 3421.98,
+     "end": 3423.94,
+     "text": "क्रिया कैसे होती है अज्ञान दशा",
+     "avg_logprob": -0.091,
+     "no_speech_prob": 0.033,
+     "compression_ratio": 2.05
+    },
+    {
+     "start": 3423.94,
+     "end": 3426.46,
+     "text": "मैं दूसरी चीज जानते हुए",
+     "avg_logprob": -0.091,
+     "no_speech_prob": 0.033,
+     "compression_ratio": 2.05
+    },
+    {
+     "start": 3426.46,
+     "end": 3427.32,
+     "text": "भी वही करता हूँ",
+     "avg_logprob": -0.091,
+     "no_speech_prob": 0.033,
+     "compression_ratio": 2.05
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3428.18,
+   "end": 3438.1,
+   "segments": [
+    {
+     "start": 3428.18,
+     "end": 3437.72,
+     "text": "यह मेरी आशक्ति है, मैं बार बार वही करता हूँ, और आशक्ति नहीं है, तो तीसरी वह चीज है, मोहों की दशा है, कि मैं फिर से वही चक्र में फ़स जाता हूँ,",
+     "avg_logprob": -0.068,
+     "no_speech_prob": 0.102,
+     "compression_ratio": 2.16
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3438.1,
+   "end": 3446.82,
+   "segments": [
+    {
+     "start": 3438.1,
+     "end": 3446.48,
+     "text": "फसा रहता हूं, कब से फसा रहा हूं, अधिकाल से, अब समझेंगे, आगे इसमें, कि क्या,",
+     "avg_logprob": -0.125,
+     "no_speech_prob": 0.364,
+     "compression_ratio": 1.76
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3446.82,
+   "end": 3455.6,
+   "segments": [
+    {
+     "start": 3446.82,
+     "end": 3455.52,
+     "text": "तो ऐसे तो बड़ी असमंजस सिस्थिति दिखने लग गई महराज मेरा जीवन तो बड़ा दुख में है क्योंकि मैंने पाप के अलावा तो कुछ किया ही नहीं है",
+     "avg_logprob": -0.071,
+     "no_speech_prob": 0.031,
+     "compression_ratio": 1.91
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3455.6,
+   "end": 3465.12,
+   "segments": [
+    {
+     "start": 3455.6,
+     "end": 3464.48,
+     "text": "आज तक तो सोचे नहीं क्या इसका फल मुझे भोगना, बिल्कुल भोगना तो पड़ेगा, लेकिन फिर भी क्या मैं इसमें कम जाती कर सकता हूँ, ये बंद होता है तो कितनी",
+     "avg_logprob": -0.041,
+     "no_speech_prob": 0.347,
+     "compression_ratio": 2.01
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3465.12,
+   "end": 3474.36,
+   "segments": [
+    {
+     "start": 3465.12,
+     "end": 3467.34,
+     "text": "किस कारण से ज़्यादा फल देने वाला होता है",
+     "avg_logprob": -0.039,
+     "no_speech_prob": 0.041,
+     "compression_ratio": 2.12
+    },
+    {
+     "start": 3467.34,
+     "end": 3469.2,
+     "text": "किस कारण से ये बहुत लंबे समय तक",
+     "avg_logprob": -0.039,
+     "no_speech_prob": 0.041,
+     "compression_ratio": 2.12
+    },
+    {
+     "start": 3469.2,
+     "end": 3470.44,
+     "text": "मेरे से साथ रहता है",
+     "avg_logprob": -0.039,
+     "no_speech_prob": 0.041,
+     "compression_ratio": 2.12
+    },
+    {
+     "start": 3470.44,
+     "end": 3472.26,
+     "text": "इन सब कुछ समझना है",
+     "avg_logprob": -0.039,
+     "no_speech_prob": 0.041,
+     "compression_ratio": 2.12
+    },
+    {
+     "start": 3472.26,
+     "end": 3474.3,
+     "text": "तो फिर से हमारे साथ चुड़ना होगा",
+     "avg_logprob": -0.039,
+     "no_speech_prob": 0.041,
+     "compression_ratio": 2.12
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3474.36,
+   "end": 3485.84,
+   "segments": [
+    {
+     "start": 3474.36,
+     "end": 3485.76,
+     "text": "फिर से क्योंकि आज तो हमने समझ लिया कि चक्र चलाने की जिम्मेदारी ना तो भगवान की है ना परमात्मा की ना ईश्वर की ना ईश्वर के ज्ञान की",
+     "avg_logprob": -0.034,
+     "no_speech_prob": 0.039,
+     "compression_ratio": 2.1
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3485.84,
+   "end": 3495.26,
+   "segments": [
+    {
+     "start": 3485.84,
+     "end": 3488.72,
+     "text": "चक्र तोड़ने की जिम्मेदारी",
+     "avg_logprob": -0.106,
+     "no_speech_prob": 0.017,
+     "compression_ratio": 1.78
+    },
+    {
+     "start": 3488.72,
+     "end": 3490.8,
+     "text": "मेरी स्वयम की",
+     "avg_logprob": -0.106,
+     "no_speech_prob": 0.017,
+     "compression_ratio": 1.78
+    },
+    {
+     "start": 3490.8,
+     "end": 3493.14,
+     "text": "कणकण स्वतंत रहे इस बास",
+     "avg_logprob": -0.106,
+     "no_speech_prob": 0.017,
+     "compression_ratio": 1.78
+    },
+    {
+     "start": 3493.14,
+     "end": 3495.04,
+     "text": "को हम बहुत अच्छे से जान चुके थे",
+     "avg_logprob": -0.106,
+     "no_speech_prob": 0.017,
+     "compression_ratio": 1.78
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3495.26,
+   "end": 3506.48,
+   "segments": [
+    {
+     "start": 3495.26,
+     "end": 3499.22,
+     "text": "मेरा परिणमन दूसरे के द्वारा नहीं होने वाला है",
+     "avg_logprob": -0.098,
+     "no_speech_prob": 0.025,
+     "compression_ratio": 1.9
+    },
+    {
+     "start": 3499.22,
+     "end": 3502.92,
+     "text": "सास्त्री जी ध्यान रखना बिटा",
+     "avg_logprob": -0.098,
+     "no_speech_prob": 0.025,
+     "compression_ratio": 1.9
+    },
+    {
+     "start": 3502.92,
+     "end": 3506.24,
+     "text": "सास्त्री ये ज्ञान बहुत भिन है",
+     "avg_logprob": -0.098,
+     "no_speech_prob": 0.025,
+     "compression_ratio": 1.9
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3506.48,
+   "end": 3517.78,
+   "segments": [
+    {
+     "start": 3506.48,
+     "end": 3512.04,
+     "text": "और सास्त्रिय क्यान का प्रियोग करके अपने जीवन को जीना यह बहुत भिन्न विशय है",
+     "avg_logprob": -0.074,
+     "no_speech_prob": 0.022,
+     "compression_ratio": 2.02
+    },
+    {
+     "start": 3512.04,
+     "end": 3517.54,
+     "text": "सब जानते हो परमात्मा, सुधात्मा, सिद्धात्मा",
+     "avg_logprob": -0.074,
+     "no_speech_prob": 0.022,
+     "compression_ratio": 2.02
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3517.78,
+   "end": 3526.58,
+   "segments": [
+    {
+     "start": 3517.78,
+     "end": 3521.7,
+     "text": "बिटा ये मात्र बातों के लिए नहीं है",
+     "avg_logprob": -0.077,
+     "no_speech_prob": 0.135,
+     "compression_ratio": 1.67
+    },
+    {
+     "start": 3521.7,
+     "end": 3525.0,
+     "text": "इसमें जीवन कैसे जिया जाता है",
+     "avg_logprob": -0.077,
+     "no_speech_prob": 0.135,
+     "compression_ratio": 1.67
+    },
+    {
+     "start": 3525.0,
+     "end": 3526.32,
+     "text": "जो जी पाता है",
+     "avg_logprob": -0.077,
+     "no_speech_prob": 0.135,
+     "compression_ratio": 1.67
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3526.58,
+   "end": 3537.72,
+   "segments": [
+    {
+     "start": 3526.58,
+     "end": 3531.44,
+     "text": "वही उस सुध परमात्मा तक पहुंच पाता है अपने आपको शुद्ध कर पाता है",
+     "avg_logprob": -0.066,
+     "no_speech_prob": 0.02,
+     "compression_ratio": 1.9
+    },
+    {
+     "start": 3531.44,
+     "end": 3536.5,
+     "text": "नहीं तो फिर से दूसरों को दोस्त देने की आदत",
+     "avg_logprob": -0.066,
+     "no_speech_prob": 0.02,
+     "compression_ratio": 1.9
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3537.72,
+   "end": 3547.56,
+   "segments": [
+    {
+     "start": 3537.72,
+     "end": 3547.3,
+     "text": "नहीं, नहीं, मैंने थोड़ी ना किया है, तुम्हें देखके चलना चाहिए था, और जब मैंने पैर मारा,",
+     "avg_logprob": -0.06,
+     "no_speech_prob": 0.015,
+     "compression_ratio": 1.66
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3547.56,
+   "end": 3557.44,
+   "segments": [
+    {
+     "start": 3547.56,
+     "end": 3557.22,
+     "text": "तो मैं यहाँ नहीं रखना चाहिए था, ऐसा ही मैं चाहे व्यक्ति को दोस्तूं, चाहे भगवान के केवल ज्ञान को दोस्तूं, कि ऐसा ही परिणमन होना था.",
+     "avg_logprob": -0.062,
+     "no_speech_prob": 0.147,
+     "compression_ratio": 2.04
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3557.44,
+   "end": 3565.96,
+   "segments": [
+    {
+     "start": 3557.44,
+     "end": 3565.28,
+     "text": "आप अभी अज्ञान दशा में जी रहे हैं, बिल्कुल नहीं होना था परिणमन वैसा, आप करो तो पुर्शार्थ,",
+     "avg_logprob": -0.069,
+     "no_speech_prob": 0.009,
+     "compression_ratio": 1.64
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3565.96,
+   "end": 3575.42,
+   "segments": [
+    {
+     "start": 3565.96,
+     "end": 3568.88,
+     "text": "और वैसा ही परिणमन उनके ज्ञान में दिखाई देता है",
+     "avg_logprob": -0.064,
+     "no_speech_prob": 0.043,
+     "compression_ratio": 1.66
+    },
+    {
+     "start": 3568.88,
+     "end": 3571.14,
+     "text": "जैसा तुम करते हो पुरुशार्थ",
+     "avg_logprob": -0.064,
+     "no_speech_prob": 0.043,
+     "compression_ratio": 1.66
+    },
+    {
+     "start": 3571.14,
+     "end": 3574.0,
+     "text": "बहुत समझना पड़ेगा",
+     "avg_logprob": -0.064,
+     "no_speech_prob": 0.043,
+     "compression_ratio": 1.66
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3575.42,
+   "end": 3585.94,
+   "segments": [
+    {
+     "start": 3575.42,
+     "end": 3585.56,
+     "text": "परमात्मा की हानी नहीं, परमात्मा की केवल ज्ञान की शक्ती की हानी नहीं, लेकिन मेरी बुद्धी में चड़े हुए वे अज्ञान दशा की हानी जरूर करना है,",
+     "avg_logprob": -0.045,
+     "no_speech_prob": 0.034,
+     "compression_ratio": 2.27
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3585.94,
+   "end": 3595.22,
+   "segments": [
+    {
+     "start": 3585.94,
+     "end": 3589.2,
+     "text": "जिससे कि मेरा संसार छोटा हो बढ़ना जाए",
+     "avg_logprob": -0.065,
+     "no_speech_prob": 0.078,
+     "compression_ratio": 1.8
+    },
+    {
+     "start": 3589.2,
+     "end": 3593.18,
+     "text": "फिर से समझेंगे जो हमने कर्म बांदे हैं",
+     "avg_logprob": -0.065,
+     "no_speech_prob": 0.078,
+     "compression_ratio": 1.8
+    },
+    {
+     "start": 3593.18,
+     "end": 3595.02,
+     "text": "किस गती से क्या होता है",
+     "avg_logprob": -0.065,
+     "no_speech_prob": 0.078,
+     "compression_ratio": 1.8
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3595.22,
+   "end": 3606.62,
+   "segments": [
+    {
+     "start": 3595.22,
+     "end": 3597.36,
+     "text": "जो इनको बहुत बल प्रदान करता है",
+     "avg_logprob": -0.07,
+     "no_speech_prob": 0.136,
+     "compression_ratio": 2.2
+    },
+    {
+     "start": 3597.36,
+     "end": 3599.04,
+     "text": "क्या होता है",
+     "avg_logprob": -0.07,
+     "no_speech_prob": 0.136,
+     "compression_ratio": 2.2
+    },
+    {
+     "start": 3599.04,
+     "end": 3602.18,
+     "text": "ये हमारे साथ में बहुत लंबे समय तक रहते हैं",
+     "avg_logprob": -0.07,
+     "no_speech_prob": 0.136,
+     "compression_ratio": 2.2
+    },
+    {
+     "start": 3602.18,
+     "end": 3602.94,
+     "text": "और किस तरह",
+     "avg_logprob": -0.07,
+     "no_speech_prob": 0.136,
+     "compression_ratio": 2.2
+    },
+    {
+     "start": 3602.94,
+     "end": 3604.76,
+     "text": "जो हमने बांद लिये हैं",
+     "avg_logprob": -0.07,
+     "no_speech_prob": 0.136,
+     "compression_ratio": 2.2
+    },
+    {
+     "start": 3604.76,
+     "end": 3606.68,
+     "text": "उन कर्मों को कैसे हम घटा सकते हैं",
+     "avg_logprob": -0.07,
+     "no_speech_prob": 0.136,
+     "compression_ratio": 2.2
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3606.62,
+   "end": 3615.48,
+   "segments": [
+    {
+     "start": 3606.62,
+     "end": 3615.24,
+     "text": "क्या कोई ऐसी प्रक्रिया भी है जो मैंने पूर में कर लिये हैं क्या उनकी शक्ती को घटाया जा सकता है क्या उनकी शक्ती को बढ़ाया जा सकता है",
+     "avg_logprob": -0.042,
+     "no_speech_prob": 0.511,
+     "compression_ratio": 2.37
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3615.48,
+   "end": 3623.74,
+   "segments": [
+    {
+     "start": 3615.48,
+     "end": 3616.4,
+     "text": "क्या",
+     "avg_logprob": -0.087,
+     "no_speech_prob": 0.184,
+     "compression_ratio": 1.91
+    },
+    {
+     "start": 3616.4,
+     "end": 3619.28,
+     "text": "स्वाद भी बदल जाए सकता है",
+     "avg_logprob": -0.087,
+     "no_speech_prob": 0.184,
+     "compression_ratio": 1.91
+    },
+    {
+     "start": 3619.28,
+     "end": 3621.6,
+     "text": "क्या जो कर्म मैंने अच्छे किये थे",
+     "avg_logprob": -0.087,
+     "no_speech_prob": 0.184,
+     "compression_ratio": 1.91
+    },
+    {
+     "start": 3621.6,
+     "end": 3623.24,
+     "text": "उनका स्वाद मैं बदल सकता हूँ",
+     "avg_logprob": -0.087,
+     "no_speech_prob": 0.184,
+     "compression_ratio": 1.91
+    },
+    {
+     "start": 3623.24,
+     "end": 3623.52,
+     "text": "क्या",
+     "avg_logprob": -0.087,
+     "no_speech_prob": 0.184,
+     "compression_ratio": 1.91
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3623.74,
+   "end": 3633.42,
+   "segments": [
+    {
+     "start": 3623.74,
+     "end": 3633.2,
+     "text": "कुछ कर्म जिनका स्वाद अच्छा नहीं था क्या मेरे जीवन में वह अच्छे कर्म भी बुरे हो जाते हैं और बुरे कर्म भी अच्छे हो जाते हैं इन सब को समझने के लिए",
+     "avg_logprob": -0.027,
+     "no_speech_prob": 0.381,
+     "compression_ratio": 2.28
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3633.42,
+   "end": 3642.1,
+   "segments": [
+    {
+     "start": 3633.42,
+     "end": 3641.2,
+     "text": "आपको फिर से इस रहस मैई प्रवचन संखला से जोड़ना पड़ेगा",
+     "avg_logprob": -0.092,
+     "no_speech_prob": 0.031,
+     "compression_ratio": 1.37
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3642.1,
+   "end": 3651.96,
+   "segments": [
+    {
+     "start": 3642.1,
+     "end": 3650.24,
+     "text": "और आगे के episodes में आप मिलेंगे कि ये सारी प्रक्रिया कैसे होती है",
+     "avg_logprob": -0.06,
+     "no_speech_prob": 0.016,
+     "compression_ratio": 1.57
+    },
+    {
+     "start": 3650.24,
+     "end": 3651.16,
+     "text": "बात समझ में आ गई",
+     "avg_logprob": -0.06,
+     "no_speech_prob": 0.016,
+     "compression_ratio": 1.57
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3651.96,
+   "end": 3661.22,
+   "segments": [
+    {
+     "start": 3651.96,
+     "end": 3661.0,
+     "text": "आई तो to be to be continued हम मिलेंगे पिन्हा और जानेंगे इस संसार के अनेक रहस",
+     "avg_logprob": -0.079,
+     "no_speech_prob": 0.049,
+     "compression_ratio": 1.39
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3661.22,
+   "end": 3669.5,
+   "segments": [
+    {
+     "start": 3661.22,
+     "end": 3668.98,
+     "text": "और अपने संसार से आपको ज़्यादा प्रयोजन नहीं है आपको तो अपनी कुंडली से प्रयोजन है आपको तो अपने भविष्य से प्रयोजन है",
+     "avg_logprob": -0.041,
+     "no_speech_prob": 0.052,
+     "compression_ratio": 2.22
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3669.5,
+   "end": 3680.16,
+   "segments": [
+    {
+     "start": 3669.5,
+     "end": 3679.12,
+     "text": "वर्तमान से प्रयोजन है वर्तमान ऐसा क्यों तो क्यों आंसू पुछ जाएंगे और भविश्य में तुम्हारा साथ कैसा होगा तुम कितने अमीर होगे",
+     "avg_logprob": -0.046,
+     "no_speech_prob": 0.029,
+     "compression_ratio": 2.01
+    }
+   ]
+  },
+  {
+   "range": 1,
+   "start": 3680.16,
+   "end": 3686.28,
+   "segments": [
+    {
+     "start": 3680.16,
+     "end": 3686.28,
+     "text": "तुम कितने अमीर होगे, तुम्हारे पास में कितनी दौलत होगी, तुम्हारे पास में क्या-क्या सोहरत होगी, तुम्हारा नाम क्या-क्या सोहरत होगी, तुम्हारा नाम क्या-क्या सोहरत होगी, तुम्हारा नाम क्या-क्या सोहरत होगी, तुम्हारा नाम क्या-क्या सोहरत ह",
+     "avg_logprob": -0.03,
+     "no_speech_prob": 0.271,
+     "compression_ratio": 4.72
+    }
+   ]
+  }
+ ]
+}

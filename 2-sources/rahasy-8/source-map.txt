@@ -1,0 +1,132 @@
+SOURCE MAP: rahasy-8
+The talk: the continuation of the रहस्यमयी Webseries thread by Muni Shri Samatva Sagar Ji, 61 min 26 s
+(audio\rahasy-8-original.mp3, copied from C:\Users\user\Downloads\rahasya-8.mp3, the exact path the user gave). The file name
+carries no Hindi title; the talk opens with the full chant and मंगलाचरण (0:00-2:19, honouring Kundkund, Umaswami, Samantabhadra,
+Virag Sagar and Vishuddh Sagar, the Navkar with आइरियाणं), then "विगत गोष्ठी में... हमने जगत के उन रहस्यों को समझने का प्रयास" (in
+the previous session we set out to understand the mysteries of the world). It is the DIRECT sequel to rahasy-7 (episode 8): it
+recaps episode 7 (God does not write your fate) and episode 8 (who turns the wheel; the winding key) at length, then answers the
+question episode 8 ended on, what keeps me turning the wheel. The Muni's answer: my own five senses feed the four passions
+(कषाय), the passions drive the five wrongs (पाप), and that is done through the senses again, an endless wheel; every action binds
+कर्म (आश्रव, बंध) with no God shaping it; the day I act, the time and flavour of the fruit are already set, like a sown seed; and
+the responsibility to turn the wheel, and to break it, is wholly mine.
+
+Use transcript\rahasy-8-full-timed.txt ([m:ss] at the start of each line) or rahasy-8-full.srt. Made in pieces of about 10 s by
+4-tools\ingest\transcribe_pieces.py (1189 s of GPU, 3.1x realtime, 597 blocks, 38,361 characters); transcript\rahasy-8-check.txt
+lists 32 uncertain pieces, almost all the opening chant (cut) and the Muni's natural repetition (the winding-key refrain, "भरते
+ही जा रहे हैं"); nothing in the used material was lost. One stretch of digital silence 50:51-51:16 (26 s, a pause), and a 28 s
+gap 50:48-51:16 around it; no other gaps.
+
+The whole talk is ONE episode: 3-episodes\ep09-what-feeds-the-fire. One host, Harry. The numbers in brackets are the section
+numbers in that episode's notes.txt. From episode 7 on the user asked that NONE of Muniraj's teaching be reduced (he repeated it
+for this episode: "do not reduce muniraj teaching"), so every DISTINCT teaching beat is kept, including the arguments in the first
+16 minutes that episodes 7 and 8 did not carry. Only word-for-word repetition (the winding-key refrain told once), crowd banter,
+named/local asides, the day-and-month lines and two care-point asides (see notes.txt) are cut.
+
+  0:00-2:19    Opening chant and मंगलाचरण ...................................... CUT (standing choice, as in ep07/ep08)
+  2:19-3:20    Recap: I set out to understand the world's mysteries; my life
+               is not separate from the world's; we reached HOW the wheel
+               runs; who gives the wheel its motion ........................... ep09 (1)
+  3:21-5:52    The winding-key song ("जितनी चाबी भरी राम ने"); who winds my
+               key; even the परमात्मा is free and does not wind my inside; his
+               knowing does not drive me; if his seeing caused my states he'd
+               be the कर्ता and कण-कण freedom is lost, and the जिनेंद्र's own
+               words would be contradicted; it is the other way, what happens
+               enters his knowing ............................................ ep09 (2)
+  6:01-9:06    The real cause is my ignorance (अज्ञान दशा); I dump my faults
+               on others; the glass in the middle (blame flips, told in full
+               in ep07, a one-line callback here); blaming God; the Surdas /
+               blind-man-sawing-his-own-branch story ......................... ep09 (3)
+  9:06-10:20   The excuses ("God wills it, the time will come"); we roam free
+               and use the freedom to stay asleep; a little waking and we'd do
+               पुरुषार्थ; the four गति and the birth-count (taught fully in
+               ep08, folded here) ............................................ ep09 (4)
+ 10:21-13:33   Who drives the wheel? Good = I earned it, bad = God's doing;
+               God and God's knowing are not two things; who chose your city,
+               parents, the child born in his father's house; these turnings
+               wind my wheel, the winder is no one but me .................... ep09 (5)
+ 13:33-15:07   The doership (कर्तृत्व); the "I'm only the ज्ञाता / witness"
+               bypass refuted (keep doing as you please and call it watching,
+               a new false doctrine, nothing new); [the "tell the scholars
+               Maharaj denied it, only one in the अर्हंत's form may say this"
+               authority aside is left out, see notes] ....................... ep09 (6)
+ 15:07-16:33   The asymmetry: for मोक्ष, my doing; for the mess, God's; the
+               same winding-key song .......................................... ep09 (7)
+ 16:33-17:06   How it works for YOU: your sorrow, ease, a sharp or dull mind,
+               who sets it; we begin now ...................................... ep09 (8)
+ 17:06-20:08   Every action a reaction, from beginningless time; the four
+               प्राण / threads of life: the इंद्रियां (स्पर्शन रसना घ्राण चक्षु
+               श्रोत, one up to five), lifespan, strength (मन वचन काय; a plant
+               has body-strength only), breath; find life in earth, water,
+               fire, air, a leaf (the one-sensed beings) ..................... ep09 (9)
+ 20:08-23:00   You came with all of it; which sense is resting (the ear, your
+               mind had wandered); the mind's speed, the senses blur; the mind
+               never sits still; the motions run from the womb ............... ep09 (10)
+ 23:00-23:51   Who fuels the wheel; petrol before the trip, grain before the
+               tin runs dry; I wind my own key ................................ ep09 (10)
+ 23:51-27:40   The senses work every instant unnoticed (eye, skin, tongue);
+               you rest the senses a little but never rein the mind .......... ep09 (11)  [crowd demo cut]
+ 27:40-28:17   The senses move, a reaction follows, that is where I make कर्म;
+               I give my own life its motion ................................. ep09 (11)
+ 28:17-31:16   THE HEART: five senses, their wants unmet, bring the four कषाय
+               (क्रोध anger, मान pride, माया deceit, लोभ greed); anger is not
+               only red eyes (sulking, silence, refusing food, weeping); the
+               four कषाय drive the five पाप (हिंसा झूठ चोरी कुशील परिग्रह),
+               done through the senses; senses -> passions -> wrongs -> senses,
+               forever; every being is caught ................................ ep09 (12)
+ 31:16-32:41   The threefold कर्म: मन वचन काय always moving = doing कर्म; lift
+               the hand, a mark is left; (1) I do कर्म, (2) I taste its fruit,
+               (3) fresh कर्म gathers and binds while I do and taste .......... ep09 (13)
+ 32:41-37:00   THE SEED LAW: the farmer sows wheat and knows the cut day (120
+               days), millet 90; the day the seed goes in the harvest is set;
+               a mango takes years; the day you act it is fixed when the fruit
+               comes and whether sweet or bitter, your कुंडली is written when
+               you sow; don't weep later, you planted it, thorns take time;
+               the greatest secret of the संसार; mix other seeds with the
+               wheat (do धर्म but sow small wrongs between) and they come up
+               among the good, then you cry why the bitter fruit ............. ep09 (14)
+ 37:00-38:09   "The sinner prospers": he reaps an old पुण्य crop and sows पाप
+               now; पाप never ripens sweet; you only just began to sow well,
+               give the field its time ....................................... ep09 (15)
+ 38:09-40:38   The hidden seed (done in the dark, still bound); the modern
+               sceptic ("why fruit after death, show me now"; the mango pit,
+               sow it and make it fruit by evening); you watched a neighbour
+               prosper and took up his पाप, but his harvest comes to him ..... ep09 (16)
+ 40:38-41:42   This is कर्म आश्रव (influx); no ईश्वर, no परमात्मा, no केवली
+               shapes it, we plant every seed; we keep winding, sure someone
+               will pull the कर्म off; no one will; STOP winding the key, the
+               toy runs down; the मुक्त जीव stilled मन वचन काय and crossed .... ep09 (17)
+ 41:42-42:22   You won't need to go read your कुंडली; I planted the field, the
+               fruit is mine; must I just eat the rotten ones? .............. ep09 (18)
+ 42:22-43:00   कर्म बंध never happens on its own; I tie it through मन वचन काय
+               and do not hold the reins; hence the path of वैराग्य, संयम, धर्म ep09 (18)
+ 43:00-44:12   Will the path change the OLD fruit? That is the real उपाय
+               (remedy) sought at the astrologer's; connect with the कर्म
+               सिद्धान्त to understand (the ep10 setup) ....................... ep09 (18, close)
+ 44:12-48:51   Some troubles are very old; the food analogy: you eat and think
+               you let it go, but it becomes you (blood, bone, the build of
+               you) and stays a lifetime; heavy careless food from boyhood
+               sends its bill years later; "as the food, so the mind"; even a
+               region's water shapes the throat .............................. ep09 (19)  [seven-धातु ladder ending in वीर and the blood-donation aside CUT, see notes]
+ 52:40-54:20   The old crop is mostly पाप; who does not do the five पाप; हिंसा
+               is not only killing a man; we guard the cow (गौशाला) but not
+               the bird, the fish, the ant; "they were made for our plate", a
+               wheel, he eats now and is eaten next, the strong eats the weak
+               and becomes the weak .......................................... ep09 (20)  [the "three kinds of हिंसा" is garbled in the audio and is NOT enumerated in the script]
+ 54:20-55:20   Heavy food builds an unbreakable wall of illness (the old lime-
+               and-lentil wall); so I do कर्म blindly, a wall I can't break .. ep09 (20)
+ 55:20-56:38   The fruit of हिंसा no one wants; "there's no नरक" — then look at
+               the street dog and the injured cow living hell here; the soul
+               that wronged remembers too late as a beast .................... ep09 (21)
+ 56:38-57:25   The full wheel; the three roots: अज्ञान (not-knowing), आसक्ति
+               (clinging), मोह (delusion), stuck since beginningless time .... ep09 (22)
+ 57:25-59:31   "My life is all sorrow" — must I bear it (the ep10 question);
+               turning the wheel was never God's, breaking it is mine; कण-कण
+               freedom; the shastra words (परमात्मा, शुद्धात्मा) are for the
+               LIVING, not the tongue; else back to blaming a man or God; it
+               was not "meant to be", you do पुरुषार्थ and that is what shows
+               in his knowing ................................................ ep09 (23)
+ 59:31-61:26   No loss to the परमात्मा or his knowing; I burn off the darkness
+               in my own head and my संसार shrinks; ep10 preview (the कर्म
+               already bound: which गति, what gives them strength, why they
+               stay long, how to reduce them, can their taste change); to be
+               continued ..................................................... ep09 (24, close)
