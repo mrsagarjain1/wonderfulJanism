@@ -1,0 +1,34 @@
+=== 72.90-75.80  (clip 71.40-77.30, rms 0.0906, auto language en p=0.97)
+  forced English:
+    [  71.40-  77.10] lp=-0.132 nsp=0.33 | he watches he doesn't write so the real trouble isn't up there at all no once that
+       he(71.40-71.68,p0.51)  watches(71.68-72.04,p0.99)  he(72.04-72.44,p0.24)  doesn't(72.44-72.80,p1.0)  write(72.80-72.96,p0.72)  so(72.96-73.46,p0.79)  the(73.46-73.86,p1.0)  real(73.86-74.14,p1.0)  trouble(74.14-74.44,p1.0)  isn't(74.44-74.88,p1.0)  up(74.88-74.98,p1.0)  there(74.98-75.12,p1.0)  at(75.12-75.28,p1.0)  all(75.28-75.50,p1.0)  no(75.50-75.94,p0.98)  once(75.94-76.84,p0.99)  that(76.84-77.10,p1.0)
+  auto language:
+    [  71.40-  77.10] lp=-0.132 | he watches he doesn't write so the real trouble isn't up there at all no once that
+=== 543.30-545.30  (clip 541.80-546.80, rms 0.1178, auto language en p=0.97)
+  forced English:
+    [ 541.80- 546.70] lp=-0.122 nsp=0.23 | fruit is only keeping its own calendar and the other way around the one who cuts corners and the
+       fruit(541.80-541.90,p0.76)  is(541.90-542.08,p1.0)  only(542.08-542.24,p1.0)  keeping(542.24-542.50,p1.0)  its(542.50-542.74,p1.0)  own(542.74-542.86,p1.0)  calendar(542.86-543.24,p1.0)  and(543.24-543.62,p0.27)  the(543.62-543.76,p1.0)  other(543.76-544.00,p1.0)  way(544.00-544.20,p1.0)  around(544.20-544.56,p0.68)  the(544.56-545.38,p0.97)  one(545.38-545.52,p1.0)  who(545.52-545.64,p1.0)  cuts(545.64-545.86,p1.0)  corners(545.86-546.20,p1.0)  and(546.20-546.60,p1.0)  the(546.60-546.70,p0.99)
+  auto language:
+    [ 541.80- 546.70] lp=-0.122 | fruit is only keeping its own calendar and the other way around the one who cuts corners and the
+=== 563.70-565.40  (clip 562.20-566.90, rms 0.1169, auto language en p=0.97)
+  forced English:
+    [ 562.20- 566.80] lp=-0.215 nsp=0.24 | harvest doesn't come the morning after a lot of us wonder though why wait a whole life or then
+       harvest(562.20-562.46,p0.22)  doesn't(562.46-562.86,p0.99)  come(562.86-562.96,p1.0)  the(562.96-563.10,p0.98)  morning(563.10-563.34,p1.0)  after(563.34-563.66,p1.0)  a(563.66-564.08,p0.19)  lot(564.08-564.26,p1.0)  of(564.26-564.38,p1.0)  us(564.38-564.50,p0.99)  wonder(564.50-564.80,p1.0)  though(564.80-565.06,p0.99)  why(565.06-565.52,p0.96)  wait(565.52-565.80,p1.0)  a(565.80-565.94,p0.99)  whole(565.94-566.10,p1.0)  life(566.10-566.40,p1.0)  or(566.40-566.70,p0.81)  then(566.70-566.80,p0.77)
+  auto language:
+    [ 562.20- 566.80] lp=-0.215 | harvest doesn't come the morning after a lot of us wonder though why wait a whole life or then
+=== 928.00-934.30  (clip 926.50-935.80, rms 0.1085, auto language hi p=0.89)
+  forced English:
+    [ 926.50- 927.68] lp=-0.417 nsp=0.01 | before the harvest comes.
+       before(926.50-926.76,p0.77)  the(926.76-927.00,p0.99)  harvest(927.00-927.34,p0.99)  comes.(927.34-927.68,p0.99)
+    [ 928.16- 928.68] lp=-0.417 nsp=0.01 | Boliye.
+       Boliye.(928.16-928.68,p0.59)
+    [ 929.84- 931.18] lp=-0.417 nsp=0.01 | Mahavir Bhagwan ki Jai,
+       Mahavir(929.84-930.36,p0.85)  Bhagwan(930.36-930.78,p0.82)  ki(930.78-930.94,p0.68)  Jai,(930.94-931.18,p0.74)
+    [ 931.18- 932.90] lp=-0.417 nsp=0.01 | Acharya Shri Vishuddha Sagar Ji.
+       Acharya(931.18-931.54,p0.67)  Shri(931.54-931.88,p0.66)  Vishuddha(931.88-932.42,p0.86)  Sagar(932.42-932.70,p0.91)  Ji.(932.70-932.90,p0.61)
+    [ 933.22- 934.08] lp=-0.417 nsp=0.01 | Maharaj ki Jai.
+       Maharaj(933.22-933.74,p0.9)  ki(933.74-933.88,p0.74)  Jai.(933.88-934.08,p0.99)
+  auto language:
+    [ 927.96- 928.68] lp=-0.079 | बोलिये
+    [ 929.70- 932.94] lp=-0.079 | महावीर भगवान की जय आचारे श्री विशुद्ध सागर जी
+    [ 932.94- 934.08] lp=-0.079 | महाराज की जय

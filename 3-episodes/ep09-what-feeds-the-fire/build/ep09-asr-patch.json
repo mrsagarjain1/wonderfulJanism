@@ -1,0 +1,105 @@
+{
+ "remove": [],
+ "add": [
+  {
+   "start": 72.96,
+   "end": 73.46,
+   "word": "so"
+  },
+  {
+   "start": 73.46,
+   "end": 73.86,
+   "word": "the"
+  },
+  {
+   "start": 73.86,
+   "end": 74.14,
+   "word": "real"
+  },
+  {
+   "start": 74.14,
+   "end": 74.44,
+   "word": "trouble"
+  },
+  {
+   "start": 74.44,
+   "end": 74.88,
+   "word": "isn't"
+  },
+  {
+   "start": 74.88,
+   "end": 74.98,
+   "word": "up"
+  },
+  {
+   "start": 74.98,
+   "end": 75.12,
+   "word": "there"
+  },
+  {
+   "start": 75.12,
+   "end": 75.28,
+   "word": "at"
+  },
+  {
+   "start": 75.28,
+   "end": 75.5,
+   "word": "all"
+  },
+  {
+   "start": 543.24,
+   "end": 543.62,
+   "word": "and"
+  },
+  {
+   "start": 543.62,
+   "end": 543.76,
+   "word": "the"
+  },
+  {
+   "start": 543.76,
+   "end": 544.0,
+   "word": "other"
+  },
+  {
+   "start": 544.0,
+   "end": 544.2,
+   "word": "way"
+  },
+  {
+   "start": 544.2,
+   "end": 544.56,
+   "word": "around"
+  },
+  {
+   "start": 563.66,
+   "end": 564.08,
+   "word": "a"
+  },
+  {
+   "start": 564.08,
+   "end": 564.26,
+   "word": "lot"
+  },
+  {
+   "start": 564.26,
+   "end": 564.38,
+   "word": "of"
+  },
+  {
+   "start": 564.38,
+   "end": 564.5,
+   "word": "us"
+  },
+  {
+   "start": 564.5,
+   "end": 564.8,
+   "word": "wonder"
+  },
+  {
+   "start": 564.8,
+   "end": 565.06,
+   "word": "though"
+  }
+ ]
+}

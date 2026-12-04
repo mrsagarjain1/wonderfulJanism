@@ -1,0 +1,19 @@
+slide-01.png [smooth]: text (smooth), grain [1.899999976158142, 1.899999976158142, 2.4000000953674316] from (1664,824) peak 7.7
+slide-02.png [text]: text, donor 265 px left (dy=1), ring mismatch 368
+slide-03.png [text]: text, donor 266 px left (dy=1), ring mismatch 358
+slide-04.png [text]: text, donor 266 px left (dy=1), ring mismatch 349
+slide-05.png [text]: text, donor 266 px left (dy=1), ring mismatch 340
+slide-06.png [text]: text, donor 264 px left (dy=0), ring mismatch 316
+slide-07.png [text]: text, donor 265 px left (dy=1), ring mismatch 314
+slide-08.png [text]: text, donor 266 px left (dy=1), ring mismatch 272
+slide-09.png [text]: text, donor 266 px left (dy=1), ring mismatch 273
+slide-10.png [text]: text, donor 265 px left (dy=1), ring mismatch 271
+slide-11.png [text]: text, donor 264 px left (dy=1), ring mismatch 272
+slide-12.png [text]: text, donor 264 px left (dy=1), ring mismatch 268
+slide-13.png [pill]: pill, band: mirror dx=2 dy=0 cost 1011; corner: mirror dx=1 dy=0 cost 581
+slide-14.png [text]: block x 1565-1868 y 827-1028 (59213 white px), repainted 73871 px (block 60236, outline 6221, rim 4906+3830), white left 0, ink [81, 65, 51] (inside), white [254, 252, 246], grain from (1208,824) peak 6.8, cg 550 | text, donor 178 px left (dy=0), ring mismatch 285
+slide-15.png [pill]: block x 1552-1893 y 800-1050 (79247 white px), repainted 91194 px (block 82682, outline 0, rim 5805+2707), white left 243, ink [78, 63, 49] (inside), white [255, 255, 255], grain from (1400,56) peak 12.1, cg 546 | pill, band: mirror dx=1 dy=0 cost 253; corner: mirror dx=1 dy=0 cost 460
+slide-16.png [pill]: block x 1552-1890 y 801-1050 (79112 white px), repainted 91085 px (block 82581, outline 0, rim 5736+2768), white left 227, ink [69, 59, 49] (inside), white [255, 255, 255], grain from (1448,488) peak 9.5, cg 551 | pill, band: mirror dx=1 dy=0 cost 229; corner: mirror dx=1 dy=0 cost 538
+slide-17.png [pill]: block x 1552-1890 y 801-1050 (79062 white px), repainted 91071 px (block 82567, outline 0, rim 5671+2833), white left 227, ink [61, 54, 46] (inside), white [255, 255, 255], grain from (1376,272) peak 9.7, cg 549 | pill, band: mirror dx=1 dy=0 cost 214; corner: mirror dx=1 dy=0 cost 672
+slide-18.png [pill]: pill, band: mirror dx=3 dy=1 cost 254; corner: mirror dx=0 dy=0 cost 427
+slide-19.png [pill]: block x 1553-1876 y 801-1044 (76140 white px), repainted 86872 px (block 78475, outline 0, rim 5306+3091), white left 173, ink [81, 75, 73] (inside), white [255, 255, 255], grain from (1016,200) peak 5.8, cg 536 | pill, band: mirror dx=4 dy=1 cost 240; corner: mirror dx=0 dy=0 cost 533

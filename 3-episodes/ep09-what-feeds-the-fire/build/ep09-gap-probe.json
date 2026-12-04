@@ -1,0 +1,530 @@
+[
+ {
+  "a": 72.9,
+  "b": 75.8,
+  "segments": [
+   {
+    "start": 71.4,
+    "end": 77.1,
+    "text": "he watches he doesn't write so the real trouble isn't up there at all no once that",
+    "avg_logprob": -0.132,
+    "no_speech_prob": 0.327,
+    "words": [
+     {
+      "start": 71.4,
+      "end": 71.68,
+      "word": "he",
+      "p": 0.51
+     },
+     {
+      "start": 71.68,
+      "end": 72.04,
+      "word": "watches",
+      "p": 0.99
+     },
+     {
+      "start": 72.04,
+      "end": 72.44,
+      "word": "he",
+      "p": 0.24
+     },
+     {
+      "start": 72.44,
+      "end": 72.8,
+      "word": "doesn't",
+      "p": 1.0
+     },
+     {
+      "start": 72.8,
+      "end": 72.96,
+      "word": "write",
+      "p": 0.72
+     },
+     {
+      "start": 72.96,
+      "end": 73.46,
+      "word": "so",
+      "p": 0.79
+     },
+     {
+      "start": 73.46,
+      "end": 73.86,
+      "word": "the",
+      "p": 1.0
+     },
+     {
+      "start": 73.86,
+      "end": 74.14,
+      "word": "real",
+      "p": 1.0
+     },
+     {
+      "start": 74.14,
+      "end": 74.44,
+      "word": "trouble",
+      "p": 1.0
+     },
+     {
+      "start": 74.44,
+      "end": 74.88,
+      "word": "isn't",
+      "p": 1.0
+     },
+     {
+      "start": 74.88,
+      "end": 74.98,
+      "word": "up",
+      "p": 1.0
+     },
+     {
+      "start": 74.98,
+      "end": 75.12,
+      "word": "there",
+      "p": 1.0
+     },
+     {
+      "start": 75.12,
+      "end": 75.28,
+      "word": "at",
+      "p": 1.0
+     },
+     {
+      "start": 75.28,
+      "end": 75.5,
+      "word": "all",
+      "p": 1.0
+     },
+     {
+      "start": 75.5,
+      "end": 75.94,
+      "word": "no",
+      "p": 0.98
+     },
+     {
+      "start": 75.94,
+      "end": 76.84,
+      "word": "once",
+      "p": 0.99
+     },
+     {
+      "start": 76.84,
+      "end": 77.1,
+      "word": "that",
+      "p": 1.0
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "a": 543.3,
+  "b": 545.3,
+  "segments": [
+   {
+    "start": 541.8,
+    "end": 546.7,
+    "text": "fruit is only keeping its own calendar and the other way around the one who cuts corners and the",
+    "avg_logprob": -0.122,
+    "no_speech_prob": 0.229,
+    "words": [
+     {
+      "start": 541.8,
+      "end": 541.9,
+      "word": "fruit",
+      "p": 0.76
+     },
+     {
+      "start": 541.9,
+      "end": 542.08,
+      "word": "is",
+      "p": 1.0
+     },
+     {
+      "start": 542.08,
+      "end": 542.24,
+      "word": "only",
+      "p": 1.0
+     },
+     {
+      "start": 542.24,
+      "end": 542.5,
+      "word": "keeping",
+      "p": 1.0
+     },
+     {
+      "start": 542.5,
+      "end": 542.74,
+      "word": "its",
+      "p": 1.0
+     },
+     {
+      "start": 542.74,
+      "end": 542.86,
+      "word": "own",
+      "p": 1.0
+     },
+     {
+      "start": 542.86,
+      "end": 543.24,
+      "word": "calendar",
+      "p": 1.0
+     },
+     {
+      "start": 543.24,
+      "end": 543.62,
+      "word": "and",
+      "p": 0.27
+     },
+     {
+      "start": 543.62,
+      "end": 543.76,
+      "word": "the",
+      "p": 1.0
+     },
+     {
+      "start": 543.76,
+      "end": 544.0,
+      "word": "other",
+      "p": 1.0
+     },
+     {
+      "start": 544.0,
+      "end": 544.2,
+      "word": "way",
+      "p": 1.0
+     },
+     {
+      "start": 544.2,
+      "end": 544.56,
+      "word": "around",
+      "p": 0.68
+     },
+     {
+      "start": 544.56,
+      "end": 545.38,
+      "word": "the",
+      "p": 0.97
+     },
+     {
+      "start": 545.38,
+      "end": 545.52,
+      "word": "one",
+      "p": 1.0
+     },
+     {
+      "start": 545.52,
+      "end": 545.64,
+      "word": "who",
+      "p": 1.0
+     },
+     {
+      "start": 545.64,
+      "end": 545.86,
+      "word": "cuts",
+      "p": 1.0
+     },
+     {
+      "start": 545.86,
+      "end": 546.2,
+      "word": "corners",
+      "p": 1.0
+     },
+     {
+      "start": 546.2,
+      "end": 546.6,
+      "word": "and",
+      "p": 1.0
+     },
+     {
+      "start": 546.6,
+      "end": 546.7,
+      "word": "the",
+      "p": 0.99
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "a": 563.7,
+  "b": 565.4,
+  "segments": [
+   {
+    "start": 562.2,
+    "end": 566.8,
+    "text": "harvest doesn't come the morning after a lot of us wonder though why wait a whole life or then",
+    "avg_logprob": -0.215,
+    "no_speech_prob": 0.236,
+    "words": [
+     {
+      "start": 562.2,
+      "end": 562.46,
+      "word": "harvest",
+      "p": 0.22
+     },
+     {
+      "start": 562.46,
+      "end": 562.86,
+      "word": "doesn't",
+      "p": 0.99
+     },
+     {
+      "start": 562.86,
+      "end": 562.96,
+      "word": "come",
+      "p": 1.0
+     },
+     {
+      "start": 562.96,
+      "end": 563.1,
+      "word": "the",
+      "p": 0.98
+     },
+     {
+      "start": 563.1,
+      "end": 563.34,
+      "word": "morning",
+      "p": 1.0
+     },
+     {
+      "start": 563.34,
+      "end": 563.66,
+      "word": "after",
+      "p": 1.0
+     },
+     {
+      "start": 563.66,
+      "end": 564.08,
+      "word": "a",
+      "p": 0.19
+     },
+     {
+      "start": 564.08,
+      "end": 564.26,
+      "word": "lot",
+      "p": 1.0
+     },
+     {
+      "start": 564.26,
+      "end": 564.38,
+      "word": "of",
+      "p": 1.0
+     },
+     {
+      "start": 564.38,
+      "end": 564.5,
+      "word": "us",
+      "p": 0.99
+     },
+     {
+      "start": 564.5,
+      "end": 564.8,
+      "word": "wonder",
+      "p": 1.0
+     },
+     {
+      "start": 564.8,
+      "end": 565.06,
+      "word": "though",
+      "p": 0.99
+     },
+     {
+      "start": 565.06,
+      "end": 565.52,
+      "word": "why",
+      "p": 0.96
+     },
+     {
+      "start": 565.52,
+      "end": 565.8,
+      "word": "wait",
+      "p": 1.0
+     },
+     {
+      "start": 565.8,
+      "end": 565.94,
+      "word": "a",
+      "p": 0.99
+     },
+     {
+      "start": 565.94,
+      "end": 566.1,
+      "word": "whole",
+      "p": 1.0
+     },
+     {
+      "start": 566.1,
+      "end": 566.4,
+      "word": "life",
+      "p": 1.0
+     },
+     {
+      "start": 566.4,
+      "end": 566.7,
+      "word": "or",
+      "p": 0.81
+     },
+     {
+      "start": 566.7,
+      "end": 566.8,
+      "word": "then",
+      "p": 0.77
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "a": 928.0,
+  "b": 934.3,
+  "segments": [
+   {
+    "start": 926.5,
+    "end": 927.68,
+    "text": "before the harvest comes.",
+    "avg_logprob": -0.417,
+    "no_speech_prob": 0.015,
+    "words": [
+     {
+      "start": 926.5,
+      "end": 926.76,
+      "word": "before",
+      "p": 0.77
+     },
+     {
+      "start": 926.76,
+      "end": 927.0,
+      "word": "the",
+      "p": 0.99
+     },
+     {
+      "start": 927.0,
+      "end": 927.34,
+      "word": "harvest",
+      "p": 0.99
+     },
+     {
+      "start": 927.34,
+      "end": 927.68,
+      "word": "comes.",
+      "p": 0.99
+     }
+    ]
+   },
+   {
+    "start": 928.16,
+    "end": 928.68,
+    "text": "Boliye.",
+    "avg_logprob": -0.417,
+    "no_speech_prob": 0.015,
+    "words": [
+     {
+      "start": 928.16,
+      "end": 928.68,
+      "word": "Boliye.",
+      "p": 0.59
+     }
+    ]
+   },
+   {
+    "start": 929.84,
+    "end": 931.18,
+    "text": "Mahavir Bhagwan ki Jai,",
+    "avg_logprob": -0.417,
+    "no_speech_prob": 0.015,
+    "words": [
+     {
+      "start": 929.84,
+      "end": 930.36,
+      "word": "Mahavir",
+      "p": 0.85
+     },
+     {
+      "start": 930.36,
+      "end": 930.78,
+      "word": "Bhagwan",
+      "p": 0.82
+     },
+     {
+      "start": 930.78,
+      "end": 930.94,
+      "word": "ki",
+      "p": 0.68
+     },
+     {
+      "start": 930.94,
+      "end": 931.18,
+      "word": "Jai,",
+      "p": 0.74
+     }
+    ]
+   },
+   {
+    "start": 931.18,
+    "end": 932.9,
+    "text": "Acharya Shri Vishuddha Sagar Ji.",
+    "avg_logprob": -0.417,
+    "no_speech_prob": 0.015,
+    "words": [
+     {
+      "start": 931.18,
+      "end": 931.54,
+      "word": "Acharya",
+      "p": 0.67
+     },
+     {
+      "start": 931.54,
+      "end": 931.88,
+      "word": "Shri",
+      "p": 0.66
+     },
+     {
+      "start": 931.88,
+      "end": 932.42,
+      "word": "Vishuddha",
+      "p": 0.86
+     },
+     {
+      "start": 932.42,
+      "end": 932.7,
+      "word": "Sagar",
+      "p": 0.91
+     },
+     {
+      "start": 932.7,
+      "end": 932.9,
+      "word": "Ji.",
+      "p": 0.61
+     }
+    ]
+   },
+   {
+    "start": 933.22,
+    "end": 934.08,
+    "text": "Maharaj ki Jai.",
+    "avg_logprob": -0.417,
+    "no_speech_prob": 0.015,
+    "words": [
+     {
+      "start": 933.22,
+      "end": 933.74,
+      "word": "Maharaj",
+      "p": 0.9
+     },
+     {
+      "start": 933.74,
+      "end": 933.88,
+      "word": "ki",
+      "p": 0.74
+     },
+     {
+      "start": 933.88,
+      "end": 934.08,
+      "word": "Jai.",
+      "p": 0.99
+     }
+    ]
+   }
+  ]
+ }
+]

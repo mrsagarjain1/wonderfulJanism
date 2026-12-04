@@ -1,0 +1,415 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Arial,64,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,5,2,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:03.00,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Welcome back to Inner\NScience, the series where the
+Dialogue: 0,0:00:03.00,0:00:06.36,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}mystery reveals itself.\NThis is episode nine.
+Dialogue: 0,0:00:06.64,0:00:07.49,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I'm Harry.
+Dialogue: 0,0:00:07.52,0:00:09.34,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Last time we\Nlanded on one thing.
+Dialogue: 0,0:00:09.62,0:00:10.45,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The wheel is mine.
+Dialogue: 0,0:00:10.48,0:00:12.10,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}No one up there is turning it.
+Dialogue: 0,0:00:12.44,0:00:14.44,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I am. But that left\Nme with a question.
+Dialogue: 0,0:00:15.08,0:00:18.12,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If I keep this wheel going,\Nthen what keeps me going.
+Dialogue: 0,0:00:18.66,0:00:19.96,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Why do I keep turning it.
+Dialogue: 0,0:00:20.12,0:00:21.40,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}There's an old\Nsong, you know.
+Dialogue: 0,0:00:21.40,0:00:25.06,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The little toy runs as far as\Nsomeone wound its key.
+Dialogue: 0,0:00:25.06,0:00:27.10,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So I asked myself,
+Dialogue: 0,0:00:27.68,0:00:29.21,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}who's winding the key in me.
+Dialogue: 0,0:00:29.24,0:00:30.56,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And we've already\Nsettled that.
+Dialogue: 0,0:00:30.56,0:00:33.24,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Even the parmatma, the\NSupreme Soul, he's free.
+Dialogue: 0,0:00:33.24,0:00:35.86,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He doesn't reach inside\Nme and wind the key.
+Dialogue: 0,0:00:36.04,0:00:36.87,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He doesn't drive me.
+Dialogue: 0,0:00:36.90,0:00:38.96,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So his knowing doesn't\Ndrive me either.
+Dialogue: 0,0:00:39.80,0:00:42.40,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}What the all-knowing one\Nsees, that isn't what makes
+Dialogue: 0,0:00:42.40,0:00:43.46,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}my life happen.
+Dialogue: 0,0:00:43.66,0:00:46.14,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So his knowing is\Na mirror, not a hand.
+Dialogue: 0,0:00:46.22,0:00:49.04,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Just so Harry.\NThink it through.
+Dialogue: 0,0:00:50.12,0:00:53.58,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If his seeing made my life\Nhappen, he'd be the doer
+Dialogue: 0,0:00:53.58,0:00:54.58,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}of it all.
+Dialogue: 0,0:00:54.92,0:00:57.03,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And every little thing\Nwould lose its freedom.
+Dialogue: 0,0:00:57.06,0:01:00.16,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The enlightened ones said\Nthe world runs free, on its
+Dialogue: 0,0:01:00.16,0:01:01.16,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}own.
+Dialogue: 0,0:01:01.36,0:01:03.42,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So to say it must\Nhappen the way he saw it,
+Dialogue: 0,0:01:03.98,0:01:05.74,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}you'd make their\Nown words false.
+Dialogue: 0,0:01:05.96,0:01:07.93,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It isn't that life happens\Nthe way he saw it.
+Dialogue: 0,0:01:07.96,0:01:09.10,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It's the other way, you see.
+Dialogue: 0,0:01:09.54,0:01:11.43,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Whatever happens, that's\Nwhat enters his knowing.
+Dialogue: 0,0:01:11.46,0:01:13.18,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He watches. He doesn't write.
+Dialogue: 0,0:01:13.30,0:01:15.68,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So the real trouble\Nisn't up there at all.
+Dialogue: 0,0:01:15.76,0:01:16.67,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}No.
+Dialogue: 0,0:01:16.70,0:01:19.76,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Once that lands gyani so\Nmuch confusion falls away.
+Dialogue: 0,0:01:19.94,0:01:22.76,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The real reason I'm still\Non this wheel, it's my own
+Dialogue: 0,0:01:22.76,0:01:25.90,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}not-knowing. In that darkness\NI hand my faults to anyone
+Dialogue: 0,0:01:25.90,0:01:26.90,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}nearby.
+Dialogue: 0,0:01:27.56,0:01:30.42,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Something bad happens, and\NI say, well, God wanted it this
+Dialogue: 0,0:01:30.42,0:01:33.60,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}way. Remember the glass we\Nleft in the middle of the floor.
+Dialogue: 0,0:01:34.82,0:01:37.00,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}My foot caught it,\NI blamed the spot.
+Dialogue: 0,0:01:37.98,0:01:40.34,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Your foot caught it,\NI blamed your eyes.
+Dialogue: 0,0:01:40.82,0:01:41.96,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The blame just flips.
+Dialogue: 0,0:01:42.06,0:01:43.12,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That one stings.
+Dialogue: 0,0:01:43.60,0:01:45.60,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The fault's always\Nthe other person's.
+Dialogue: 0,0:01:45.80,0:01:48.90,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}There's a blind man up a\Ntree, you know, sawing the
+Dialogue: 0,0:01:48.90,0:01:50.30,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}very branch he sits on.
+Dialogue: 0,0:01:51.04,0:01:52.70,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Cutting the thing\Nthat holds him.
+Dialogue: 0,0:01:52.76,0:01:55.52,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's us, when we\Nblame God for our lives.
+Dialogue: 0,0:01:56.24,0:01:59.76,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The eyes of our knowing\Nhave gone dark, and still we
+Dialogue: 0,0:01:59.76,0:02:01.73,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}saw away at our own branch.
+Dialogue: 0,0:02:01.76,0:02:03.68,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And we dress it up so nicely.
+Dialogue: 0,0:02:04.28,0:02:05.88,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Why haven't I\Nchanged my life yet.
+Dialogue: 0,0:02:06.48,0:02:08.44,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Oh, when the time's\Nright it'll happen.
+Dialogue: 0,0:02:08.84,0:02:09.92,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}God will arrange it.
+Dialogue: 0,0:02:10.00,0:02:13.06,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We roam so free, you see,\Nand use the freedom to
+Dialogue: 0,0:02:13.06,0:02:14.06,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}stay asleep.
+Dialogue: 0,0:02:14.68,0:02:17.48,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}A little waking, and we'd put\Nin the purusharth, the real
+Dialogue: 0,0:02:17.48,0:02:18.48,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}effort,
+Dialogue: 0,0:02:18.50,0:02:20.34,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}and start breaking\Nthe wheel ourselves.
+Dialogue: 0,0:02:20.46,0:02:23.32,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So the freedom was\Nthere the whole time.
+Dialogue: 0,0:02:23.90,0:02:25.58,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I just used it to doze.
+Dialogue: 0,0:02:25.72,0:02:28.84,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Think of a small one, just\Nborn in his father's house.
+Dialogue: 0,0:02:29.56,0:02:30.83,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Did he choose that house.
+Dialogue: 0,0:02:30.86,0:02:33.43,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That city. Those parents.
+Dialogue: 0,0:02:33.46,0:02:34.46,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}No.
+Dialogue: 0,0:02:34.84,0:02:36.56,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So who wound that key.
+Dialogue: 0,0:02:36.68,0:02:37.41,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And see the trick.
+Dialogue: 0,0:02:37.44,0:02:42.58,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}When good comes, I earned\Nit, I worked, I studied.
+Dialogue: 0,0:02:42.58,0:02:45.26,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}When bad comes, ah,
+Dialogue: 0,0:02:45.76,0:02:46.88,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}that one's God's doing.
+Dialogue: 0,0:02:47.76,0:02:49.38,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You can't have it\Nboth ways, you know.
+Dialogue: 0,0:02:49.42,0:02:52.68,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Keep this close gyani God\Nand God's knowing aren't two
+Dialogue: 0,0:02:52.68,0:02:53.68,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}things.
+Dialogue: 0,0:02:53.90,0:02:56.72,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You can't lay the blame\Non one and spare the other.
+Dialogue: 0,0:02:56.78,0:02:59.02,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And yet people do the\Nopposite of blaming too.
+Dialogue: 0,0:02:59.60,0:03:01.48,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Some say, I'm\Nnot the doer at all.
+Dialogue: 0,0:03:01.78,0:03:03.10,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I only watch it unfold.
+Dialogue: 0,0:03:03.32,0:03:06.96,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Ah, careful there. You can\Nsee your own doing, plain as
+Dialogue: 0,0:03:06.96,0:03:08.92,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}day, and still say I do nothing.
+Dialogue: 0,0:03:09.36,0:03:10.36,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Then who's doing it.
+Dialogue: 0,0:03:10.46,0:03:11.61,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You can't be a non-doer.
+Dialogue: 0,0:03:11.64,0:03:14.76,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Some take that fine phrase,\NI'm only the witness, and
+Dialogue: 0,0:03:14.76,0:03:16.84,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}keep right on doing\Nas they please.
+Dialogue: 0,0:03:17.18,0:03:18.36,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}A comfortable new excuse.
+Dialogue: 0,0:03:18.36,0:03:21.67,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And nothing's new.\NSame old wheel.
+Dialogue: 0,0:03:21.70,0:03:22.94,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}See the same\Ntrick once more.
+Dialogue: 0,0:03:22.94,0:03:28.05,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}For moksha, for freedom, oh,\Nthat'll be my doing, my purity,
+Dialogue: 0,0:03:28.08,0:03:29.08,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}my effort.
+Dialogue: 0,0:03:29.42,0:03:31.01,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}For the mess, that was God.
+Dialogue: 0,0:03:31.04,0:03:32.10,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Same song.
+Dialogue: 0,0:03:32.40,0:03:33.55,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I wound the key.
+Dialogue: 0,0:03:33.58,0:03:38.10,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So every bit of my life,\Nthe joy, the trouble, even
+Dialogue: 0,0:03:38.10,0:03:41.00,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}the shape of my\Ndays, I set it going.
+Dialogue: 0,0:03:41.10,0:03:42.10,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's where we begin now.
+Dialogue: 0,0:03:42.12,0:03:44.10,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Your sorrow, your ease.
+Dialogue: 0,0:03:44.54,0:03:45.88,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}A sharp mind or a dull one.
+Dialogue: 0,0:03:45.88,0:03:47.50,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Who sets all that.
+Dialogue: 0,0:03:47.50,0:03:50.46,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Let's open it. I left you\Nyesterday on one line.
+Dialogue: 0,0:03:50.46,0:03:52.08,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Every action has a reaction.
+Dialogue: 0,0:03:52.08,0:03:53.84,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And that reaction, another.
+Dialogue: 0,0:03:53.84,0:03:56.72,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}On and on, from a time\Nwith no beginning.
+Dialogue: 0,0:03:56.76,0:03:59.98,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Now, nothing lives without\Nfour threads of life, you know.
+Dialogue: 0,0:03:59.98,0:04:02.83,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Find these four, and you've\Nfound a living being.
+Dialogue: 0,0:04:02.86,0:04:05.56,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}First, the indriyan,\Nthe senses.
+Dialogue: 0,0:04:06.74,0:04:10.41,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Touch, taste, smell,\Nsight, hearing.
+Dialogue: 0,0:04:10.44,0:04:12.70,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}One of them, or all five.
+Dialogue: 0,0:04:13.22,0:04:15.20,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Where there's even\None, there's life.
+Dialogue: 0,0:04:15.34,0:04:16.86,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Touch alone\Ncould be enough.
+Dialogue: 0,0:04:16.90,0:04:18.82,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Just one. Second, a lifespan.
+Dialogue: 0,0:04:18.82,0:04:20.54,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Some long, some short.
+Dialogue: 0,0:04:21.04,0:04:23.66,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Even a plant blooms its\Nwhile, you know, then its time
+Dialogue: 0,0:04:23.66,0:04:24.49,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}runs out.
+Dialogue: 0,0:04:24.52,0:04:28.07,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Third, strength. Of body,\Nof speech, of mind.
+Dialogue: 0,0:04:28.10,0:04:30.39,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}A plant has no\Nspeech, no mind.
+Dialogue: 0,0:04:30.42,0:04:33.00,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But the body's\Nstrength, that it has.
+Dialogue: 0,0:04:33.04,0:04:34.66,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And fourth, the breath.
+Dialogue: 0,0:04:35.02,0:04:36.58,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Those are the four threads.
+Dialogue: 0,0:04:36.90,0:04:39.54,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Earth, water, fire, air, a leaf.
+Dialogue: 0,0:04:40.10,0:04:42.76,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Look closely, and you'll\Nfind life even there.
+Dialogue: 0,0:04:42.80,0:04:45.48,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Science hunts for life\Nin just those places.
+Dialogue: 0,0:04:45.92,0:04:47.59,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Water, soil, the air.
+Dialogue: 0,0:04:47.62,0:04:49.60,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We're still counting\Nwhat's alive.
+Dialogue: 0,0:04:49.74,0:04:51.18,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And you, you\Ncame with all of it.
+Dialogue: 0,0:04:51.68,0:04:53.90,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Five senses, a\Nmind, the breath.
+Dialogue: 0,0:04:54.80,0:04:57.50,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So tell me, which sense\Nis resting right now.
+Dialogue: 0,0:04:57.62,0:04:58.47,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The ear, you know.
+Dialogue: 0,0:04:58.50,0:05:02.62,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You hear me, yet when I\Nasked, you went blank.
+Dialogue: 0,0:05:03.14,0:05:05.94,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Heh. Because the mind had\Nwandered off somewhere.
+Dialogue: 0,0:05:06.06,0:05:07.01,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's the mind's speed.
+Dialogue: 0,0:05:07.04,0:05:09.44,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}When it races,\Nthe senses blur.
+Dialogue: 0,0:05:09.76,0:05:12.33,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Tell me, has your mind\Never once sat still.
+Dialogue: 0,0:05:12.36,0:05:13.78,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Even for a breath.
+Dialogue: 0,0:05:13.86,0:05:16.50,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Honestly, no.\NNot for a second.
+Dialogue: 0,0:05:16.68,0:05:20.99,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And these motions, mind,\Nspeech, body, since when.
+Dialogue: 0,0:05:21.02,0:05:22.82,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}From the womb, you know.
+Dialogue: 0,0:05:24.04,0:05:27.68,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You breathed there, you\Nstirred, you felt hunger, you
+Dialogue: 0,0:05:27.68,0:05:28.89,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}were already thinking.
+Dialogue: 0,0:05:28.92,0:05:31.01,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So who keeps\Nthis wheel fuelled.
+Dialogue: 0,0:05:31.04,0:05:33.58,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You fill the car\Nbefore the long trip.
+Dialogue: 0,0:05:34.12,0:05:36.59,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You stock the grain\Nbefore the tin runs dry.
+Dialogue: 0,0:05:36.62,0:05:39.08,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Just so, I keep winding\Nmy own key, you see.
+Dialogue: 0,0:05:39.08,0:05:42.52,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I keep my own wheel\Nturning, and then I ask who's
+Dialogue: 0,0:05:42.52,0:05:43.13,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}turning it.
+Dialogue: 0,0:05:43.16,0:05:45.98,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And all the while the senses\Nare just running on their own.
+Dialogue: 0,0:05:46.06,0:05:47.32,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Every instant of it.
+Dialogue: 0,0:05:47.60,0:05:50.46,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The eye blinks, the skin\Nfeels, the tongue tastes,
+Dialogue: 0,0:05:50.82,0:05:52.20,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}and you don't even notice.
+Dialogue: 0,0:05:52.60,0:05:54.28,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You can rest the\Nsenses a little.
+Dialogue: 0,0:05:54.42,0:05:57.20,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But the mind, you've\Nnever once put a rein on it.
+Dialogue: 0,0:05:57.88,0:05:59.00,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Not for a single day.
+Dialogue: 0,0:05:59.46,0:06:02.24,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So the senses move, and\Nsomething always comes
+Dialogue: 0,0:06:02.24,0:06:03.24,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}back.
+Dialogue: 0,0:06:03.36,0:06:05.27,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And that coming-back\Nis where it all starts.
+Dialogue: 0,0:06:05.30,0:06:07.66,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Now watch how it turns.
+Dialogue: 0,0:06:08.88,0:06:10.22,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You reach out\Nwith the five senses.
+Dialogue: 0,0:06:10.22,0:06:11.22,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And
+Dialogue: 0,0:06:11.70,0:06:15.42,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}when they don't get what\Nthey want, tell me, why does
+Dialogue: 0,0:06:15.42,0:06:16.52,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}the anger rise.
+Dialogue: 0,0:06:16.78,0:06:19.02,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}A fine face, and up\Ncomes pride.
+Dialogue: 0,0:06:19.02,0:06:23.64,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The senses stay hungry,\Nand a man slips into deceits.
+Dialogue: 0,0:06:23.64,0:06:26.50,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And greed, you know, it's\Nforever hoarding what the
+Dialogue: 0,0:06:26.50,0:06:27.50,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}senses crave.
+Dialogue: 0,0:06:27.62,0:06:29.44,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So from the five senses\Ncome four passions.
+Dialogue: 0,0:06:29.44,0:06:31.94,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Anger, pride, deceit, greed.
+Dialogue: 0,0:06:31.94,0:06:34.41,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The kashay, the\Npassions that stain us.
+Dialogue: 0,0:06:34.44,0:06:36.40,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And don't think anger is\Nonly red eyes, you know.
+Dialogue: 0,0:06:36.40,0:06:38.10,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Sulking is anger.
+Dialogue: 0,0:06:38.50,0:06:41.34,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Going silent, pushing away\Nyour food, weeping in a
+Dialogue: 0,0:06:41.34,0:06:43.98,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}corner. All of it,\Nthe same kashay.
+Dialogue: 0,0:06:44.04,0:06:46.80,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I'd never have called\Nthe silent sulk anger.
+Dialogue: 0,0:06:47.48,0:06:48.15,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But it is.
+Dialogue: 0,0:06:48.18,0:06:49.05,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It is.
+Dialogue: 0,0:06:49.08,0:06:51.36,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Now those four passions\Npush you into five wrongs.
+Dialogue: 0,0:06:51.36,0:06:52.36,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The paap.
+Dialogue: 0,0:06:52.60,0:06:55.46,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Hinsa, harming.\NJhooth, the lie.
+Dialogue: 0,0:06:55.78,0:06:58.95,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Chori, taking. Kushil,\Nthe senses misused.
+Dialogue: 0,0:06:58.98,0:07:00.96,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Parigraha, the clutching.
+Dialogue: 0,0:07:01.26,0:07:03.62,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And every one of those\Nwrongs, you do it through the
+Dialogue: 0,0:07:03.62,0:07:05.37,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}senses. So round it comes.
+Dialogue: 0,0:07:05.40,0:07:06.40,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Senses,
+Dialogue: 0,0:07:06.58,0:07:09.57,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}passions, wrongs,\Nand back to the senses.
+Dialogue: 0,0:07:09.60,0:07:10.70,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Since when,
+Dialogue: 0,0:07:11.24,0:07:13.40,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}you know. Forever.
+Dialogue: 0,0:07:14.04,0:07:17.58,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Every living thing is caught\Nturning on that one small
+Dialogue: 0,0:07:17.58,0:07:18.27,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}wheel.
+Dialogue: 0,0:07:18.30,0:07:20.77,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So the anger and the\Ngreed aren't the start.
+Dialogue: 0,0:07:20.80,0:07:22.06,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}They're the middle.
+Dialogue: 0,0:07:22.46,0:07:25.22,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The senses light them,\Nthe wrongs carry them out.
+Dialogue: 0,0:07:25.30,0:07:26.30,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You've got it!
+Dialogue: 0,0:07:27.66,0:07:32.24,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Now, how does karma,\Nthe mark we leave, work.
+Dialogue: 0,0:07:33.30,0:07:37.96,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Mind, speech, body, these\Nthree are always moving.
+Dialogue: 0,0:07:38.52,0:07:40.76,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That moving, we\Ncall it doing karma.
+Dialogue: 0,0:07:40.86,0:07:41.86,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I lift my hand, you know.
+Dialogue: 0,0:07:41.88,0:07:44.14,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}There's an action,\Nand a mark is left.
+Dialogue: 0,0:07:44.94,0:07:46.02,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Three things happen Harry.
+Dialogue: 0,0:07:46.24,0:07:48.25,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Always three. One.\NI do the karma.
+Dialogue: 0,0:07:48.28,0:07:51.78,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Two. Its fruit comes back,\Nand I have to taste it.
+Dialogue: 0,0:07:52.12,0:07:55.78,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Three. While I'm doing and\Ntasting, fresh karma gathers
+Dialogue: 0,0:07:55.78,0:07:56.73,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}and sticks.
+Dialogue: 0,0:07:56.76,0:07:58.50,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So I'm never just\Nclearing the old.
+Dialogue: 0,0:07:58.94,0:08:00.16,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I'm always adding new.
+Dialogue: 0,0:08:00.22,0:08:02.58,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Always adding. That's\Nthe whole knot, you see.
+Dialogue: 0,0:08:02.58,0:08:04.98,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And here's the greatest\Nsecret of the sansar, this
+Dialogue: 0,0:08:04.98,0:08:06.42,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}turning world.\NPicture a farmer.
+Dialogue: 0,0:08:06.42,0:08:09.20,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He sows the wheat, and he\Nalready knows the day he'll
+Dialogue: 0,0:08:09.20,0:08:10.03,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}cut it.
+Dialogue: 0,0:08:10.06,0:08:11.22,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}A hundred and twenty days.
+Dialogue: 0,0:08:12.16,0:08:13.16,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The millet, ninety.
+Dialogue: 0,0:08:13.18,0:08:15.27,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The day the seed goes\Nin, the harvest is set.
+Dialogue: 0,0:08:15.30,0:08:18.28,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Sow a mango, and you\Nwait years for the fruit.
+Dialogue: 0,0:08:18.50,0:08:20.97,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The seed decides the day,\Nyou know, and the taste.
+Dialogue: 0,0:08:21.00,0:08:23.08,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So the seed carries\Nits own clock.
+Dialogue: 0,0:08:23.32,0:08:25.02,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So the day you act, it's fixed.
+Dialogue: 0,0:08:25.22,0:08:27.80,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}When the fruit will come, and\Nwhether it's sweet or bitter.
+Dialogue: 0,0:08:27.80,0:08:31.53,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Your kundali, your chart, is\Nwritten the moment you sow.
+Dialogue: 0,0:08:31.56,0:08:33.94,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Don't weep four months\Non, you know, why did I get
+Dialogue: 0,0:08:33.94,0:08:34.94,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}this crop.
+Dialogue: 0,0:08:36.38,0:08:38.41,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You planted it. Thorns\Ntake their time.
+Dialogue: 0,0:08:38.44,0:08:39.82,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But they were your seeds.
+Dialogue: 0,0:08:39.88,0:08:40.94,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But here's where I trip.
+Dialogue: 0,0:08:41.44,0:08:45.08,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}A good person does good,\Nand still the hard days come.
+Dialogue: 0,0:08:45.62,0:08:46.17,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Why.
+Dialogue: 0,0:08:46.10,0:08:49.02,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Ah. Because mixed in with\Nyour wheat, you know, you
+Dialogue: 0,0:08:49.02,0:08:50.48,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}dropped a few other seeds.
+Dialogue: 0,0:08:50.82,0:08:52.60,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You do your dharma,\Nyour good, yes.
+Dialogue: 0,0:08:52.60,0:08:56.01,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But a small wrong here,\Na small wrong there.
+Dialogue: 0,0:08:56.04,0:08:58.18,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And those come up too,\Nright among the good.
+Dialogue: 0,0:08:58.54,0:09:01.28,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Then you cry, I did such\Ngood, why the bitter fruit.
+Dialogue: 0,0:09:01.62,0:09:03.53,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The fruit is only keeping\Nits own calendar.
+Dialogue: 0,0:09:03.56,0:09:04.70,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And the other way round.
+Dialogue: 0,0:09:05.34,0:09:07.40,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The one who cuts corners,\Nand the money keeps rolling
+Dialogue: 0,0:09:07.40,0:09:08.09,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}in.
+Dialogue: 0,0:09:08.12,0:09:09.60,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He's cutting an old\Ncrop, you know.
+Dialogue: 0,0:09:10.86,0:09:12.48,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Sweet seeds he\Nplanted long back.
+Dialogue: 0,0:09:12.48,0:09:14.96,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And right now he's\Nsowing the bitter ones.
+Dialogue: 0,0:09:15.64,0:09:17.18,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}A wrong never ripens sweet.
+Dialogue: 0,0:09:17.48,0:09:19.31,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And you've only just\Nbegun to sow well.
+Dialogue: 0,0:09:19.34,0:09:21.48,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Give the field its time.
+Dialogue: 0,0:09:21.96,0:09:23.94,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The harvest doesn't\Ncome the morning after.
+Dialogue: 0,0:09:24.04,0:09:25.24,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}A lot of us wonder, though.
+Dialogue: 0,0:09:25.40,0:09:28.22,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Why wait a whole life, or\Nthe next one, for the fruit.
+Dialogue: 0,0:09:28.68,0:09:30.78,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}If it's real, show\Nme the result now.
+Dialogue: 0,0:09:30.88,0:09:35.20,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Heh. Then take a mango\Npit and sow it this morning.
+Dialogue: 0,0:09:35.68,0:09:38.40,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Stand there and tell\Nit to fruit by evening.
+Dialogue: 0,0:09:38.90,0:09:39.99,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It won't, you know.
+Dialogue: 0,0:09:40.02,0:09:41.72,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It keeps its season.
+Dialogue: 0,0:09:41.78,0:09:44.68,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You watched a neighbour do\Nwrong all his life and prosper,
+Dialogue: 0,0:09:45.20,0:09:47.10,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}and you thought, see,\Nthe seed never sprouts.
+Dialogue: 0,0:09:47.10,0:09:49.26,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So you took it up too.
+Dialogue: 0,0:09:49.26,0:09:51.36,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But his harvest\Nis still coming.
+Dialogue: 0,0:09:51.36,0:09:54.50,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}To him. This gathering of\Nkarma, the old teaching calls
+Dialogue: 0,0:09:54.50,0:09:55.96,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}it ashrav, the inflow.
+Dialogue: 0,0:09:56.10,0:09:57.67,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And no parmatma shapes it.
+Dialogue: 0,0:09:57.70,0:09:58.61,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}No one up there.
+Dialogue: 0,0:09:58.64,0:10:00.62,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We plant every\Nseed ourselves.
+Dialogue: 0,0:10:00.66,0:10:03.21,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And we keep waiting for\Nsomeone to come lift it off us.
+Dialogue: 0,0:10:03.24,0:10:04.30,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's the trouble.
+Dialogue: 0,0:10:04.94,0:10:08.16,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We keep winding, winding,\Nwinding, sure that someone
+Dialogue: 0,0:10:08.16,0:10:09.44,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}pulls the karma away.
+Dialogue: 0,0:10:10.52,0:10:11.98,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}No one's coming, you know.
+Dialogue: 0,0:10:12.06,0:10:13.21,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Stop winding the key.
+Dialogue: 0,0:10:13.24,0:10:14.24,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's all.
+Dialogue: 0,0:10:14.70,0:10:15.63,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The toy runs down.
+Dialogue: 0,0:10:15.66,0:10:17.20,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The wheel slows.
+Dialogue: 0,0:10:17.60,0:10:19.24,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The freed souls did just this.
+Dialogue: 0,0:10:19.94,0:10:23.46,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}They stilled the mind,\Nthe speech, the body, and
+Dialogue: 0,0:10:23.46,0:10:24.25,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}crossed over.
+Dialogue: 0,0:10:24.28,0:10:26.28,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So I won't need the\Nastrologer after all.
+Dialogue: 0,0:10:26.42,0:10:27.09,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Why go, you know.
+Dialogue: 0,0:10:27.12,0:10:28.28,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Why is this happening to me.
+Dialogue: 0,0:10:28.60,0:10:29.63,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You planted the field.
+Dialogue: 0,0:10:29.66,0:10:30.88,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The fruit is yours.
+Dialogue: 0,0:10:31.12,0:10:32.77,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And then the real\Nquestion rises.
+Dialogue: 0,0:10:32.80,0:10:35.66,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Must I just sit and\Neat the rotten ones.
+Dialogue: 0,0:10:36.14,0:10:37.38,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Is there nothing I can do.
+Dialogue: 0,0:10:37.98,0:10:42.20,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}This binding, this karma\Nbandh, it never happens on
+Dialogue: 0,0:10:42.20,0:10:45.24,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}its own. I tie it myself,\Nthrough my own mind,
+Dialogue: 0,0:10:45.24,0:10:46.58,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}speech, body.
+Dialogue: 0,0:10:46.84,0:10:47.90,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And I'm not holding the reins.
+Dialogue: 0,0:10:47.90,0:10:49.20,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's why there's a path.
+Dialogue: 0,0:10:49.20,0:10:51.80,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Letting go, restraint, dharma.
+Dialogue: 0,0:10:51.84,0:10:55.74,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And you'll ask, will any\Nof that change the old fruit
+Dialogue: 0,0:10:55.74,0:10:56.86,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I already carry.
+Dialogue: 0,0:10:57.26,0:10:59.92,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's the real remedy people\Nchase at the astrologer's.
+Dialogue: 0,0:11:00.64,0:11:02.76,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But that's the next\Nturn of our talk.
+Dialogue: 0,0:11:02.92,0:11:05.72,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Before that, you said some\Nof what I carry is very old.
+Dialogue: 0,0:11:05.92,0:11:06.92,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Very old.
+Dialogue: 0,0:11:07.02,0:11:09.38,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Not this week's.\NThink of your food.
+Dialogue: 0,0:11:09.80,0:11:10.80,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You eat,
+Dialogue: 0,0:11:10.96,0:11:12.95,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}and in the morning you\Nthink you've let it go.
+Dialogue: 0,0:11:12.98,0:11:14.18,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But it doesn't\Nleave, you know.
+Dialogue: 0,0:11:14.18,0:11:19.46,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It becomes you. Your blood,\Nyour bone, the build of you.
+Dialogue: 0,0:11:19.86,0:11:21.93,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}One meal, and it\Nstays a lifetime.
+Dialogue: 0,0:11:21.96,0:11:25.66,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Eat heavy and careless from\Nboyhood, and years on the
+Dialogue: 0,0:11:25.66,0:11:27.02,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}body sends its bill.
+Dialogue: 0,0:11:27.96,0:11:30.08,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Then you weep, what did I do.
+Dialogue: 0,0:11:30.70,0:11:33.01,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You did it long\Nback, at the table.
+Dialogue: 0,0:11:33.04,0:11:34.74,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We say it plainly now.
+Dialogue: 0,0:11:35.08,0:11:36.45,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You are what you eat.
+Dialogue: 0,0:11:36.48,0:11:38.90,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Just so. As the food,\Nso the mind.
+Dialogue: 0,0:11:39.40,0:11:42.72,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Even the water of a place\Nshapes the voice in your
+Dialogue: 0,0:11:42.72,0:11:43.72,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}throat.
+Dialogue: 0,0:11:44.26,0:11:46.90,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}What goes in, stays,\Nand makes you.
+Dialogue: 0,0:11:46.96,0:11:49.72,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And that old crop, you\Nknow, it's mostly wrong.
+Dialogue: 0,0:11:49.72,0:11:52.12,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You'll say, surely I\Ndon't do the five paap.
+Dialogue: 0,0:11:52.12,0:11:54.25,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Tell me, who in this\Nworld doesn't.
+Dialogue: 0,0:11:54.28,0:11:56.10,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Hinsa isn't only killing a man.
+Dialogue: 0,0:11:56.44,0:11:58.62,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Harm a small creature,\Nthat's hinsa too.
+Dialogue: 0,0:11:58.80,0:12:01.19,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We guard the cow, we\Nopen a cow shelter.
+Dialogue: 0,0:12:01.22,0:12:03.96,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Good. But the bird,\Nthe fish, you know.
+Dialogue: 0,0:12:04.46,0:12:05.86,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The ant under your step.
+Dialogue: 0,0:12:06.22,0:12:07.50,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Who tastes the fruit of that.
+Dialogue: 0,0:12:09.08,0:12:10.03,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Someone else.
+Dialogue: 0,0:12:10.06,0:12:11.85,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}We don't usually\Ncount the small ones.
+Dialogue: 0,0:12:11.88,0:12:14.26,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}People say those creatures\Nwere made for our plate.
+Dialogue: 0,0:12:14.64,0:12:15.51,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It's a wheel Harry.
+Dialogue: 0,0:12:15.54,0:12:16.90,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}He eats now.
+Dialogue: 0,0:12:17.12,0:12:18.62,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}His turn comes to be eaten.
+Dialogue: 0,0:12:19.00,0:12:21.46,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The strong takes the weak,\Nthen becomes the weak.
+Dialogue: 0,0:12:21.62,0:12:23.11,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Round and round it goes.
+Dialogue: 0,0:12:23.14,0:12:26.06,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And the only reason it\Nturns, you know, is my own
+Dialogue: 0,0:12:26.06,0:12:28.47,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}mind, my own\Nspeech, my own hand.
+Dialogue: 0,0:12:28.50,0:12:31.86,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The old builders mixed\Nlentil and lime into a wall so
+Dialogue: 0,0:12:31.86,0:12:33.06,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}hard it wouldn't break.
+Dialogue: 0,0:12:33.78,0:12:37.28,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Eat heavy and heavier, and\Nyour wall of illness grows just
+Dialogue: 0,0:12:37.28,0:12:41.89,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}like that. And just so I\Nkeep doing karma, blindly,
+Dialogue: 0,0:12:41.92,0:12:45.85,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}one wrong after another,\Nbuilding a wall around myself
+Dialogue: 0,0:12:45.88,0:12:47.35,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I can't break through.
+Dialogue: 0,0:12:47.38,0:12:50.84,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And when the fruit of all that\Narrives, no one wants it.
+Dialogue: 0,0:12:51.08,0:12:51.81,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}No one, you know.
+Dialogue: 0,0:12:51.84,0:12:54.32,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But who sowed the seed.
+Dialogue: 0,0:12:54.32,0:12:57.76,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}People say narak, the hells,\Nthere's no such place.
+Dialogue: 0,0:12:58.18,0:12:59.94,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Fine. Don't believe in it.
+Dialogue: 0,0:13:00.04,0:13:00.75,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Then just look around.
+Dialogue: 0,0:13:00.78,0:13:02.26,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}A street dog,
+Dialogue: 0,0:13:02.86,0:13:07.08,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}sores all over, flies at it,\Ntwo steps and it stumbles.
+Dialogue: 0,0:13:08.28,0:13:11.62,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I passed a cow with a broken\Nleg, limping on three.
+Dialogue: 0,0:13:11.70,0:13:13.44,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}She's tasting her\Nown crop, you know.
+Dialogue: 0,0:13:13.70,0:13:15.06,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Hell enough, right here.
+Dialogue: 0,0:13:15.54,0:13:18.36,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And the soul that wronged,\Nwhen its turn comes to
+Dialogue: 0,0:13:18.36,0:13:19.62,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}wander as a beast,
+Dialogue: 0,0:13:20.10,0:13:21.10,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}it remembers.
+Dialogue: 0,0:13:21.44,0:13:22.39,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Too late to mend it.
+Dialogue: 0,0:13:22.42,0:13:25.20,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So the whole circle just\Nkeeps feeding itself.
+Dialogue: 0,0:13:25.48,0:13:26.48,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}See it whole Harry.
+Dialogue: 0,0:13:26.50,0:13:27.50,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I act.
+Dialogue: 0,0:13:27.92,0:13:29.87,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The fruit returns. I taste it.
+Dialogue: 0,0:13:29.90,0:13:31.14,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I act again.
+Dialogue: 0,0:13:31.52,0:13:34.39,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And something keeps me\Nacting the very same way.
+Dialogue: 0,0:13:34.42,0:13:35.42,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Three things, you know.
+Dialogue: 0,0:13:35.54,0:13:36.41,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}First, not-knowing.
+Dialogue: 0,0:13:36.44,0:13:38.34,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I don't even see how\Nthe wheel works.
+Dialogue: 0,0:13:38.40,0:13:40.18,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Second, the clinging.
+Dialogue: 0,0:13:40.48,0:13:43.12,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I know better now, and\Nstill I reach for the same
+Dialogue: 0,0:13:43.12,0:13:44.99,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}thing, again and again.
+Dialogue: 0,0:13:45.02,0:13:48.13,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}And third, the deeper spell,\Nthe moh, the delusion.
+Dialogue: 0,0:13:48.16,0:13:51.06,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It drops me back in the\Nwheel, and I stay stuck.
+Dialogue: 0,0:13:51.72,0:13:53.12,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Since a time\Nwith no beginning.
+Dialogue: 0,0:13:53.16,0:13:55.42,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It sounds heavy,\Nlaid out like that.
+Dialogue: 0,0:13:55.42,0:13:58.24,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}My whole life, only\Nmy own doing.
+Dialogue: 0,0:13:58.42,0:14:03.28,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Heavy, yes. But hear\Nthe gift in it Harry.
+Dialogue: 0,0:14:03.70,0:14:06.44,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Turning the wheel was\Nnever God's work, nor his
+Dialogue: 0,0:14:06.44,0:14:09.46,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}knowing's. And breaking\Nit, that's yours.
+Dialogue: 0,0:14:09.86,0:14:10.86,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Fully yours!
+Dialogue: 0,0:14:10.88,0:14:13.70,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Each thing stays free, you\Nknow, in its own hands.
+Dialogue: 0,0:14:14.20,0:14:15.73,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}No one else\Nworks my change.
+Dialogue: 0,0:14:15.76,0:14:16.97,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}No one else can.
+Dialogue: 0,0:14:17.00,0:14:18.76,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You can know\Nall the fine words.
+Dialogue: 0,0:14:19.02,0:14:22.18,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Parmatma, the pure\Nsoul, the freed one.
+Dialogue: 0,0:14:22.94,0:14:24.42,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}But they aren't for\Nthe tongue, you see.
+Dialogue: 0,0:14:25.36,0:14:26.36,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}They're for the living.
+Dialogue: 0,0:14:27.36,0:14:29.44,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The one who lives\Nthem reaches them.
+Dialogue: 0,0:14:29.50,0:14:31.46,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So the words alone\Nwon't carry me.
+Dialogue: 0,0:14:32.10,0:14:33.24,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Only the living of them.
+Dialogue: 0,0:14:33.48,0:14:35.32,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Else it's back to the old habit.
+Dialogue: 0,0:14:35.76,0:14:38.02,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}I didn't do it, you should've\Nwatched your step.
+Dialogue: 0,0:14:38.92,0:14:42.50,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Blaming a man, or blaming\NGod, it was all meant to be.
+Dialogue: 0,0:14:42.58,0:14:43.13,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}No, you know.
+Dialogue: 0,0:14:43.14,0:14:44.37,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It wasn't meant to be.
+Dialogue: 0,0:14:44.40,0:14:47.44,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}You do the effort, and that\Neffort is just what shows
+Dialogue: 0,0:14:47.44,0:14:48.62,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}up in his knowing.
+Dialogue: 0,0:14:48.68,0:14:51.40,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}So the work was never\Nto change God's mind.
+Dialogue: 0,0:14:51.96,0:14:53.24,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It's to clear my own.
+Dialogue: 0,0:14:53.48,0:14:54.96,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}That's the whole of it Harry.
+Dialogue: 0,0:14:55.20,0:14:57.34,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Nothing's lost to the\Nparmatma in this.
+Dialogue: 0,0:14:57.58,0:14:59.32,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Nothing's taken\Nfrom his knowing.
+Dialogue: 0,0:14:59.56,0:15:02.32,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}It's the darkness in my\Nown head I burn off.
+Dialogue: 0,0:15:03.00,0:15:04.36,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Then my sansar shrinks.
+Dialogue: 0,0:15:04.62,0:15:06.72,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Let me hold the heart\Nof it before we close.
+Dialogue: 0,0:15:07.28,0:15:08.40,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}The wheel runs on me.
+Dialogue: 0,0:15:09.10,0:15:11.98,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}My senses feed the passions,\Nthe passions drive the
+Dialogue: 0,0:15:11.98,0:15:15.28,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}wrongs, and I plant every\Nseed I'll one day reap.
+Dialogue: 0,0:15:15.38,0:15:17.98,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Let's continue the\Nconversation in episode ten
+Dialogue: 0,0:15:17.98,0:15:20.86,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}of Inner Science, where\Nwe ask whether the karma
+Dialogue: 0,0:15:20.86,0:15:23.12,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}already planted can\Nstill be changed.
+Dialogue: 0,0:15:23.38,0:15:25.64,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Whether its weight can be\Neased, and its bitterness
+Dialogue: 0,0:15:25.64,0:15:27.98,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}sweetened, before\Nthe harvest comes.
+Dialogue: 0,0:15:28.18,0:15:29.18,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Boliye,
+Dialogue: 0,0:15:29.96,0:15:31.14,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Mahavir Bhagwan ki jai!
+Dialogue: 0,0:15:31.14,0:15:34.26,Caption,,0,0,0,,{\an5\pos(960,1005)\fad(100,100)}Acharya Shri Vishuddh\NSagar Ji Maharaj ki jai!
